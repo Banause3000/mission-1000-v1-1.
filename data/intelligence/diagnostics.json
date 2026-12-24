@@ -1,30 +1,29 @@
 {
-  "generatedAt": "2026-12-23T11:42:32.935358+00:00",
+  "generatedAt": "2026-12-24T11:27:48.681626+00:00",
   "sources": [
     "https://raw.githubusercontent.com/Kadantte/tennis_atp/master/atp_matches_2019.csv",
-    "https://raw.githubusercontent.com/Kadantte/tennis_atp/master/atp_matches_2020.csv",
     "https://raw.githubusercontent.com/Kadantte/tennis_atp/master/atp_matches_2021.csv",
     "https://raw.githubusercontent.com/Kadantte/tennis_atp/master/atp_matches_2022.csv",
     "https://raw.githubusercontent.com/Kadantte/tennis_atp/master/atp_matches_2023.csv",
     "https://raw.githubusercontent.com/Kadantte/tennis_atp/master/atp_matches_2024.csv",
-    "https://raw.githubusercontent.com/Kadantte/tennis_atp/master/atp_matches_2025.csv",
-    "https://raw.githubusercontent.com/Kadantte/tennis_atp/master/atp_matches_2026.csv"
+    "https://raw.githubusercontent.com/Kadantte/tennis_atp/master/atp_matches_2026.csv",
+    "buildoak/tennis-xgboost-autoresearch:data/extension"
   ],
   "rows": {
-    "ATP": 20368,
-    "WTA": 0,
-    "total": 20368
+    "ATP": 19431,
+    "WTA": 2758,
+    "total": 22189
   },
   "outputs": {
-    "rankingFallback": 855,
-    "rankingFallbackATP": 855,
+    "rankingFallback": 861,
+    "rankingFallbackATP": 861,
     "rankingFallbackWTA": 0,
-    "players": 999,
-    "form": 998,
-    "h2h": 12865,
-    "surface": 986,
-    "stats": 799,
-    "tournamentSurfaces": 579
+    "players": 1404,
+    "form": 1412,
+    "h2h": 14755,
+    "surface": 1398,
+    "stats": 805,
+    "tournamentSurfaces": 595
   },
   "status": "OK"
 }

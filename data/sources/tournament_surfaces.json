@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:27:44.571310+00:00",
+  "generatedAt": "2026-12-24T11:27:48.681626+00:00",
   "source": "Mission 1000 Data Engine v3.1",
   "events": [
     {
@@ -7,28 +7,28 @@
       "event": "Brisbane",
       "normalizedEvent": "brisbane",
       "surface": "hard",
-      "samples": 180
+      "samples": 149
     },
     {
       "tour": "ATP",
       "event": "Doha",
       "normalizedEvent": "doha",
       "surface": "hard",
-      "samples": 267
+      "samples": 232
     },
     {
       "tour": "ATP",
       "event": "Pune",
       "normalizedEvent": "pune",
       "surface": "hard",
-      "samples": 108
+      "samples": 81
     },
     {
       "tour": "ATP",
       "event": "Auckland",
       "normalizedEvent": "auckland",
       "surface": "hard",
-      "samples": 186
+      "samples": 157
     },
     {
       "tour": "ATP",
@@ -42,7 +42,7 @@
       "event": "Australian Open",
       "normalizedEvent": "australian open",
       "surface": "hard",
-      "samples": 1142
+      "samples": 1011
     },
     {
       "tour": "ATP",
@@ -133,77 +133,77 @@
       "event": "Cordoba",
       "normalizedEvent": "cordoba",
       "surface": "clay",
-      "samples": 162
+      "samples": 135
     },
     {
       "tour": "ATP",
       "event": "Montpellier",
       "normalizedEvent": "montpellier",
       "surface": "hard",
-      "samples": 240
+      "samples": 207
     },
     {
       "tour": "ATP",
       "event": "Sofia",
       "normalizedEvent": "sofia",
       "surface": "hard",
-      "samples": 135
+      "samples": 108
     },
     {
       "tour": "ATP",
       "event": "Buenos Aires",
       "normalizedEvent": "buenos aires",
       "surface": "clay",
-      "samples": 231
+      "samples": 204
     },
     {
       "tour": "ATP",
       "event": "New York",
       "normalizedEvent": "new york",
       "surface": "hard",
-      "samples": 54
+      "samples": 27
     },
     {
       "tour": "ATP",
       "event": "Rotterdam",
       "normalizedEvent": "rotterdam",
       "surface": "hard",
-      "samples": 281
+      "samples": 248
     },
     {
       "tour": "ATP",
       "event": "Delray Beach",
       "normalizedEvent": "delray beach",
       "surface": "hard",
-      "samples": 241
+      "samples": 208
     },
     {
       "tour": "ATP",
       "event": "Marseille",
       "normalizedEvent": "marseille",
       "surface": "hard",
-      "samples": 194
+      "samples": 162
     },
     {
       "tour": "ATP",
       "event": "Rio de Janeiro",
       "normalizedEvent": "rio de janeiro",
       "surface": "clay",
-      "samples": 217
+      "samples": 213
     },
     {
       "tour": "ATP",
       "event": "Acapulco",
       "normalizedEvent": "acapulco",
       "surface": "hard",
-      "samples": 280
+      "samples": 248
     },
     {
       "tour": "ATP",
       "event": "Dubai",
       "normalizedEvent": "dubai",
       "surface": "hard",
-      "samples": 301
+      "samples": 262
     },
     {
       "tour": "ATP",
@@ -217,14 +217,14 @@
       "event": "Indian Wells Masters",
       "normalizedEvent": "indian wells masters",
       "surface": "hard",
-      "samples": 795
+      "samples": 700
     },
     {
       "tour": "ATP",
       "event": "Miami Masters",
       "normalizedEvent": "miami masters",
       "surface": "hard",
-      "samples": 760
+      "samples": 665
     },
     {
       "tour": "ATP",
@@ -266,21 +266,21 @@
       "event": "Marrakech",
       "normalizedEvent": "marrakech",
       "surface": "clay",
-      "samples": 172
+      "samples": 170
     },
     {
       "tour": "ATP",
       "event": "Monte Carlo Masters",
       "normalizedEvent": "monte carlo masters",
       "surface": "clay",
-      "samples": 388
+      "samples": 385
     },
     {
       "tour": "ATP",
       "event": "Barcelona",
       "normalizedEvent": "barcelona",
       "surface": "clay",
-      "samples": 298
+      "samples": 297
     },
     {
       "tour": "ATP",
@@ -301,28 +301,28 @@
       "event": "Munich",
       "normalizedEvent": "munich",
       "surface": "clay",
-      "samples": 203
+      "samples": 197
     },
     {
       "tour": "ATP",
       "event": "Madrid Masters",
       "normalizedEvent": "madrid masters",
       "surface": "clay",
-      "samples": 640
+      "samples": 545
     },
     {
       "tour": "ATP",
       "event": "Rome Masters",
       "normalizedEvent": "rome masters",
       "surface": "clay",
-      "samples": 694
+      "samples": 545
     },
     {
       "tour": "ATP",
       "event": "Geneva",
       "normalizedEvent": "geneva",
       "surface": "clay",
-      "samples": 216
+      "samples": 189
     },
     {
       "tour": "ATP",
@@ -336,35 +336,35 @@
       "event": "Roland Garros",
       "normalizedEvent": "roland garros",
       "surface": "clay",
-      "samples": 1023
+      "samples": 889
     },
     {
       "tour": "ATP",
       "event": "'s-Hertogenbosch",
       "normalizedEvent": "s hertogenbosch",
       "surface": "grass",
-      "samples": 162
+      "samples": 135
     },
     {
       "tour": "ATP",
       "event": "Stuttgart",
       "normalizedEvent": "stuttgart",
       "surface": "grass",
-      "samples": 169
+      "samples": 162
     },
     {
       "tour": "ATP",
       "event": "Halle",
       "normalizedEvent": "halle",
       "surface": "grass",
-      "samples": 189
+      "samples": 186
     },
     {
       "tour": "ATP",
       "event": "Queen's Club",
       "normalizedEvent": "queen s club",
       "surface": "grass",
-      "samples": 187
+      "samples": 186
     },
     {
       "tour": "ATP",
@@ -378,21 +378,21 @@
       "event": "Eastbourne",
       "normalizedEvent": "eastbourne",
       "surface": "grass",
-      "samples": 163
+      "samples": 162
     },
     {
       "tour": "ATP",
       "event": "Wimbledon",
       "normalizedEvent": "wimbledon",
       "surface": "grass",
-      "samples": 769
+      "samples": 762
     },
     {
       "tour": "ATP",
       "event": "Bastad",
       "normalizedEvent": "bastad",
       "surface": "clay",
-      "samples": 163
+      "samples": 162
     },
     {
       "tour": "ATP",
@@ -406,7 +406,7 @@
       "event": "Umag",
       "normalizedEvent": "umag",
       "surface": "clay",
-      "samples": 189
+      "samples": 162
     },
     {
       "tour": "ATP",
@@ -420,63 +420,63 @@
       "event": "Gstaad",
       "normalizedEvent": "gstaad",
       "surface": "clay",
-      "samples": 164
+      "samples": 162
     },
     {
       "tour": "ATP",
       "event": "Hamburg",
       "normalizedEvent": "hamburg",
       "surface": "clay",
-      "samples": 275
+      "samples": 213
     },
     {
       "tour": "ATP",
       "event": "Kitzbuhel",
       "normalizedEvent": "kitzbuhel",
       "surface": "clay",
-      "samples": 192
+      "samples": 162
     },
     {
       "tour": "ATP",
       "event": "Los Cabos",
       "normalizedEvent": "los cabos",
       "surface": "hard",
-      "samples": 166
+      "samples": 162
     },
     {
       "tour": "ATP",
       "event": "Washington",
       "normalizedEvent": "washington",
       "surface": "hard",
-      "samples": 285
+      "samples": 282
     },
     {
       "tour": "ATP",
       "event": "Canada Masters",
       "normalizedEvent": "canadian open",
       "surface": "hard",
-      "samples": 369
+      "samples": 362
     },
     {
       "tour": "ATP",
       "event": "Cincinnati Masters",
       "normalizedEvent": "cincinnati masters",
       "surface": "hard",
-      "samples": 430
+      "samples": 370
     },
     {
       "tour": "ATP",
       "event": "Winston-Salem",
       "normalizedEvent": "winston salem",
       "surface": "hard",
-      "samples": 329
+      "samples": 282
     },
     {
       "tour": "ATP",
-      "event": "Us Open",
+      "event": "US Open",
       "normalizedEvent": "us open",
       "surface": "hard",
-      "samples": 1016
+      "samples": 762
     },
     {
       "tour": "ATP",
@@ -616,14 +616,14 @@
       "event": "Metz",
       "normalizedEvent": "metz",
       "surface": "hard",
-      "samples": 189
+      "samples": 162
     },
     {
       "tour": "ATP",
       "event": "St. Petersburg",
       "normalizedEvent": "st petersburg",
       "surface": "hard",
-      "samples": 85
+      "samples": 54
     },
     {
       "tour": "ATP",
@@ -637,7 +637,7 @@
       "event": "Chengdu",
       "normalizedEvent": "chengdu",
       "surface": "hard",
-      "samples": 111
+      "samples": 108
     },
     {
       "tour": "ATP",
@@ -651,7 +651,7 @@
       "event": "Beijing",
       "normalizedEvent": "beijing",
       "surface": "hard",
-      "samples": 155
+      "samples": 124
     },
     {
       "tour": "ATP",
@@ -665,14 +665,14 @@
       "event": "Shanghai Masters",
       "normalizedEvent": "shanghai masters",
       "surface": "hard",
-      "samples": 340
+      "samples": 245
     },
     {
       "tour": "ATP",
       "event": "Antwerp",
       "normalizedEvent": "antwerp",
       "surface": "hard",
-      "samples": 162
+      "samples": 135
     },
     {
       "tour": "ATP",
@@ -693,21 +693,21 @@
       "event": "Basel",
       "normalizedEvent": "basel",
       "surface": "hard",
-      "samples": 158
+      "samples": 155
     },
     {
       "tour": "ATP",
       "event": "Vienna",
       "normalizedEvent": "vienna",
       "surface": "hard",
-      "samples": 217
+      "samples": 186
     },
     {
       "tour": "ATP",
       "event": "Paris Masters",
       "normalizedEvent": "paris masters",
       "surface": "hard",
-      "samples": 383
+      "samples": 322
     },
     {
       "tour": "ATP",
@@ -721,7 +721,7 @@
       "event": "Tour Finals",
       "normalizedEvent": "tour finals",
       "surface": "hard",
-      "samples": 104
+      "samples": 74
     },
     {
       "tour": "ATP",
@@ -900,300 +900,6 @@
     },
     {
       "tour": "ATP",
-      "event": "Atp Cup",
-      "normalizedEvent": "atp cup",
-      "surface": "hard",
-      "samples": 170
-    },
-    {
-      "tour": "ATP",
-      "event": "Adelaide",
-      "normalizedEvent": "adelaide",
-      "surface": "hard",
-      "samples": 136
-    },
-    {
-      "tour": "ATP",
-      "event": "ATP Rio de Janeiro",
-      "normalizedEvent": "atp rio de janeiro",
-      "surface": "clay",
-      "samples": 31
-    },
-    {
-      "tour": "ATP",
-      "event": "Santiago",
-      "normalizedEvent": "santiago",
-      "surface": "clay",
-      "samples": 208
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: ARG vs COL",
-      "normalizedEvent": "davis cup qls r1 arg vs col",
-      "surface": "clay",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: AUS vs BRA",
-      "normalizedEvent": "davis cup qls r1 aus vs bra",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: AUT vs URU",
-      "normalizedEvent": "davis cup qls r1 aut vs uru",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: BEL vs HUN",
-      "normalizedEvent": "davis cup qls r1 bel vs hun",
-      "surface": "clay",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: CRO vs IND",
-      "normalizedEvent": "davis cup qls r1 cro vs ind",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: CZE vs SVK",
-      "normalizedEvent": "davis cup qls r1 cze vs svk",
-      "surface": "clay",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: GER vs BLR",
-      "normalizedEvent": "davis cup qls r1 ger vs blr",
-      "surface": "hard",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: JPN vs ECU",
-      "normalizedEvent": "davis cup qls r1 jpn vs ecu",
-      "surface": "hard",
-      "samples": 2
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: KAZ vs NED",
-      "normalizedEvent": "davis cup qls r1 kaz vs ned",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: SWE vs CHI",
-      "normalizedEvent": "davis cup qls r1 swe vs chi",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: USA vs UZB",
-      "normalizedEvent": "davis cup qls r1 usa vs uzb",
-      "surface": "hard",
-      "samples": 6
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 PO: BIH vs RSA",
-      "normalizedEvent": "davis cup wg1 po bih vs rsa",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 PO: BOL vs DOM",
-      "normalizedEvent": "davis cup wg1 po bol vs dom",
-      "surface": "clay",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 PO: LBN vs THA",
-      "normalizedEvent": "davis cup wg1 po lbn vs tha",
-      "surface": "clay",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 PO: LTU vs POR",
-      "normalizedEvent": "davis cup wg1 po ltu vs por",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 PO: MEX vs FIN",
-      "normalizedEvent": "davis cup wg1 po mex vs fin",
-      "surface": "clay",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 PO: NOR vs BAR",
-      "normalizedEvent": "davis cup wg1 po nor vs bar",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 PO: PAK vs SLO",
-      "normalizedEvent": "davis cup wg1 po pak vs slo",
-      "surface": "grass",
-      "samples": 2
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 PO: PER vs SUI",
-      "normalizedEvent": "davis cup wg1 po per vs sui",
-      "surface": "clay",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 PO: TUR vs ISR",
-      "normalizedEvent": "davis cup wg1 po tur vs isr",
-      "surface": "clay",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 PO: UKR vs TPE",
-      "normalizedEvent": "davis cup wg1 po ukr vs tpe",
-      "surface": "hard",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 PO: VEN vs NZL",
-      "normalizedEvent": "davis cup wg1 po ven vs nzl",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 PO: CRC vs BUL",
-      "normalizedEvent": "davis cup wg2 po crc vs bul",
-      "surface": "hard",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 PO: DEN vs PUR",
-      "normalizedEvent": "davis cup wg2 po den vs pur",
-      "surface": "hard",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 PO: ESA vs JAM",
-      "normalizedEvent": "davis cup wg2 po esa vs jam",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 PO: GEO vs EST",
-      "normalizedEvent": "davis cup wg2 po geo vs est",
-      "surface": "hard",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 PO: GUA vs TUN",
-      "normalizedEvent": "davis cup wg2 po gua vs tun",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 PO: INA vs KEN",
-      "normalizedEvent": "davis cup wg2 po ina vs ken",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 PO: LAT vs EGY",
-      "normalizedEvent": "davis cup wg2 po lat vs egy",
-      "surface": "hard",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 PO: MAR vs VIE",
-      "normalizedEvent": "davis cup wg2 po mar vs vie",
-      "surface": "clay",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 PO: PAR vs SRI",
-      "normalizedEvent": "davis cup wg2 po par vs sri",
-      "surface": "clay",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 PO: PHI vs GRE",
-      "normalizedEvent": "davis cup wg2 po phi vs gre",
-      "surface": "clay",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 PO: POL vs HKG",
-      "normalizedEvent": "davis cup wg2 po pol vs hkg",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 PO: SYR vs ZIM",
-      "normalizedEvent": "davis cup wg2 po syr vs zim",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Cologne 1",
-      "normalizedEvent": "cologne 1",
-      "surface": "hard",
-      "samples": 27
-    },
-    {
-      "tour": "ATP",
-      "event": "Sardinia",
-      "normalizedEvent": "sardinia",
-      "surface": "clay",
-      "samples": 27
-    },
-    {
-      "tour": "ATP",
-      "event": "Cologne 2",
-      "normalizedEvent": "cologne 2",
-      "surface": "hard",
-      "samples": 27
-    },
-    {
-      "tour": "ATP",
-      "event": "Nur-Sultan",
-      "normalizedEvent": "nur sultan",
-      "surface": "hard",
-      "samples": 54
-    },
-    {
-      "tour": "ATP",
       "event": "Great Ocean Road Open",
       "normalizedEvent": "great ocean road open",
       "surface": "hard",
@@ -1205,6 +911,13 @@
       "normalizedEvent": "murray river open",
       "surface": "hard",
       "samples": 55
+    },
+    {
+      "tour": "ATP",
+      "event": "Atp Cup",
+      "normalizedEvent": "atp cup",
+      "surface": "hard",
+      "samples": 84
     },
     {
       "tour": "ATP",
@@ -1240,6 +953,13 @@
       "normalizedEvent": "davis cup wg2 r1 pol vs esa",
       "surface": "hard",
       "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Santiago",
+      "normalizedEvent": "santiago",
+      "surface": "clay",
+      "samples": 181
     },
     {
       "tour": "ATP",
@@ -1281,7 +1001,7 @@
       "event": "Mallorca",
       "normalizedEvent": "mallorca",
       "surface": "grass",
-      "samples": 162
+      "samples": 135
     },
     {
       "tour": "ATP",
@@ -1415,6 +1135,13 @@
       "normalizedEvent": "davis cup wg2 r1 tur vs lat",
       "surface": "hard",
       "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Nur-Sultan",
+      "normalizedEvent": "nur sultan",
+      "surface": "hard",
+      "samples": 27
     },
     {
       "tour": "ATP",
@@ -1624,7 +1351,7 @@
       "event": "Dallas",
       "normalizedEvent": "dallas",
       "surface": "hard",
-      "samples": 172
+      "samples": 171
     },
     {
       "tour": "ATP",
@@ -2170,7 +1897,7 @@
       "event": "United Cup",
       "normalizedEvent": "united cup",
       "surface": "hard",
-      "samples": 168
+      "samples": 144
     },
     {
       "tour": "ATP",
@@ -2204,6 +1931,13 @@
       "tour": "ATP",
       "event": "Davis Cup QLS R1: SWE vs BIH",
       "normalizedEvent": "davis cup qls r1 swe vs bih",
+      "surface": "hard",
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup QLS R1: USA vs UZB",
+      "normalizedEvent": "davis cup qls r1 usa vs uzb",
       "surface": "hard",
       "samples": 3
     },
@@ -2576,7 +2310,14 @@
       "event": "Hong Kong",
       "normalizedEvent": "hong kong",
       "surface": "hard",
-      "samples": 132
+      "samples": 105
+    },
+    {
+      "tour": "ATP",
+      "event": "Adelaide",
+      "normalizedEvent": "adelaide",
+      "surface": "hard",
+      "samples": 103
     },
     {
       "tour": "ATP",
@@ -2835,7 +2576,7 @@
       "event": "Bucharest",
       "normalizedEvent": "bucharest",
       "surface": "clay",
-      "samples": 86
+      "samples": 81
     },
     {
       "tour": "ATP",
@@ -3164,14 +2905,14 @@
       "event": "Hangzhou",
       "normalizedEvent": "hangzhou",
       "surface": "hard",
-      "samples": 55
+      "samples": 54
     },
     {
       "tour": "ATP",
       "event": "Almaty",
       "normalizedEvent": "almaty",
       "surface": "hard",
-      "samples": 57
+      "samples": 54
     },
     {
       "tour": "ATP",
@@ -3220,7 +2961,7 @@
       "event": "Next Gen Finals",
       "normalizedEvent": "next gen finals",
       "surface": "hard",
-      "samples": 29
+      "samples": 14
     },
     {
       "tour": "WTA",
@@ -3273,24 +3014,38 @@
     },
     {
       "tour": "ATP",
-      "event": "Davis Cup QLS R1: NOR vs ARG",
-      "normalizedEvent": "davis cup qls r1 nor vs arg",
-      "surface": "hard",
-      "samples": 8
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: AUS vs SWE",
-      "normalizedEvent": "davis cup qls r1 aus vs swe",
+      "event": "Davis Cup QLS R1: SWE vs ARG",
+      "normalizedEvent": "davis cup qls r1 swe vs arg",
       "surface": "hard",
       "samples": 3
     },
     {
       "tour": "ATP",
-      "event": "Davis Cup QLS R1: AUT vs FIN",
-      "normalizedEvent": "davis cup qls r1 aut vs fin",
-      "surface": "clay",
+      "event": "Davis Cup QLS R1: CAN vs HUN",
+      "normalizedEvent": "davis cup qls r1 can vs hun",
+      "surface": "hard",
+      "samples": 4
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup QLS R1: ISR vs GER",
+      "normalizedEvent": "davis cup qls r1 isr vs ger",
+      "surface": "hard",
       "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup QLS R1: TPE vs USA",
+      "normalizedEvent": "davis cup qls r1 tpe vs usa",
+      "surface": "hard",
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup QLS R1: DEN vs SRB",
+      "normalizedEvent": "davis cup qls r1 den vs srb",
+      "surface": "hard",
+      "samples": 4
     },
     {
       "tour": "ATP",
@@ -3301,8 +3056,22 @@
     },
     {
       "tour": "ATP",
-      "event": "Davis Cup QLS R1: GER vs ISR",
-      "normalizedEvent": "davis cup qls r1 ger vs isr",
+      "event": "Davis Cup QLS R1: FRA vs BRA",
+      "normalizedEvent": "davis cup qls r1 fra vs bra",
+      "surface": "hard",
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup QLS R1: ESP vs SUI",
+      "normalizedEvent": "davis cup qls r1 esp vs sui",
+      "surface": "hard",
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup QLS R1: CZE vs KOR",
+      "normalizedEvent": "davis cup qls r1 cze vs kor",
       "surface": "hard",
       "samples": 3
     },
@@ -3315,29 +3084,29 @@
     },
     {
       "tour": "ATP",
-      "event": "Davis Cup QLS R1: KOR vs CZE",
-      "normalizedEvent": "davis cup qls r1 kor vs cze",
+      "event": "Davis Cup QLS R1: AUT vs FIN",
+      "normalizedEvent": "davis cup qls r1 aut vs fin",
       "surface": "hard",
       "samples": 3
     },
     {
       "tour": "ATP",
-      "event": "Davis Cup QLS R1: SRB vs DEN",
-      "normalizedEvent": "davis cup qls r1 srb vs den",
+      "event": "Davis Cup QLS R1: BEL vs CHI",
+      "normalizedEvent": "davis cup qls r1 bel vs chi",
+      "surface": "hard",
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup QLS R1: NOR vs ARG",
+      "normalizedEvent": "davis cup qls r1 nor vs arg",
       "surface": "hard",
       "samples": 4
     },
     {
       "tour": "ATP",
-      "event": "Davis Cup QLS R1: USA vs TPE",
-      "normalizedEvent": "davis cup qls r1 usa vs tpe",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 PO: COL vs BAR",
-      "normalizedEvent": "davis cup wg1 po col vs bar",
+      "event": "Davis Cup WG1 PO: COL vs BRB",
+      "normalizedEvent": "davis cup wg1 po col vs brb",
       "surface": "clay",
       "samples": 4
     },
@@ -3346,7 +3115,7 @@
       "event": "Davis Cup WG1 PO: GEO vs POL",
       "normalizedEvent": "davis cup wg1 po geo vs pol",
       "surface": "hard",
-      "samples": 4
+      "samples": 3
     },
     {
       "tour": "ATP",
@@ -3374,112 +3143,21 @@
       "event": "Davis Cup WG1 PO: UZB vs BIH",
       "normalizedEvent": "davis cup wg1 po uzb vs bih",
       "surface": "hard",
-      "samples": 5
+      "samples": 3
     },
     {
       "tour": "ATP",
       "event": "Davis Cup WG2 PO: CYP vs THA",
       "normalizedEvent": "davis cup wg2 po cyp vs tha",
-      "surface": "clay",
-      "samples": 4
+      "surface": "hard",
+      "samples": 3
     },
     {
       "tour": "ATP",
       "event": "Davis Cup WG2 PO: EST vs VEN",
       "normalizedEvent": "davis cup wg2 po est vs ven",
       "surface": "hard",
-      "samples": 6
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 PO: KSA vs IRL",
-      "normalizedEvent": "davis cup wg2 po ksa vs irl",
-      "surface": "hard",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 PO: MNE vs CHN",
-      "normalizedEvent": "davis cup wg2 po mne vs chn",
-      "surface": "hard",
       "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 PO: ZIM vs MAR",
-      "normalizedEvent": "davis cup wg2 po zim vs mar",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: SWE vs ARG",
-      "normalizedEvent": "davis cup qls r1 swe vs arg",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: CAN vs HUN",
-      "normalizedEvent": "davis cup qls r1 can vs hun",
-      "surface": "hard",
-      "samples": 8
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: ISR vs GER",
-      "normalizedEvent": "davis cup qls r1 isr vs ger",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: TPE vs USA",
-      "normalizedEvent": "davis cup qls r1 tpe vs usa",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: DEN vs SRB",
-      "normalizedEvent": "davis cup qls r1 den vs srb",
-      "surface": "hard",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: FRA vs BRA",
-      "normalizedEvent": "davis cup qls r1 fra vs bra",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: ESP vs SUI",
-      "normalizedEvent": "davis cup qls r1 esp vs sui",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: CZE vs KOR",
-      "normalizedEvent": "davis cup qls r1 cze vs kor",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: BEL vs CHI",
-      "normalizedEvent": "davis cup qls r1 bel vs chi",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 PO: COL vs BRB",
-      "normalizedEvent": "davis cup wg1 po col vs brb",
-      "surface": "clay",
-      "samples": 4
     },
     {
       "tour": "ATP",
@@ -3504,27 +3182,6 @@
     },
     {
       "tour": "ATP",
-      "event": "Davis Cup QLS R1: BRA vs FRA",
-      "normalizedEvent": "davis cup qls r1 bra vs fra",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: CHI vs BEL",
-      "normalizedEvent": "davis cup qls r1 chi vs bel",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R1: SUI vs ESP",
-      "normalizedEvent": "davis cup qls r1 sui vs esp",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
       "event": "Davis Cup WG1 PO: ECU vs URU",
       "normalizedEvent": "davis cup wg1 po ecu vs uru",
       "surface": "hard",
@@ -3535,14 +3192,14 @@
       "event": "Davis Cup WG1 PO: GRE vs EGY",
       "normalizedEvent": "davis cup wg1 po gre vs egy",
       "surface": "clay",
-      "samples": 6
+      "samples": 4
     },
     {
       "tour": "ATP",
       "event": "Davis Cup WG1 PO: IND vs TOG",
       "normalizedEvent": "davis cup wg1 po ind vs tog",
       "surface": "hard",
-      "samples": 5
+      "samples": 3
     },
     {
       "tour": "ATP",
@@ -3570,21 +3227,21 @@
       "event": "Davis Cup WG1 PO: TUR vs MEX",
       "normalizedEvent": "davis cup wg1 po tur vs mex",
       "surface": "hard",
-      "samples": 5
+      "samples": 4
     },
     {
       "tour": "ATP",
       "event": "Davis Cup WG2 PO: BEN vs LAT",
       "normalizedEvent": "davis cup wg2 po ben vs lat",
       "surface": "hard",
-      "samples": 6
+      "samples": 4
     },
     {
       "tour": "ATP",
       "event": "Davis Cup WG2 PO: DOM vs BOL",
       "normalizedEvent": "davis cup wg2 po dom vs bol",
       "surface": "hard",
-      "samples": 5
+      "samples": 3
     },
     {
       "tour": "ATP",
@@ -3619,7 +3276,7 @@
       "event": "Davis Cup WG2 PO: SLO vs INA",
       "normalizedEvent": "davis cup wg2 po slo vs ina",
       "surface": "clay",
-      "samples": 4
+      "samples": 3
     },
     {
       "tour": "WTA",
@@ -3847,52 +3504,17 @@
     },
     {
       "tour": "ATP",
-      "event": "Davis Cup QLS R2: CRO vs FRA",
-      "normalizedEvent": "davis cup qls r2 cro vs fra",
-      "surface": "clay",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R2: GER vs JPN",
-      "normalizedEvent": "davis cup qls r2 ger vs jpn",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R2: HUN vs AUT",
-      "normalizedEvent": "davis cup qls r2 hun vs aut",
-      "surface": "hard",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R2: NED vs ARG",
-      "normalizedEvent": "davis cup qls r2 ned vs arg",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R2: USA vs CZE",
-      "normalizedEvent": "davis cup qls r2 usa vs cze",
-      "surface": "hard",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 R1: CAN vs ISR",
-      "normalizedEvent": "davis cup wg1 r1 can vs isr",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
       "event": "Davis Cup WG1 R1: KOR vs KAZ",
       "normalizedEvent": "davis cup wg1 r1 kor vs kaz",
       "surface": "hard",
-      "samples": 4
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup WG1 R1: ISR vs CAN",
+      "normalizedEvent": "davis cup wg1 r1 isr vs can",
+      "surface": "hard",
+      "samples": 3
     },
     {
       "tour": "ATP",
@@ -3900,6 +3522,20 @@
       "normalizedEvent": "davis cup wg1 r1 per vs por",
       "surface": "clay",
       "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup WG1 R1: SVK vs COL",
+      "normalizedEvent": "davis cup wg1 r1 svk vs col",
+      "surface": "hard",
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup WG1 R1: SWE vs TUN",
+      "normalizedEvent": "davis cup wg1 r1 swe vs tun",
+      "surface": "hard",
+      "samples": 4
     },
     {
       "tour": "ATP",
@@ -3920,62 +3556,6 @@
       "event": "Davis Cup WG1 R1: SUI vs IND",
       "normalizedEvent": "davis cup wg1 r1 sui vs ind",
       "surface": "hard",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 R1: SVK vs COL",
-      "normalizedEvent": "davis cup wg1 r1 svk vs col",
-      "surface": "hard",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 R1: SWE vs TUN",
-      "normalizedEvent": "davis cup wg1 r1 swe vs tun",
-      "surface": "hard",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 R1: EST vs MEX",
-      "normalizedEvent": "davis cup wg2 r1 est vs mex",
-      "surface": "hard",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 R1: LBN vs BAR",
-      "normalizedEvent": "davis cup wg2 r1 lbn vs bar",
-      "surface": "clay",
-      "samples": 3
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 R1: PAR vs PAK",
-      "normalizedEvent": "davis cup wg2 r1 par vs pak",
-      "surface": "clay",
-      "samples": 5
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 R1: SLO vs URU",
-      "normalizedEvent": "davis cup wg2 r1 slo vs uru",
-      "surface": "hard",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 R1: UKR vs DOM",
-      "normalizedEvent": "davis cup wg2 r1 ukr vs dom",
-      "surface": "clay",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG1 R1: ISR vs CAN",
-      "normalizedEvent": "davis cup wg1 r1 isr vs can",
-      "surface": "hard",
       "samples": 3
     },
     {
@@ -3983,35 +3563,56 @@
       "event": "Davis Cup WG1 R1: BUL vs FIN",
       "normalizedEvent": "davis cup wg1 r1 bul vs fin",
       "surface": "clay",
-      "samples": 8
+      "samples": 4
     },
     {
       "tour": "ATP",
       "event": "Davis Cup WG1 R1: TPE vs NOR",
       "normalizedEvent": "davis cup wg1 r1 tpe vs nor",
       "surface": "hard",
-      "samples": 8
+      "samples": 4
     },
     {
       "tour": "ATP",
       "event": "Davis Cup WG1 R1: CHI vs LUX",
       "normalizedEvent": "davis cup wg1 r1 chi vs lux",
       "surface": "clay",
-      "samples": 6
+      "samples": 3
     },
     {
       "tour": "ATP",
       "event": "Davis Cup WG1 R1: ECU vs BIH",
       "normalizedEvent": "davis cup wg1 r1 ecu vs bih",
       "surface": "clay",
-      "samples": 8
+      "samples": 4
     },
     {
       "tour": "ATP",
       "event": "Davis Cup WG1 R1: GRE vs BRA",
       "normalizedEvent": "davis cup wg1 r1 gre vs bra",
       "surface": "hard",
-      "samples": 6
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup QLS R2: NED vs ARG",
+      "normalizedEvent": "davis cup qls r2 ned vs arg",
+      "surface": "hard",
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup QLS R2: HUN vs AUT",
+      "normalizedEvent": "davis cup qls r2 hun vs aut",
+      "surface": "hard",
+      "samples": 4
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup QLS R2: CRO vs FRA",
+      "normalizedEvent": "davis cup qls r2 cro vs fra",
+      "surface": "clay",
+      "samples": 3
     },
     {
       "tour": "ATP",
@@ -4032,49 +3633,91 @@
       "event": "Davis Cup QLS R2: AUS vs BEL",
       "normalizedEvent": "davis cup qls r2 aus vs bel",
       "surface": "hard",
-      "samples": 8
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup QLS R2: DEN vs ESP",
-      "normalizedEvent": "davis cup qls r2 den vs esp",
-      "surface": "clay",
       "samples": 4
     },
     {
       "tour": "ATP",
-      "event": "Davis Cup WG2 R1: CYP vs MON",
-      "normalizedEvent": "davis cup wg2 r1 cyp vs mon",
+      "event": "Davis Cup QLS R2: USA vs CZE",
+      "normalizedEvent": "davis cup qls r2 usa vs cze",
       "surface": "hard",
-      "samples": 5
+      "samples": 4
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup WG2 R1: UKR vs DOM",
+      "normalizedEvent": "davis cup wg2 r1 ukr vs dom",
+      "surface": "clay",
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup WG2 R1: SLO vs URU",
+      "normalizedEvent": "davis cup wg2 r1 slo vs uru",
+      "surface": "hard",
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup WG2 R1: LBN vs BAR",
+      "normalizedEvent": "davis cup wg2 r1 lbn vs bar",
+      "surface": "clay",
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup WG2 R1: PAR vs PAK",
+      "normalizedEvent": "davis cup wg2 r1 par vs pak",
+      "surface": "clay",
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup WG2 R1: EST vs MEX",
+      "normalizedEvent": "davis cup wg2 r1 est vs mex",
+      "surface": "hard",
+      "samples": 3
     },
     {
       "tour": "ATP",
       "event": "Davis Cup WG2 R1: ESA vs ROU",
       "normalizedEvent": "davis cup wg2 r1 esa vs rou",
       "surface": "hard",
-      "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 R1: HKG vs UZB",
-      "normalizedEvent": "davis cup wg2 r1 hkg vs uzb",
-      "surface": "hard",
-      "samples": 5
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 R1: IRL vs CHN",
-      "normalizedEvent": "davis cup wg2 r1 irl vs chn",
-      "surface": "hard",
-      "samples": 4
+      "samples": 3
     },
     {
       "tour": "ATP",
       "event": "Davis Cup WG2 R1: LTU vs BEN",
       "normalizedEvent": "davis cup wg2 r1 ltu vs ben",
       "surface": "hard",
-      "samples": 5
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup WG2 R1: TOG vs EGY",
+      "normalizedEvent": "davis cup wg2 r1 tog vs egy",
+      "surface": "hard",
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup WG2 R1: HKG vs UZB",
+      "normalizedEvent": "davis cup wg2 r1 hkg vs uzb",
+      "surface": "hard",
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup WG2 R1: IRL vs CHN",
+      "normalizedEvent": "davis cup wg2 r1 irl vs chn",
+      "surface": "hard",
+      "samples": 3
+    },
+    {
+      "tour": "ATP",
+      "event": "Davis Cup WG2 R1: CYP vs MON",
+      "normalizedEvent": "davis cup wg2 r1 cyp vs mon",
+      "surface": "hard",
+      "samples": 3
     },
     {
       "tour": "ATP",
@@ -4089,13 +3732,6 @@
       "normalizedEvent": "davis cup wg2 r1 rsa vs mar",
       "surface": "hard",
       "samples": 4
-    },
-    {
-      "tour": "ATP",
-      "event": "Davis Cup WG2 R1: TOG vs EGY",
-      "normalizedEvent": "davis cup wg2 r1 tog vs egy",
-      "surface": "hard",
-      "samples": 6
     },
     {
       "tour": "WTA",
@@ -4130,7 +3766,7 @@
       "event": "Brussels",
       "normalizedEvent": "brussels",
       "surface": "hard",
-      "samples": 31
+      "samples": 27
     },
     {
       "tour": "WTA",
@@ -4193,7 +3829,7 @@
       "event": "Athens",
       "normalizedEvent": "athens",
       "surface": "hard",
-      "samples": 54
+      "samples": 27
     },
     {
       "tour": "ATP",
@@ -4218,15 +3854,15 @@
     },
     {
       "tour": "ATP",
-      "event": "Davis Cup Finals QF: ARG vs GER",
-      "normalizedEvent": "davis cup finals qf arg vs ger",
+      "event": "Davis Cup Finals QF: ESP vs CZE",
+      "normalizedEvent": "davis cup finals qf esp vs cze",
       "surface": "hard",
-      "samples": 3
+      "samples": 2
     },
     {
       "tour": "ATP",
-      "event": "Davis Cup Finals QF: ESP vs CZE",
-      "normalizedEvent": "davis cup finals qf esp vs cze",
+      "event": "Davis Cup Finals QF: ARG vs GER",
+      "normalizedEvent": "davis cup finals qf arg vs ger",
       "surface": "hard",
       "samples": 2
     },
@@ -4242,7 +3878,7 @@
       "event": "Davis Cup Finals SF: ESP vs GER",
       "normalizedEvent": "davis cup finals sf esp vs ger",
       "surface": "hard",
-      "samples": 3
+      "samples": 2
     },
     {
       "tour": "ATP",

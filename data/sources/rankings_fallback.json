@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:42:32.935358+00:00",
+  "generatedAt": "2026-12-24T11:27:48.681626+00:00",
   "source": "Mission 1000 Data Engine v6.3 - latest observed match rankings",
   "players": [
     {
@@ -40,6 +40,14 @@
       "rank": 5,
       "points": 4070,
       "rankingDate": "20260525",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Felix Auger-Aliassime",
+      "tour": "ATP",
+      "rank": 5,
+      "points": 4190,
+      "rankingDate": "20260106",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -531,14 +539,6 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Kei Nishikori",
-      "tour": "ATP",
-      "rank": 65,
-      "points": 893,
-      "rankingDate": "20250807",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Marton Fucsovics",
       "tour": "ATP",
       "rank": 65,
@@ -568,6 +568,14 @@
       "rank": 67,
       "points": 947,
       "rankingDate": "20220131",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Kei Nishikori",
+      "tour": "ATP",
+      "rank": 67,
+      "points": 893,
+      "rankingDate": "20250807",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -683,6 +691,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Jan-Lennard Struff",
+      "tour": "ATP",
+      "rank": 82,
+      "points": 711,
+      "rankingDate": "20260106",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Giovanni Mpetshi Perricard",
       "tour": "ATP",
       "rank": 83,
@@ -752,6 +768,14 @@
       "rank": 89,
       "points": 669,
       "rankingDate": "20260506",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Yunchaokete Bu",
+      "tour": "ATP",
+      "rank": 89,
+      "points": 721,
+      "rankingDate": "20250924",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -883,6 +907,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Christopher O'Connell",
+      "tour": "ATP",
+      "rank": 103,
+      "points": 644,
+      "rankingDate": "20250924",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Ilya Ivashka",
       "tour": "ATP",
       "rank": 103,
@@ -919,7 +951,7 @@
       "tour": "ATP",
       "rank": 105,
       "points": 595,
-      "rankingDate": "20250825",
+      "rankingDate": "20250824",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -991,7 +1023,7 @@
       "tour": "ATP",
       "rank": 110,
       "points": 554,
-      "rankingDate": "20250825",
+      "rankingDate": "20250824",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -1063,7 +1095,7 @@
       "tour": "ATP",
       "rank": 113,
       "points": 546,
-      "rankingDate": "20250825",
+      "rankingDate": "20250824",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -1147,11 +1179,11 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Go Soeda",
+      "name": "Yannick Maden",
       "tour": "ATP",
-      "rank": 119,
-      "points": 480,
-      "rankingDate": "20200831",
+      "rank": 118,
+      "points": 468,
+      "rankingDate": "20191014",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -1171,6 +1203,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Chun-Hsin Tseng",
+      "tour": "ATP",
+      "rank": 120,
+      "points": 531,
+      "rankingDate": "20250912",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Jan Choinski",
       "tour": "ATP",
       "rank": 120,
@@ -1184,6 +1224,14 @@
       "rank": 121,
       "points": 531,
       "rankingDate": "20250912",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Albert Ramos",
+      "tour": "ATP",
+      "rank": 122,
+      "points": 483,
+      "rankingDate": "20240826",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -1327,7 +1375,7 @@
       "tour": "ATP",
       "rank": 131,
       "points": 480,
-      "rankingDate": "20250825",
+      "rankingDate": "20250824",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -1336,14 +1384,6 @@
       "rank": 131,
       "points": 426,
       "rankingDate": "20230206",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Yannick Maden",
-      "tour": "ATP",
-      "rank": 131,
-      "points": 404,
-      "rankingDate": "20200203",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -1368,6 +1408,14 @@
       "rank": 132,
       "points": 486,
       "rankingDate": "20220425",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Go Soeda",
+      "tour": "ATP",
+      "rank": 133,
+      "points": 412,
+      "rankingDate": "20190930",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -1547,11 +1595,27 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Tatsuma Ito",
+      "tour": "ATP",
+      "rank": 141,
+      "points": 401,
+      "rankingDate": "20190923",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Juan Ignacio Londero",
       "tour": "ATP",
       "rank": 142,
       "points": 442,
       "rankingDate": "20220523",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Pierre-Hugues Herbert",
+      "tour": "ATP",
+      "rank": 142,
+      "points": 431,
+      "rankingDate": "20250727",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -1651,14 +1715,6 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Tatsuma Ito",
-      "tour": "ATP",
-      "rank": 146,
-      "points": 362,
-      "rankingDate": "20200120",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Kyrian Jacquet",
       "tour": "ATP",
       "rank": 147,
@@ -1703,7 +1759,7 @@
       "tour": "ATP",
       "rank": 149,
       "points": 386,
-      "rankingDate": "20250507",
+      "rankingDate": "20250505",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -1827,6 +1883,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Steve Darcis",
+      "tour": "ATP",
+      "rank": 158,
+      "points": 332,
+      "rankingDate": "20191120",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Mitchell Krueger",
       "tour": "ATP",
       "rank": 159,
@@ -1863,7 +1927,7 @@
       "tour": "ATP",
       "rank": 160,
       "points": 354,
-      "rankingDate": "20250423",
+      "rankingDate": "20250421",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -1891,7 +1955,7 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "James Mccabe",
+      "name": "James McCabe",
       "tour": "ATP",
       "rank": 164,
       "points": 341,
@@ -1975,7 +2039,7 @@
       "tour": "ATP",
       "rank": 169,
       "points": 345,
-      "rankingDate": "20241230",
+      "rankingDate": "20241229",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -2000,14 +2064,6 @@
       "rank": 169,
       "points": 355,
       "rankingDate": "20260209",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Joao Domingues",
-      "tour": "ATP",
-      "rank": 169,
-      "points": 292,
-      "rankingDate": "20200217",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -2127,7 +2183,7 @@
       "tour": "ATP",
       "rank": 177,
       "points": 326,
-      "rankingDate": "20250305",
+      "rankingDate": "20250303",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -2152,6 +2208,14 @@
       "rank": 179,
       "points": 339,
       "rankingDate": "20260207",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Joao Domingues",
+      "tour": "ATP",
+      "rank": 179,
+      "points": 276,
+      "rankingDate": "20190913",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -2397,9 +2461,17 @@
     {
       "name": "Felipe Meligeni Alves",
       "tour": "ATP",
-      "rank": 194,
+      "rank": 193,
       "points": 307,
       "rankingDate": "20250224",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Dan Added",
+      "tour": "ATP",
+      "rank": 194,
+      "points": 296,
+      "rankingDate": "20251103",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -2456,14 +2528,6 @@
       "rank": 199,
       "points": 290,
       "rankingDate": "20230703",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Steve Darcis",
-      "tour": "ATP",
-      "rank": 200,
-      "points": 242,
-      "rankingDate": "20200106",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -2531,14 +2595,6 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Dan Added",
-      "tour": "ATP",
-      "rank": 204,
-      "points": 276,
-      "rankingDate": "20251102",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Enzo Couacaud",
       "tour": "ATP",
       "rank": 205,
@@ -2589,7 +2645,7 @@
     {
       "name": "Aziz Dougaz",
       "tour": "ATP",
-      "rank": 212,
+      "rank": 211,
       "points": 265,
       "rankingDate": "20250224",
       "rankingSource": "latest observed match ranking"
@@ -2605,9 +2661,9 @@
     {
       "name": "James Trotter",
       "tour": "ATP",
-      "rank": 213,
-      "points": 257,
-      "rankingDate": "20251001",
+      "rank": 212,
+      "points": 255,
+      "rankingDate": "20250924",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -2739,6 +2795,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Marc-Andrea Huesler",
+      "tour": "ATP",
+      "rank": 222,
+      "points": 248,
+      "rankingDate": "20250912",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Yan Bai",
       "tour": "ATP",
       "rank": 222,
@@ -2864,6 +2928,14 @@
       "rank": 229,
       "points": 245,
       "rankingDate": "20260209",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Abedallah Shelbayh",
+      "tour": "ATP",
+      "rank": 230,
+      "points": 265,
+      "rankingDate": "20240401",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -3007,7 +3079,7 @@
       "tour": "ATP",
       "rank": 239,
       "points": 239,
-      "rankingDate": "20250913",
+      "rankingDate": "20250912",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -3040,14 +3112,6 @@
       "rank": 244,
       "points": 229,
       "rankingDate": "20230417",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Ulises Blanch",
-      "tour": "ATP",
-      "rank": 244,
-      "points": 207,
-      "rankingDate": "20200831",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -3107,7 +3171,7 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Albert Ramos",
+      "name": "Albert Ramos-Vinolas",
       "tour": "ATP",
       "rank": 251,
       "points": 224,
@@ -3183,7 +3247,7 @@
       "tour": "ATP",
       "rank": 255,
       "points": 221,
-      "rankingDate": "20250518",
+      "rankingDate": "20250519",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -3243,6 +3307,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Jose Hernandez",
+      "tour": "ATP",
+      "rank": 261,
+      "points": 178,
+      "rankingDate": "20190914",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Juncheng Shang",
       "tour": "ATP",
       "rank": 262,
@@ -3279,7 +3351,7 @@
       "tour": "ATP",
       "rank": 265,
       "points": 212,
-      "rankingDate": "20250518",
+      "rankingDate": "20250519",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -3291,7 +3363,7 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Abedallah Shelbayh",
+      "name": "Abdullah Shelbayh",
       "tour": "ATP",
       "rank": 267,
       "points": 201,
@@ -3407,7 +3479,15 @@
       "tour": "ATP",
       "rank": 277,
       "points": 193,
-      "rankingDate": "20250720",
+      "rankingDate": "20250721",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Santiago Giraldo",
+      "tour": "ATP",
+      "rank": 277,
+      "points": 151,
+      "rankingDate": "20191118",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -3531,19 +3611,11 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Blaz Kavcic",
-      "tour": "ATP",
-      "rank": 285,
-      "points": 148,
-      "rankingDate": "20200306",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Michael Mmoh",
       "tour": "ATP",
       "rank": 285,
       "points": 184,
-      "rankingDate": "20260105",
+      "rankingDate": "20260109",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -3587,14 +3659,6 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Jose Hernandez",
-      "tour": "ATP",
-      "rank": 289,
-      "points": 142,
-      "rankingDate": "20200306",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Rio Noguchi",
       "tour": "ATP",
       "rank": 291,
@@ -3603,19 +3667,19 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Tung-Lin Wu",
+      "tour": "ATP",
+      "rank": 291,
+      "points": 179,
+      "rankingDate": "20250912",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Matheus Pucinelli De Almeida",
       "tour": "ATP",
       "rank": 292,
       "points": 180,
       "rankingDate": "20260206",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Santiago Giraldo",
-      "tour": "ATP",
-      "rank": 292,
-      "points": 140,
-      "rankingDate": "20200306",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -3687,7 +3751,7 @@
       "tour": "ATP",
       "rank": 300,
       "points": 175,
-      "rankingDate": "20250518",
+      "rankingDate": "20250519",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -3704,14 +3768,6 @@
       "rank": 303,
       "points": 181,
       "rankingDate": "20210607",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Daniil Glinka",
-      "tour": "ATP",
-      "rank": 304,
-      "points": 168,
-      "rankingDate": "20250912",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -3755,6 +3811,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Yi Zhou",
+      "tour": "ATP",
+      "rank": 305,
+      "points": 170,
+      "rankingDate": "20250924",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Gabi Adrian Boitan",
       "tour": "ATP",
       "rank": 306,
@@ -3795,14 +3859,6 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Yi Zhou",
-      "tour": "ATP",
-      "rank": 308,
-      "points": 170,
-      "rankingDate": "20251001",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Oriol Roca Batalla",
       "tour": "ATP",
       "rank": 310,
@@ -3816,6 +3872,14 @@
       "rank": 311,
       "points": 148,
       "rankingDate": "20210105",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Daniil Glinka",
+      "tour": "ATP",
+      "rank": 313,
+      "points": 165,
+      "rankingDate": "20250912",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -4119,7 +4183,7 @@
       "tour": "ATP",
       "rank": 353,
       "points": 139,
-      "rankingDate": "20250825",
+      "rankingDate": "20250824",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -4182,8 +4246,16 @@
       "name": "Sasi Kumar Mukund",
       "tour": "ATP",
       "rank": 365,
-      "points": 135,
-      "rankingDate": "20250201",
+      "points": 137,
+      "rankingDate": "20230916",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Roberto Cid Subervi",
+      "tour": "ATP",
+      "rank": 367,
+      "points": 136,
+      "rankingDate": "20250912",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -4203,11 +4275,27 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Diego Dedura-Palomero",
+      "tour": "ATP",
+      "rank": 372,
+      "points": 130,
+      "rankingDate": "20250519",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Tung Lin Wu",
       "tour": "ATP",
       "rank": 373,
       "points": 127,
       "rankingDate": "20260207",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Viacheslav Bielinskyi",
+      "tour": "ATP",
+      "rank": 373,
+      "points": 132,
+      "rankingDate": "20250912",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -4232,14 +4320,6 @@
       "rank": 378,
       "points": 131,
       "rankingDate": "20260525",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Viacheslav Bielinskyi",
-      "tour": "ATP",
-      "rank": 378,
-      "points": 132,
-      "rankingDate": "20250912",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -4279,7 +4359,7 @@
       "tour": "ATP",
       "rank": 389,
       "points": 127,
-      "rankingDate": "20250825",
+      "rankingDate": "20250824",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -4307,19 +4387,19 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Jonas Forejtek",
-      "tour": "ATP",
-      "rank": 399,
-      "points": 95,
-      "rankingDate": "20201109",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Mate Valkusz",
       "tour": "ATP",
       "rank": 402,
       "points": 117,
       "rankingDate": "20240913",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Khumoyun Sultanov",
+      "tour": "ATP",
+      "rank": 403,
+      "points": 122,
+      "rankingDate": "20250913",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -4483,6 +4563,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Lamine Ouahab",
+      "tour": "ATP",
+      "rank": 440,
+      "points": 20,
+      "rankingDate": "20190405",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Malek Jaziri",
       "tour": "ATP",
       "rank": 444,
@@ -4576,14 +4664,6 @@
       "rank": 461,
       "points": 88,
       "rankingDate": "20230203",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Jerzy Janowicz",
-      "tour": "ATP",
-      "rank": 461,
-      "points": 68,
-      "rankingDate": "20200306",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -4683,6 +4763,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Soonwoo Kwon",
+      "tour": "ATP",
+      "rank": 478,
+      "points": 89,
+      "rankingDate": "20250912",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Ergi Kirkin",
       "tour": "ATP",
       "rank": 479,
@@ -4779,11 +4867,11 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Sergey Fomin",
+      "name": "Alex Hernandez",
       "tour": "ATP",
-      "rank": 492,
-      "points": 86,
-      "rankingDate": "20250913",
+      "rank": 493,
+      "points": 82,
+      "rankingDate": "20250714",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -4795,19 +4883,19 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Juan Alejandro Hernandez Serrano",
-      "tour": "ATP",
-      "rank": 493,
-      "points": 82,
-      "rankingDate": "20250714",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Kiranpal Pannu",
       "tour": "ATP",
       "rank": 494,
       "points": 80,
       "rankingDate": "20250201",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Sergey Fomin",
+      "tour": "ATP",
+      "rank": 495,
+      "points": 86,
+      "rankingDate": "20250913",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -4875,6 +4963,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Juan Alejandro Hernandez Serrano",
+      "tour": "ATP",
+      "rank": 521,
+      "points": 57,
+      "rankingDate": "20220801",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Aleksandre Bakshi",
       "tour": "ATP",
       "rank": 528,
@@ -4912,6 +5008,14 @@
       "rank": 542,
       "points": 63,
       "rankingDate": "20210830",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Fares Zakaria",
+      "tour": "ATP",
+      "rank": 543,
+      "points": 72,
+      "rankingDate": "20250913",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -4979,11 +5083,11 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Ben Patael",
+      "name": "Jonas Forejtek",
       "tour": "ATP",
-      "rank": 562,
-      "points": 45,
-      "rankingDate": "20200306",
+      "rank": 560,
+      "points": 44,
+      "rankingDate": "20190914",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -4992,14 +5096,6 @@
       "rank": 562,
       "points": 53,
       "rankingDate": "20210201",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Alexander Donski",
-      "tour": "ATP",
-      "rank": 566,
-      "points": 44,
-      "rankingDate": "20200306",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -5075,6 +5171,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Conner Huertas Del Pino",
+      "tour": "ATP",
+      "rank": 586,
+      "points": 52,
+      "rankingDate": "20230203",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Ilya Snitari",
       "tour": "ATP",
       "rank": 587,
@@ -5115,11 +5219,27 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Ricardo Rodriguez",
+      "tour": "ATP",
+      "rank": 591,
+      "points": 53,
+      "rankingDate": "20210918",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Aristotelis Thanos",
       "tour": "ATP",
       "rank": 592,
       "points": 57,
       "rankingDate": "20250201",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Luis Carlos Alvarez",
+      "tour": "ATP",
+      "rank": 598,
+      "points": 60,
+      "rankingDate": "20250912",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -5136,14 +5256,6 @@
       "rank": 603,
       "points": 60,
       "rankingDate": "20260206",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Harri Heliovaara",
-      "tour": "ATP",
-      "rank": 605,
-      "points": 37,
-      "rankingDate": "20200306",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -5251,6 +5363,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Amr Elsayed Abdou Ahmed Mohamed",
+      "tour": "ATP",
+      "rank": 643,
+      "points": 48,
+      "rankingDate": "20240913",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "James Watt",
       "tour": "ATP",
       "rank": 650,
@@ -5267,14 +5387,6 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Peter Bertran",
-      "tour": "ATP",
-      "rank": 655,
-      "points": 50,
-      "rankingDate": "20250912",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Radu David Turcanu",
       "tour": "ATP",
       "rank": 659,
@@ -5283,19 +5395,11 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Amr Elsayed Abdou Ahmed Mohamed",
+      "name": "Peter Bertran",
       "tour": "ATP",
       "rank": 660,
-      "points": 45,
-      "rankingDate": "20250201",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Stephane Robert",
-      "tour": "ATP",
-      "rank": 661,
-      "points": 30,
-      "rankingDate": "20200113",
+      "points": 50,
+      "rankingDate": "20250912",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -5307,15 +5411,7 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Lamine Ouahab",
-      "tour": "ATP",
-      "rank": 664,
-      "points": 29,
-      "rankingDate": "20200306",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "San Hui Sin",
+      "name": "Sanhui Shin",
       "tour": "ATP",
       "rank": 665,
       "points": 44,
@@ -5344,6 +5440,14 @@
       "rank": 673,
       "points": 50,
       "rankingDate": "20260207",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Tsung-Hao Huang",
+      "tour": "ATP",
+      "rank": 680,
+      "points": 42,
+      "rankingDate": "20250131",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -5403,14 +5507,6 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Nik Razborsek",
-      "tour": "ATP",
-      "rank": 700,
-      "points": 26,
-      "rankingDate": "20200306",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Pawit Sornlaksup",
       "tour": "ATP",
       "rank": 703,
@@ -5455,7 +5551,7 @@
       "tour": "ATP",
       "rank": 713,
       "points": 41,
-      "rankingDate": "20250913",
+      "rankingDate": "20250912",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -5467,11 +5563,27 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Harri Heliovaara",
+      "tour": "ATP",
+      "rank": 716,
+      "points": 25,
+      "rankingDate": "20190913",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Vladimir Ivanov",
       "tour": "ATP",
       "rank": 717,
       "points": 32,
       "rankingDate": "20210917",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Karim Mohamed Maamoun",
+      "tour": "ATP",
+      "rank": 721,
+      "points": 37,
+      "rankingDate": "20230916",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -5563,14 +5675,6 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Yassine Dlimi",
-      "tour": "ATP",
-      "rank": 777,
-      "points": 33,
-      "rankingDate": "20250913",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Arjun Kadhe",
       "tour": "ATP",
       "rank": 778,
@@ -5603,6 +5707,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Yassine Dlimi",
+      "tour": "ATP",
+      "rank": 780,
+      "points": 33,
+      "rankingDate": "20250913",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Matyas Fuele",
       "tour": "ATP",
       "rank": 781,
@@ -5624,14 +5736,6 @@
       "rank": 783,
       "points": 35,
       "rankingDate": "20260207",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Luis Carlos Alvarez",
-      "tour": "ATP",
-      "rank": 784,
-      "points": 29,
-      "rankingDate": "20250714",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -5663,23 +5767,7 @@
       "tour": "ATP",
       "rank": 790,
       "points": 32,
-      "rankingDate": "20250913",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Julius Tverijonas",
-      "tour": "ATP",
-      "rank": 791,
-      "points": 19,
-      "rankingDate": "20200306",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Conner Huertas Del Pino",
-      "tour": "ATP",
-      "rank": 794,
-      "points": 28,
-      "rankingDate": "20250131",
+      "rankingDate": "20250912",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -5715,6 +5803,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Joaquin Aguilar Cardozo",
+      "tour": "ATP",
+      "rank": 808,
+      "points": 31,
+      "rankingDate": "20250912",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Petros Tsitsipas",
       "tour": "ATP",
       "rank": 808,
@@ -5723,27 +5819,11 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Alexander Cozbinov",
-      "tour": "ATP",
-      "rank": 816,
-      "points": 18,
-      "rankingDate": "20200106",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Alan Magadan",
       "tour": "ATP",
       "rank": 818,
       "points": 32,
       "rankingDate": "20260207",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Ignacio Parisca",
-      "tour": "ATP",
-      "rank": 818,
-      "points": 26,
-      "rankingDate": "20250131",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -5763,14 +5843,6 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Manuel Sanchez",
-      "tour": "ATP",
-      "rank": 821,
-      "points": 17,
-      "rankingDate": "20200306",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Ignacio Carou",
       "tour": "ATP",
       "rank": 828,
@@ -5784,6 +5856,14 @@
       "rank": 829,
       "points": 23,
       "rankingDate": "20240205",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Manuel Sanchez",
+      "tour": "ATP",
+      "rank": 830,
+      "points": 16,
+      "rankingDate": "20190914",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -5827,6 +5907,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Menelaos Efstathiou",
+      "tour": "ATP",
+      "rank": 865,
+      "points": 26,
+      "rankingDate": "20250913",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Jurabek Karimov",
       "tour": "ATP",
       "rank": 873,
@@ -5851,7 +5939,7 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Karim Mohamed Maamoun",
+      "name": "Karim-Mohamed Maamoun",
       "tour": "ATP",
       "rank": 882,
       "points": 20,
@@ -5931,6 +6019,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "M Rifki Fitriadi",
+      "tour": "ATP",
+      "rank": 943,
+      "points": 17,
+      "rankingDate": "20250201",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Taym Al Azmeh",
       "tour": "ATP",
       "rank": 954,
@@ -5944,14 +6040,6 @@
       "rank": 960,
       "points": 19,
       "rankingDate": "20260206",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Pak Long Yeung",
-      "tour": "ATP",
-      "rank": 960,
-      "points": 11,
-      "rankingDate": "20200306",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -5995,6 +6083,14 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Osgar Ohoisin",
+      "tour": "ATP",
+      "rank": 1015,
+      "points": 12,
+      "rankingDate": "20240203",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Laurynas Grigelis",
       "tour": "ATP",
       "rank": 1016,
@@ -6008,14 +6104,6 @@
       "rank": 1018,
       "points": 13,
       "rankingDate": "20250201",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Finn Tearney",
-      "tour": "ATP",
-      "rank": 1018,
-      "points": 9,
-      "rankingDate": "20200306",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -6048,6 +6136,14 @@
       "rank": 1041,
       "points": 10,
       "rankingDate": "20210917",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Wilfredo Gonzalez",
+      "tour": "ATP",
+      "rank": 1041,
+      "points": 8,
+      "rankingDate": "20190913",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -6131,14 +6227,6 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Wilfredo Gonzalez",
-      "tour": "ATP",
-      "rank": 1089,
-      "points": 7,
-      "rankingDate": "20200306",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Jack Loutit",
       "tour": "ATP",
       "rank": 1091,
@@ -6163,7 +6251,15 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Ricardo Rodriguez",
+      "name": "Pak Long Yeung",
+      "tour": "ATP",
+      "rank": 1107,
+      "points": 7,
+      "rankingDate": "20190914",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Ricardo Rodriguez - Pace",
       "tour": "ATP",
       "rank": 1114,
       "points": 10,
@@ -6267,14 +6363,6 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Menelaos Efstathiou",
-      "tour": "ATP",
-      "rank": 1222,
-      "points": 6,
-      "rankingDate": "20240203",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Alexander Zgirovsky",
       "tour": "ATP",
       "rank": 1233,
@@ -6283,19 +6371,19 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Jordi Munoz Abreu",
-      "tour": "ATP",
-      "rank": 1234,
-      "points": 4,
-      "rankingDate": "20200306",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Fadi Bidan",
       "tour": "ATP",
       "rank": 1238,
       "points": 7,
       "rankingDate": "20250912",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Thomas Yaka Kofi Setodji",
+      "tour": "ATP",
+      "rank": 1240,
+      "points": 6,
+      "rankingDate": "20240914",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -6312,14 +6400,6 @@
       "rank": 1250,
       "points": 6,
       "rankingDate": "20250727",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Thomas Yaka Kofi Setodji",
-      "tour": "ATP",
-      "rank": 1256,
-      "points": 6,
-      "rankingDate": "20250201",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -6355,7 +6435,7 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Osgar Ohoisin",
+      "name": "Osgar O'Hoisin",
       "tour": "ATP",
       "rank": 1288,
       "points": 6,
@@ -6367,7 +6447,7 @@
       "tour": "ATP",
       "rank": 1293,
       "points": 6,
-      "rankingDate": "20250913",
+      "rankingDate": "20250912",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -6384,6 +6464,14 @@
       "rank": 1307,
       "points": 6,
       "rankingDate": "20260207",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Rafael De Alba",
+      "tour": "ATP",
+      "rank": 1319,
+      "points": 5,
+      "rankingDate": "20250201",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -6407,15 +6495,7 @@
       "tour": "ATP",
       "rank": 1361,
       "points": 5,
-      "rankingDate": "20250913",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Sheil Kotecha",
-      "tour": "ATP",
-      "rank": 1385,
-      "points": 3,
-      "rankingDate": "20200306",
+      "rankingDate": "20250912",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -6443,27 +6523,19 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Jeson Patrombon",
-      "tour": "ATP",
-      "rank": 1421,
-      "points": 2,
-      "rankingDate": "20200306",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Pijus Vaitiekunas",
-      "tour": "ATP",
-      "rank": 1423,
-      "points": 4,
-      "rankingDate": "20250913",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Muzammil Murtaza",
       "tour": "ATP",
       "rank": 1426,
       "points": 4,
       "rankingDate": "20260206",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
+      "name": "Pijus Vaitiekunas",
+      "tour": "ATP",
+      "rank": 1431,
+      "points": 4,
+      "rankingDate": "20250913",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -6480,14 +6552,6 @@
       "rank": 1476,
       "points": 3,
       "rankingDate": "20250714",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Hasan Ibrahim",
-      "tour": "ATP",
-      "rank": 1507,
-      "points": 2,
-      "rankingDate": "20200306",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -6515,11 +6579,11 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Jirat Navasirisomboon",
+      "name": "Alex Santino Nuñez Vera",
       "tour": "ATP",
-      "rank": 1541,
-      "points": 2,
-      "rankingDate": "20200306",
+      "rank": 1562,
+      "points": 3,
+      "rankingDate": "20250912",
       "rankingSource": "latest observed match ranking"
     },
     {
@@ -6611,14 +6675,6 @@
       "rankingSource": "latest observed match ranking"
     },
     {
-      "name": "Aissa Benchakroun",
-      "tour": "ATP",
-      "rank": 1671,
-      "points": 1,
-      "rankingDate": "20200306",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
       "name": "Diego Duran",
       "tour": "ATP",
       "rank": 1679,
@@ -6635,27 +6691,19 @@
       "rankingSource": "latest observed match ranking"
     },
     {
+      "name": "Ammar Alhogbani",
+      "tour": "ATP",
+      "rank": 1698,
+      "points": 2,
+      "rankingDate": "20250131",
+      "rankingSource": "latest observed match ranking"
+    },
+    {
       "name": "Devin Badenhorst",
       "tour": "ATP",
       "rank": 1717,
       "points": 1,
       "rankingDate": "20230204",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Martin Antonio Vergara Del Puerto",
-      "tour": "ATP",
-      "rank": 1724,
-      "points": 2,
-      "rankingDate": "20250912",
-      "rankingSource": "latest observed match ranking"
-    },
-    {
-      "name": "Kevin Cheruiyot",
-      "tour": "ATP",
-      "rank": 1752,
-      "points": 1,
-      "rankingDate": "20200306",
       "rankingSource": "latest observed match ranking"
     },
     {

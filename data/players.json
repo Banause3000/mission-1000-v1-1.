@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:42:33.828785+00:00",
+  "generatedAt": "2026-12-24T11:27:49.411936+00:00",
   "source": "Mission 1000 Data Engine",
   "players": [
     {
@@ -73,7 +73,7 @@
       "country": "ESP",
       "playerId": "212588",
       "hand": "U",
-      "height": null,
+      "height": 191,
       "dob": "20060917",
       "age": 19.6
     },
@@ -290,7 +290,7 @@
       "hand": "R",
       "height": 188,
       "dob": "20030429",
-      "age": 22.4
+      "age": 22.46
     },
     {
       "name": "Stefanos Tsitsipas",
@@ -37598,9 +37598,9 @@
       "tour": "ATP",
       "country": "MON",
       "hand": "R",
-      "height": 185,
+      "height": 183,
       "dob": "19830115",
-      "age": 42.0
+      "age": 42.05
     },
     {
       "playerId": "104113",
@@ -38527,10 +38527,10 @@
       "name": "Andrei Gorban",
       "tour": "ATP",
       "country": "MDA",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "19830719",
-      "age": 41.5
+      "age": 41.54
     },
     {
       "playerId": "104216",
@@ -39538,7 +39538,7 @@
       "hand": "R",
       "height": 178,
       "dob": "19840313",
-      "age": 35.8
+      "age": 35.6
     },
     {
       "playerId": "104328",
@@ -40413,7 +40413,7 @@
       "hand": "R",
       "height": 178,
       "dob": "19840905",
-      "age": 35.9
+      "age": 35.0
     },
     {
       "playerId": "104425",
@@ -40802,7 +40802,7 @@
       "hand": "R",
       "height": 185,
       "dob": "19841222",
-      "age": 35.1
+      "age": 34.2
     },
     {
       "playerId": "104468",
@@ -42517,7 +42517,7 @@
       "hand": "L",
       "height": null,
       "dob": "19860102",
-      "age": 34.1
+      "age": 33.6
     },
     {
       "playerId": "104657",
@@ -43398,7 +43398,7 @@
       "hand": "R",
       "height": 183,
       "dob": "19860618",
-      "age": 38.9
+      "age": 38.94
     },
     {
       "playerId": "104756",
@@ -46061,7 +46061,7 @@
       "hand": "R",
       "height": 188,
       "dob": "19871127",
-      "age": 32.2
+      "age": 31.9
     },
     {
       "playerId": "105054",
@@ -46143,7 +46143,7 @@
       "hand": "R",
       "height": 183,
       "dob": "19871226",
-      "age": 37.0
+      "age": 37.09
     },
     {
       "playerId": "105063",
@@ -46283,7 +46283,7 @@
       "hand": "L",
       "height": 188,
       "dob": "19880117",
-      "age": 37.3
+      "age": 36.6
     },
     {
       "playerId": "105078",
@@ -46916,7 +46916,7 @@
       "hand": "R",
       "height": 180,
       "dob": "19880518",
-      "age": 31.6
+      "age": 31.3
     },
     {
       "playerId": "105148",
@@ -46999,7 +46999,7 @@
       "hand": "R",
       "height": 185,
       "dob": "19880530",
-      "age": 36.6
+      "age": 36.68
     },
     {
       "playerId": "105157",
@@ -47292,7 +47292,7 @@
       "hand": "R",
       "height": 188,
       "dob": "19880725",
-      "age": 36.5
+      "age": 36.52
     },
     {
       "playerId": "105189",
@@ -48611,7 +48611,7 @@
       "hand": "R",
       "height": 178,
       "dob": "19890512",
-      "age": 30.8
+      "age": 30.3
     },
     {
       "playerId": "105335",
@@ -48749,7 +48749,7 @@
       "hand": "R",
       "height": 188,
       "dob": "19890604",
-      "age": 30.7
+      "age": 30.2
     },
     {
       "playerId": "105350",
@@ -48959,7 +48959,7 @@
       "hand": "L",
       "height": 191,
       "dob": "19890711",
-      "age": 35.7
+      "age": 35.72
     },
     {
       "playerId": "105374",
@@ -49469,7 +49469,7 @@
       "hand": "R",
       "height": 175,
       "dob": "19891111",
-      "age": 35.3
+      "age": 35.38
     },
     {
       "playerId": "105431",
@@ -49673,7 +49673,7 @@
       "hand": "R",
       "height": 178,
       "dob": "19891229",
-      "age": 35.5
+      "age": 35.61
     },
     {
       "playerId": "105454",
@@ -49983,7 +49983,7 @@
       "hand": "L",
       "height": 183,
       "dob": "19900227",
-      "age": 35.4
+      "age": 35.41
     },
     {
       "playerId": "105488",
@@ -50075,7 +50075,7 @@
       "hand": "R",
       "height": 183,
       "dob": "19900313",
-      "age": 29.9
+      "age": 29.4
     },
     {
       "playerId": "105498",
@@ -50594,7 +50594,7 @@
       "hand": "R",
       "height": 175,
       "dob": "19900523",
-      "age": 35.1
+      "age": 35.16
     },
     {
       "playerId": "105555",
@@ -50795,7 +50795,7 @@
       "hand": "R",
       "height": 193,
       "dob": "19900623",
-      "age": 35.0
+      "age": 35.09
     },
     {
       "playerId": "105578",
@@ -51308,7 +51308,7 @@
       "hand": "R",
       "height": 180,
       "dob": "19900919",
-      "age": 34.3
+      "age": 34.37
     },
     {
       "playerId": "105634",
@@ -51510,9 +51510,9 @@
       "tour": "ATP",
       "country": "ESA",
       "hand": "R",
-      "height": 193,
+      "height": 191,
       "dob": "19901017",
-      "age": 34.8
+      "age": 34.91
     },
     {
       "playerId": "105657",
@@ -51696,7 +51696,7 @@
       "hand": "R",
       "height": 180,
       "dob": "19901207",
-      "age": 34.8
+      "age": 34.87
     },
     {
       "playerId": "105677",
@@ -51806,7 +51806,7 @@
       "hand": "R",
       "height": 183,
       "dob": null,
-      "age": 29.1
+      "age": 28.6
     },
     {
       "playerId": "105689",
@@ -52333,7 +52333,7 @@
       "hand": "R",
       "height": 175,
       "dob": "19910409",
-      "age": 33.8
+      "age": 32.4
     },
     {
       "playerId": "105748",
@@ -54945,7 +54945,7 @@
       "hand": "R",
       "height": 175,
       "dob": "19920804",
-      "age": 33.0
+      "age": 33.11
     },
     {
       "playerId": "106034",
@@ -55038,7 +55038,7 @@
       "hand": "R",
       "height": 170,
       "dob": "19920816",
-      "age": 32.4
+      "age": 32.49
     },
     {
       "playerId": "106044",
@@ -55296,7 +55296,7 @@
       "hand": "R",
       "height": 196,
       "dob": "19921021",
-      "age": 32.9
+      "age": 32.98
     },
     {
       "playerId": "106072",
@@ -55334,7 +55334,7 @@
       "hand": "R",
       "height": 183,
       "dob": "19921104",
-      "age": 32.2
+      "age": 32.24
     },
     {
       "playerId": "106076",
@@ -55755,7 +55755,7 @@
       "hand": "R",
       "height": 191,
       "dob": "19930127",
-      "age": 32.6
+      "age": 32.64
     },
     {
       "playerId": "106122",
@@ -56019,7 +56019,7 @@
       "hand": "R",
       "height": null,
       "dob": "19930327",
-      "age": 26.9
+      "age": 26.0
     },
     {
       "playerId": "106151",
@@ -56248,7 +56248,7 @@
       "hand": "R",
       "height": 189,
       "dob": "19930428",
-      "age": 31.7
+      "age": 28.3
     },
     {
       "playerId": "106176",
@@ -56359,7 +56359,7 @@
       "hand": "R",
       "height": 188,
       "dob": "19930522",
-      "age": 31.6
+      "age": 31.7
     },
     {
       "playerId": "106188",
@@ -56932,7 +56932,7 @@
       "hand": "R",
       "height": 178,
       "dob": "19931005",
-      "age": 26.3
+      "age": 25.9
     },
     {
       "playerId": "106250",
@@ -57070,7 +57070,7 @@
       "hand": "R",
       "height": 183,
       "dob": "19931113",
-      "age": 31.5
+      "age": 31.51
     },
     {
       "playerId": "106265",
@@ -57365,7 +57365,7 @@
       "hand": "R",
       "height": 183,
       "dob": "19940216",
-      "age": 30.9
+      "age": 30.95
     },
     {
       "playerId": "106297",
@@ -57384,7 +57384,7 @@
       "hand": "R",
       "height": 185,
       "dob": "19940223",
-      "age": 30.9
+      "age": 30.93
     },
     {
       "playerId": "106299",
@@ -57494,7 +57494,7 @@
       "hand": "R",
       "height": 193,
       "dob": "19940324",
-      "age": 31.0
+      "age": 31.02
     },
     {
       "playerId": "106311",
@@ -58022,7 +58022,7 @@
       "hand": "R",
       "height": 188,
       "dob": "19941108",
-      "age": 30.2
+      "age": 30.23
     },
     {
       "playerId": "106369",
@@ -58205,7 +58205,7 @@
       "hand": "R",
       "height": null,
       "dob": "19950214",
-      "age": 25.0
+      "age": 24.5
     },
     {
       "playerId": "106389",
@@ -58326,7 +58326,7 @@
       "hand": "R",
       "height": 193,
       "dob": "19950427",
-      "age": 30.6
+      "age": 30.7
     },
     {
       "playerId": "106402",
@@ -58603,7 +58603,7 @@
       "hand": "R",
       "height": 188,
       "dob": "19961114",
-      "age": 28.7
+      "age": 28.77
     },
     {
       "playerId": "106433",
@@ -79349,7 +79349,7 @@
       "hand": "R",
       "height": 188,
       "dob": "19930106",
-      "age": 27.1
+      "age": 26.6
     },
     {
       "playerId": "108740",
@@ -79566,7 +79566,7 @@
       "hand": "U",
       "height": null,
       "dob": "19941201",
-      "age": 25.2
+      "age": 24.3
     },
     {
       "playerId": "108764",
@@ -82170,7 +82170,7 @@
       "hand": "R",
       "height": 183,
       "dob": "19941106",
-      "age": 30.2
+      "age": 30.24
     },
     {
       "playerId": "109055",
@@ -88305,7 +88305,7 @@
       "hand": "L",
       "height": 188,
       "dob": "19950615",
-      "age": 29.9
+      "age": 29.95
     },
     {
       "playerId": "109740",
@@ -100966,7 +100966,7 @@
       "hand": "R",
       "height": 201,
       "dob": "19960505",
-      "age": 29.1
+      "age": 29.15
     },
     {
       "playerId": "111154",
@@ -103666,7 +103666,7 @@
       "hand": "R",
       "height": 183,
       "dob": "19960527",
-      "age": 28.7
+      "age": 28.77
     },
     {
       "playerId": "111455",
@@ -104804,7 +104804,7 @@
       "hand": "R",
       "height": 188,
       "dob": "19980110",
-      "age": 27.9
+      "age": 28.0
     },
     {
       "playerId": "111582",
@@ -106836,7 +106836,7 @@
       "hand": "R",
       "height": 178,
       "dob": "19961003",
-      "age": 28.9
+      "age": 28.96
     },
     {
       "playerId": "111807",
@@ -155287,7 +155287,7 @@
       "hand": "L",
       "height": 183,
       "dob": "19970518",
-      "age": 27.6
+      "age": 27.66
     },
     {
       "playerId": "117358",
@@ -182878,7 +182878,7 @@
       "hand": "R",
       "height": 185,
       "dob": "19891028",
-      "age": 30.2
+      "age": 29.9
     },
     {
       "playerId": "120425",
@@ -197741,7 +197741,7 @@
       "hand": "R",
       "height": 191,
       "dob": "19961024",
-      "age": 28.8
+      "age": 28.88
     },
     {
       "playerId": "122079",
@@ -202127,10 +202127,10 @@
       "name": "Abdulmalek Burasais",
       "tour": "ATP",
       "country": "KSA",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "19911101",
-      "age": 33.2
+      "age": 33.25
     },
     {
       "playerId": "122568",
@@ -212747,7 +212747,7 @@
       "hand": "R",
       "height": 191,
       "dob": "19960618",
-      "age": 29.1
+      "age": 29.18
     },
     {
       "playerId": "123756",
@@ -213235,7 +213235,7 @@
       "hand": "L",
       "height": 191,
       "dob": "19961104",
-      "age": 28.5
+      "age": 28.54
     },
     {
       "playerId": "123810",
@@ -214246,7 +214246,7 @@
       "hand": "R",
       "height": 191,
       "dob": "19950128",
-      "age": 30.4
+      "age": 30.46
     },
     {
       "playerId": "123922",
@@ -214807,7 +214807,7 @@
       "hand": "R",
       "height": 191,
       "dob": "19941024",
-      "age": 30.8
+      "age": 30.89
     },
     {
       "playerId": "123984",
@@ -215161,7 +215161,7 @@
       "hand": "R",
       "height": 170,
       "dob": "19951030",
-      "age": 29.2
+      "age": 29.26
     },
     {
       "playerId": "124023",
@@ -216353,7 +216353,7 @@
       "hand": "R",
       "height": 185,
       "dob": "19970114",
-      "age": 28.0
+      "age": 26.6
     },
     {
       "playerId": "124155",
@@ -231185,11 +231185,11 @@
       "playerId": "125833",
       "name": "Mert Naci Turker",
       "tour": "ATP",
-      "country": "TUR",
-      "hand": "U",
+      "country": "",
+      "hand": null,
       "height": null,
       "dob": "19980816",
-      "age": 26.4
+      "age": 26.46
     },
     {
       "playerId": "125834",
@@ -234518,7 +234518,7 @@
       "hand": "R",
       "height": 183,
       "dob": "19960305",
-      "age": 29.5
+      "age": 29.52
     },
     {
       "playerId": "126210",
@@ -238526,7 +238526,7 @@
       "hand": "R",
       "height": 183,
       "dob": "19980727",
-      "age": 26.9
+      "age": 26.93
     },
     {
       "playerId": "126653",
@@ -238624,7 +238624,7 @@
       "tour": "ATP",
       "country": "ARG",
       "hand": "R",
-      "height": 191,
+      "height": 188,
       "dob": "19970124",
       "age": 28.5
     },
@@ -239607,9 +239607,9 @@
       "tour": "ATP",
       "country": "GRE",
       "hand": "R",
-      "height": null,
+      "height": 178,
       "dob": "19980719",
-      "age": 26.5
+      "age": 26.54
     },
     {
       "playerId": "126773",
@@ -244689,7 +244689,7 @@
       "hand": "R",
       "height": 196,
       "dob": "19980227",
-      "age": 27.2
+      "age": 27.22
     },
     {
       "playerId": "127340",
@@ -248470,7 +248470,7 @@
       "hand": "R",
       "height": 193,
       "dob": "19980322",
-      "age": 27.4
+      "age": 27.48
     },
     {
       "playerId": "127761",
@@ -285615,7 +285615,7 @@
       "hand": "R",
       "height": 198,
       "dob": "19951115",
-      "age": 29.2
+      "age": 29.24
     },
     {
       "playerId": "131906",
@@ -286031,7 +286031,7 @@
       "hand": "R",
       "height": null,
       "dob": "19950709",
-      "age": 30.1
+      "age": 30.18
     },
     {
       "playerId": "131952",
@@ -294845,7 +294845,7 @@
       "hand": "R",
       "height": null,
       "dob": "19971005",
-      "age": 22.4
+      "age": 21.9
     },
     {
       "playerId": "132933",
@@ -296197,7 +296197,7 @@
       "hand": "R",
       "height": 175,
       "dob": "19971113",
-      "age": 27.8
+      "age": 27.83
     },
     {
       "playerId": "133083",
@@ -303841,7 +303841,7 @@
       "hand": "R",
       "height": 183,
       "dob": "19951013",
-      "age": 29.2
+      "age": 28.9
     },
     {
       "playerId": "133934",
@@ -308561,7 +308561,7 @@
       "hand": "R",
       "height": 185,
       "dob": "19970714",
-      "age": 27.8
+      "age": 27.81
     },
     {
       "playerId": "134458",
@@ -326378,7 +326378,7 @@
       "hand": "L",
       "height": 180,
       "dob": "19940429",
-      "age": 30.7
+      "age": 30.75
     },
     {
       "playerId": "136441",
@@ -344767,7 +344767,7 @@
       "hand": "R",
       "height": 188,
       "dob": "19951220",
-      "age": 29.1
+      "age": 29.12
     },
     {
       "playerId": "138486",
@@ -399854,7 +399854,7 @@
       "hand": "L",
       "height": 188,
       "dob": "19970606",
-      "age": 27.8
+      "age": 27.82
     },
     {
       "playerId": "144657",
@@ -400315,9 +400315,9 @@
       "tour": "ATP",
       "country": "SWE",
       "hand": "R",
-      "height": 183,
+      "height": 185,
       "dob": "19980909",
-      "age": 27.0
+      "age": 27.09
     },
     {
       "playerId": "144708",
@@ -400679,7 +400679,7 @@
       "hand": "R",
       "height": 193,
       "dob": "19961018",
-      "age": 28.2
+      "age": 28.29
     },
     {
       "playerId": "144748",
@@ -400689,7 +400689,7 @@
       "hand": "R",
       "height": 185,
       "dob": "19960929",
-      "age": 28.3
+      "age": 28.34
     },
     {
       "playerId": "144749",
@@ -400708,7 +400708,7 @@
       "hand": "R",
       "height": 193,
       "dob": "19970224",
-      "age": 28.4
+      "age": 28.5
     },
     {
       "playerId": "144751",
@@ -401400,7 +401400,7 @@
       "hand": "L",
       "height": 188,
       "dob": "19970326",
-      "age": 27.9
+      "age": 27.92
     },
     {
       "playerId": "144827",
@@ -402509,7 +402509,7 @@
       "hand": "R",
       "height": 183,
       "dob": "19990302",
-      "age": 24.9
+      "age": 26.54
     },
     {
       "playerId": "144950",
@@ -402837,7 +402837,7 @@
       "hand": "R",
       "height": 180,
       "dob": "19990127",
-      "age": 26.6
+      "age": 26.63
     },
     {
       "playerId": "144986",
@@ -435149,9 +435149,9 @@
       "tour": "ATP",
       "country": "SUI",
       "hand": "R",
-      "height": null,
+      "height": 191,
       "dob": "20070125",
-      "age": 18.7
+      "age": 18.73
     },
     {
       "playerId": "148680",
@@ -439326,10 +439326,10 @@
       "name": "Aaron Gil Garcia",
       "tour": "ATP",
       "country": "LUX",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "20031002",
-      "age": 21.9
+      "age": 21.95
     },
     {
       "playerId": "149153",
@@ -440326,10 +440326,10 @@
       "name": "Fadi Bidan",
       "tour": "ATP",
       "country": "LBN",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "20060101",
-      "age": 19.6
+      "age": 19.7
     },
     {
       "playerId": "149267",
@@ -440484,7 +440484,7 @@
       "hand": "U",
       "height": null,
       "dob": "20030721",
-      "age": 21.5
+      "age": 21.53
     },
     {
       "playerId": "149284",
@@ -467763,7 +467763,7 @@
       "hand": "L",
       "height": 188,
       "dob": "20000105",
-      "age": 25.0
+      "age": 25.07
     },
     {
       "playerId": "200076",
@@ -469612,7 +469612,7 @@
       "hand": "R",
       "height": 193,
       "dob": "19960903",
-      "age": 28.3
+      "age": 27.4
     },
     {
       "playerId": "200280",
@@ -469821,7 +469821,7 @@
       "hand": "R",
       "height": 191,
       "dob": "19981118",
-      "age": 26.3
+      "age": 26.37
     },
     {
       "playerId": "200304",
@@ -470024,7 +470024,7 @@
       "hand": "R",
       "height": 188,
       "dob": "19990402",
-      "age": 26.5
+      "age": 26.53
     },
     {
       "playerId": "200326",
@@ -470061,7 +470061,7 @@
       "hand": "R",
       "height": 175,
       "dob": "19980831",
-      "age": 27.1
+      "age": 27.14
     },
     {
       "playerId": "200330",
@@ -470116,7 +470116,7 @@
       "hand": "R",
       "height": 185,
       "dob": "19980219",
-      "age": 27.0
+      "age": 27.01
     },
     {
       "playerId": "200336",
@@ -470563,7 +470563,7 @@
       "hand": "R",
       "height": 183,
       "dob": "19990413",
-      "age": 26.5
+      "age": 26.56
     },
     {
       "playerId": "200386",
@@ -471170,9 +471170,9 @@
       "tour": "ATP",
       "country": "GER",
       "hand": "R",
-      "height": 188,
+      "height": 191,
       "dob": "19990717",
-      "age": 25.9
+      "age": 25.99
     },
     {
       "playerId": "200453",
@@ -472401,7 +472401,7 @@
       "hand": "R",
       "height": 185,
       "dob": "19980406",
-      "age": 27.3
+      "age": 27.38
     },
     {
       "playerId": "200588",
@@ -472610,7 +472610,7 @@
       "hand": "R",
       "height": 180,
       "dob": "19990430",
-      "age": 26.1
+      "age": 26.17
     },
     {
       "playerId": "200611",
@@ -472620,7 +472620,7 @@
       "hand": "R",
       "height": 193,
       "dob": "19981002",
-      "age": 26.4
+      "age": 26.49
     },
     {
       "playerId": "200612",
@@ -473101,7 +473101,7 @@
       "hand": "R",
       "height": 183,
       "dob": "19980124",
-      "age": 27.0
+      "age": 27.02
     },
     {
       "playerId": "200667",
@@ -473157,7 +473157,7 @@
       "hand": "R",
       "height": 180,
       "dob": "20010201",
-      "age": 24.5
+      "age": 24.61
     },
     {
       "playerId": "200673",
@@ -485531,7 +485531,7 @@
       "hand": "R",
       "height": 175,
       "dob": "20010512",
-      "age": 23.7
+      "age": 23.72
     },
     {
       "playerId": "202091",
@@ -486203,7 +486203,7 @@
       "hand": "R",
       "height": null,
       "dob": "19990516",
-      "age": 20.7
+      "age": 19.8
     },
     {
       "playerId": "202166",
@@ -487390,10 +487390,10 @@
       "name": "Dan Martin",
       "tour": "ATP",
       "country": "CAN",
-      "hand": "U",
-      "height": null,
+      "hand": "R",
+      "height": 175,
       "dob": "19990509",
-      "age": 26.2
+      "age": 26.22
     },
     {
       "playerId": "202298",
@@ -488093,7 +488093,7 @@
       "hand": "R",
       "height": 183,
       "dob": "20001124",
-      "age": 24.1
+      "age": 24.19
     },
     {
       "playerId": "202375",
@@ -488988,7 +488988,7 @@
       "tour": "ATP",
       "country": "RSA",
       "hand": "R",
-      "height": null,
+      "height": 180,
       "dob": "20001110",
       "age": 25.2
     },
@@ -523439,7 +523439,7 @@
       "hand": "R",
       "height": 188,
       "dob": "20010424",
-      "age": 23.7
+      "age": 23.77
     },
     {
       "playerId": "206471",
@@ -525027,7 +525027,7 @@
       "hand": "R",
       "height": null,
       "dob": "19990702",
-      "age": 26.1
+      "age": 26.2
     },
     {
       "playerId": "206647",
@@ -525949,7 +525949,7 @@
       "hand": "L",
       "height": 183,
       "dob": "20011207",
-      "age": 23.8
+      "age": 23.85
     },
     {
       "playerId": "206749",
@@ -525968,7 +525968,7 @@
       "hand": "L",
       "height": 188,
       "dob": "20000512",
-      "age": 25.3
+      "age": 25.34
     },
     {
       "playerId": "206751",
@@ -527212,7 +527212,7 @@
       "hand": "R",
       "height": 180,
       "dob": "20010613",
-      "age": 23.6
+      "age": 23.66
     },
     {
       "playerId": "206890",
@@ -527348,7 +527348,7 @@
       "hand": "R",
       "height": 180,
       "dob": "20010226",
-      "age": 23.8
+      "age": 23.88
     },
     {
       "playerId": "206905",
@@ -529885,7 +529885,7 @@
       "hand": "R",
       "height": 188,
       "dob": "20010205",
-      "age": 23.9
+      "age": 23.99
     },
     {
       "playerId": "207214",
@@ -534545,7 +534545,7 @@
       "hand": "R",
       "height": 188,
       "dob": "20010421",
-      "age": 24.3
+      "age": 24.34
     },
     {
       "playerId": "207730",
@@ -535045,7 +535045,7 @@
       "hand": "R",
       "height": 188,
       "dob": "20010419",
-      "age": 24.1
+      "age": 24.2
     },
     {
       "playerId": "207786",
@@ -535071,9 +535071,9 @@
       "tour": "ATP",
       "country": "THA",
       "hand": "R",
-      "height": null,
+      "height": 168,
       "dob": "19990909",
-      "age": 25.3
+      "age": 25.4
     },
     {
       "playerId": "207789",
@@ -535128,7 +535128,7 @@
       "hand": "R",
       "height": 188,
       "dob": "20010418",
-      "age": 23.9
+      "age": 23.95
     },
     {
       "playerId": "207795",
@@ -535156,7 +535156,7 @@
       "hand": "R",
       "height": 183,
       "dob": "20010310",
-      "age": 19.6
+      "age": 18.4
     },
     {
       "playerId": "207798",
@@ -535493,7 +535493,7 @@
       "hand": "R",
       "height": 175,
       "dob": "19990623",
-      "age": 26.0
+      "age": 23.1
     },
     {
       "playerId": "207835",
@@ -535659,7 +535659,7 @@
       "hand": "R",
       "height": null,
       "dob": "20010320",
-      "age": 18.9
+      "age": 18.4
     },
     {
       "playerId": "207853",
@@ -535921,7 +535921,7 @@
       "hand": "U",
       "height": null,
       "dob": "20020305",
-      "age": 22.8
+      "age": 22.91
     },
     {
       "playerId": "207882",
@@ -536153,10 +536153,10 @@
       "name": "Arda Azkara",
       "tour": "ATP",
       "country": "TUR",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "20030314",
-      "age": 22.4
+      "age": 22.5
     },
     {
       "playerId": "207908",
@@ -536733,10 +536733,10 @@
       "name": "Xavier Lawrence",
       "tour": "ATP",
       "country": "BAR",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "19981222",
-      "age": 26.0
+      "age": 26.11
     },
     {
       "playerId": "207972",
@@ -537019,7 +537019,7 @@
       "hand": "R",
       "height": 180,
       "dob": "20020204",
-      "age": 23.2
+      "age": 23.21
     },
     {
       "playerId": "208005",
@@ -537240,7 +537240,7 @@
       "hand": "R",
       "height": 178,
       "dob": "20020416",
-      "age": 23.3
+      "age": 23.41
     },
     {
       "playerId": "208030",
@@ -537476,7 +537476,7 @@
       "hand": "R",
       "height": 188,
       "dob": "19990118",
-      "age": 26.0
+      "age": 26.04
     },
     {
       "playerId": "208056",
@@ -539058,7 +539058,7 @@
       "hand": "R",
       "height": 185,
       "dob": "20020817",
-      "age": 22.9
+      "age": 22.91
     },
     {
       "playerId": "208231",
@@ -539503,7 +539503,7 @@
       "hand": "R",
       "height": 183,
       "dob": "20001207",
-      "age": 24.0
+      "age": 24.06
     },
     {
       "playerId": "208280",
@@ -540476,7 +540476,7 @@
       "hand": "R",
       "height": 183,
       "dob": "19990729",
-      "age": 26.1
+      "age": 26.16
     },
     {
       "playerId": "208390",
@@ -540675,7 +540675,7 @@
       "hand": "R",
       "height": null,
       "dob": "20010602",
-      "age": 24.2
+      "age": 24.28
     },
     {
       "playerId": "208412",
@@ -540703,7 +540703,7 @@
       "hand": "R",
       "height": null,
       "dob": "20021122",
-      "age": 22.1
+      "age": 22.2
     },
     {
       "playerId": "208415",
@@ -541344,7 +541344,7 @@
       "hand": "R",
       "height": 185,
       "dob": "19970107",
-      "age": 28.0
+      "age": 28.07
     },
     {
       "playerId": "208486",
@@ -541498,7 +541498,7 @@
       "hand": "L",
       "height": 183,
       "dob": "20020816",
-      "age": 22.9
+      "age": 22.91
     },
     {
       "playerId": "208503",
@@ -542408,9 +542408,9 @@
       "tour": "ATP",
       "country": "CAN",
       "hand": "R",
-      "height": 180,
+      "height": 183,
       "dob": "20001224",
-      "age": 24.7
+      "age": 24.72
     },
     {
       "playerId": "208604",
@@ -542861,7 +542861,7 @@
       "hand": "R",
       "height": 180,
       "dob": "20001029",
-      "age": 24.1
+      "age": 24.19
     },
     {
       "playerId": "208654",
@@ -545109,7 +545109,7 @@
       "hand": "L",
       "height": 198,
       "dob": "20020122",
-      "age": 23.4
+      "age": 23.44
     },
     {
       "playerId": "208903",
@@ -545161,10 +545161,10 @@
       "name": "Rafael De Alba",
       "tour": "ATP",
       "country": "MEX",
-      "hand": "U",
-      "height": null,
+      "hand": "R",
+      "height": 175,
       "dob": null,
-      "age": null
+      "age": 22.89
     },
     {
       "playerId": "208909",
@@ -546640,10 +546640,10 @@
       "name": "Ethan Denzel Sibanda",
       "tour": "ATP",
       "country": "ZIM",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "20040611",
-      "age": 20.6
+      "age": 20.64
     },
     {
       "playerId": "209077",
@@ -547026,7 +547026,7 @@
       "hand": "R",
       "height": 191,
       "dob": "20030505",
-      "age": 22.3
+      "age": 22.36
     },
     {
       "playerId": "209121",
@@ -547386,7 +547386,7 @@
       "tour": "ATP",
       "country": "SWE",
       "hand": "U",
-      "height": null,
+      "height": 191,
       "dob": "20011022",
       "age": 24.2
     },
@@ -547892,11 +547892,11 @@
       "playerId": "209225",
       "name": "Martin Antonio Vergara Del Puerto",
       "tour": "ATP",
-      "country": "PAR",
-      "hand": "U",
+      "country": "PRY",
+      "hand": "L",
       "height": null,
       "dob": "20040421",
-      "age": 21.3
+      "age": 21.39
     },
     {
       "playerId": "209226",
@@ -548086,7 +548086,7 @@
       "tour": "ATP",
       "country": "MEX",
       "hand": "U",
-      "height": null,
+      "height": 183,
       "dob": "20010526",
       "age": 24.6
     },
@@ -548207,7 +548207,7 @@
       "hand": "L",
       "height": 180,
       "dob": "20020104",
-      "age": 23.5
+      "age": 23.56
     },
     {
       "playerId": "209262",
@@ -548718,7 +548718,7 @@
       "hand": "R",
       "height": null,
       "dob": "20030307",
-      "age": 21.8
+      "age": 21.91
     },
     {
       "playerId": "209319",
@@ -548791,7 +548791,7 @@
       "hand": "R",
       "height": 188,
       "dob": "20020816",
-      "age": 22.9
+      "age": 22.93
     },
     {
       "playerId": "209327",
@@ -549106,9 +549106,9 @@
       "tour": "ATP",
       "country": "GRE",
       "hand": "R",
-      "height": null,
+      "height": 193,
       "dob": "20010407",
-      "age": 23.8
+      "age": 23.82
     },
     {
       "playerId": "209363",
@@ -549463,7 +549463,7 @@
       "hand": "L",
       "height": 180,
       "dob": "20031116",
-      "age": 21.2
+      "age": 20.3
     },
     {
       "playerId": "209407",
@@ -553177,7 +553177,7 @@
       "hand": "R",
       "height": 183,
       "dob": "20030515",
-      "age": 22.4
+      "age": 22.41
     },
     {
       "playerId": "209865",
@@ -553236,7 +553236,7 @@
       "hand": "U",
       "height": null,
       "dob": "20030109",
-      "age": 22.0
+      "age": 22.06
     },
     {
       "playerId": "209871",
@@ -553246,7 +553246,7 @@
       "hand": "R",
       "height": 185,
       "dob": "19990304",
-      "age": 25.9
+      "age": 25.5
     },
     {
       "playerId": "209872",
@@ -553422,7 +553422,7 @@
       "hand": "R",
       "height": 185,
       "dob": "20040713",
-      "age": 21.0
+      "age": 21.02
     },
     {
       "playerId": "209891",
@@ -553577,7 +553577,7 @@
       "hand": "R",
       "height": 71,
       "dob": "20031202",
-      "age": 21.7
+      "age": 21.78
     },
     {
       "playerId": "209908",
@@ -553898,7 +553898,7 @@
       "hand": "R",
       "height": 188,
       "dob": "20020320",
-      "age": 22.8
+      "age": 22.87
     },
     {
       "playerId": "209944",
@@ -554080,7 +554080,7 @@
       "hand": "U",
       "height": null,
       "dob": "19990617",
-      "age": 25.6
+      "age": 25.2
     },
     {
       "playerId": "209965",
@@ -554407,9 +554407,9 @@
       "tour": "ATP",
       "country": "IND",
       "hand": "R",
-      "height": 188,
+      "height": 185,
       "dob": "20030630",
-      "age": 21.5
+      "age": 21.59
     },
     {
       "playerId": "210001",
@@ -554755,7 +554755,7 @@
       "hand": "R",
       "height": 173,
       "dob": "20030819",
-      "age": 22.0
+      "age": 22.07
     },
     {
       "playerId": "210040",
@@ -555327,7 +555327,7 @@
       "hand": "R",
       "height": 196,
       "dob": "20041107",
-      "age": 20.2
+      "age": 20.23
     },
     {
       "playerId": "210107",
@@ -555517,10 +555517,10 @@
       "name": "Saud Alhogbani",
       "tour": "ATP",
       "country": "KSA",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "20030115",
-      "age": 22.0
+      "age": 22.05
     },
     {
       "playerId": "210129",
@@ -555648,7 +555648,7 @@
       "hand": "R",
       "height": 183,
       "dob": "20040401",
-      "age": 21.4
+      "age": 21.45
     },
     {
       "playerId": "210143",
@@ -556164,7 +556164,7 @@
       "hand": "R",
       "height": 180,
       "dob": "20040415",
-      "age": 21.3
+      "age": 21.41
     },
     {
       "playerId": "210201",
@@ -556392,7 +556392,7 @@
       "hand": "R",
       "height": null,
       "dob": "20041127",
-      "age": 20.1
+      "age": 20.18
     },
     {
       "playerId": "210228",
@@ -556899,10 +556899,10 @@
       "name": "Pijus Vaitiekunas",
       "tour": "ATP",
       "country": "LTU",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "20030227",
-      "age": 22.5
+      "age": 22.54
     },
     {
       "playerId": "210285",
@@ -557120,7 +557120,7 @@
       "hand": "U",
       "height": null,
       "dob": "20041104",
-      "age": 20.8
+      "age": 20.86
     },
     {
       "playerId": "210309",
@@ -557157,7 +557157,7 @@
       "hand": "R",
       "height": 191,
       "dob": "20050210",
-      "age": 19.9
+      "age": 19.97
     },
     {
       "playerId": "210313",
@@ -557203,7 +557203,7 @@
       "hand": "R",
       "height": 188,
       "dob": "20030705",
-      "age": 22.0
+      "age": 22.03
     },
     {
       "playerId": "210318",
@@ -558550,10 +558550,10 @@
       "name": "Oliver Tarvet",
       "tour": "ATP",
       "country": "GBR",
-      "hand": "U",
-      "height": null,
+      "hand": "R",
+      "height": 185,
       "dob": "20031029",
-      "age": 21.6
+      "age": 21.67
     },
     {
       "playerId": "210473",
@@ -558790,7 +558790,7 @@
       "hand": "R",
       "height": 183,
       "dob": "20041001",
-      "age": 20.3
+      "age": 20.33
     },
     {
       "playerId": "210499",
@@ -559169,9 +559169,9 @@
       "tour": "ATP",
       "country": "MEX",
       "hand": "R",
-      "height": null,
+      "height": 175,
       "dob": "20040903",
-      "age": 20.8
+      "age": 20.86
     },
     {
       "playerId": "210546",
@@ -559321,11 +559321,11 @@
       "playerId": "210563",
       "name": "Eugenio Gonzalez Fitzmaurice",
       "tour": "ATP",
-      "country": "USA",
-      "hand": "U",
+      "country": "MEX",
+      "hand": null,
       "height": null,
       "dob": "20030406",
-      "age": 21.8
+      "age": 21.83
     },
     {
       "playerId": "210564",
@@ -560007,10 +560007,10 @@
       "name": "Huzaifa Abdul Rehman",
       "tour": "ATP",
       "country": "PAK",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "20021128",
-      "age": 22.7
+      "age": 22.79
     },
     {
       "playerId": "210641",
@@ -560054,7 +560054,7 @@
       "tour": "ATP",
       "country": "ISR",
       "hand": "U",
-      "height": null,
+      "height": 178,
       "dob": "20050703",
       "age": 20.5
     },
@@ -560838,7 +560838,7 @@
       "tour": "ATP",
       "country": "SLO",
       "hand": "R",
-      "height": null,
+      "height": 188,
       "dob": "20010629",
       "age": 24.5
     },
@@ -567163,7 +567163,7 @@
       "hand": "R",
       "height": 180,
       "dob": "20050919",
-      "age": 20.0
+      "age": 20.07
     },
     {
       "playerId": "211452",
@@ -567713,7 +567713,7 @@
       "tour": "ATP",
       "country": "GER",
       "hand": "U",
-      "height": null,
+      "height": 185,
       "dob": "20071001",
       "age": 18.6
     },
@@ -567860,7 +567860,7 @@
       "hand": "R",
       "height": 191,
       "dob": "20060721",
-      "age": 19.1
+      "age": 19.15
     },
     {
       "playerId": "211531",
@@ -568214,7 +568214,7 @@
       "hand": "U",
       "height": null,
       "dob": "20060911",
-      "age": 18.9
+      "age": 19.01
     },
     {
       "playerId": "211571",
@@ -568224,7 +568224,7 @@
       "hand": "U",
       "height": null,
       "dob": "20050905",
-      "age": 19.3
+      "age": 19.41
     },
     {
       "playerId": "211572",
@@ -568244,7 +568244,7 @@
       "hand": "U",
       "height": null,
       "dob": "20031220",
-      "age": 21.1
+      "age": 21.12
     },
     {
       "playerId": "211574",
@@ -568557,10 +568557,10 @@
       "name": "Andreas Timini",
       "tour": "ATP",
       "country": "CYP",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "20060626",
-      "age": 18.5
+      "age": 18.6
     },
     {
       "playerId": "211611",
@@ -568622,7 +568622,7 @@
       "tour": "ATP",
       "country": "CZE",
       "hand": "U",
-      "height": null,
+      "height": 178,
       "dob": "20070802",
       "age": 18.5
     },
@@ -568814,7 +568814,7 @@
       "hand": "L",
       "height": null,
       "dob": "20040623",
-      "age": 21.2
+      "age": 21.22
     },
     {
       "playerId": "211639",
@@ -568930,7 +568930,7 @@
       "tour": "ATP",
       "country": "BUL",
       "hand": "U",
-      "height": null,
+      "height": 185,
       "dob": "20070514",
       "age": 18.7
     },
@@ -569077,7 +569077,7 @@
       "hand": "R",
       "height": null,
       "dob": "20060424",
-      "age": 18.7
+      "age": 18.78
     },
     {
       "playerId": "211670",
@@ -571117,7 +571117,7 @@
       "hand": "L",
       "height": 193,
       "dob": "20060329",
-      "age": 19.2
+      "age": 19.25
     },
     {
       "playerId": "211903",
@@ -572382,7 +572382,7 @@
       "hand": "R",
       "height": 193,
       "dob": "20050314",
-      "age": 20.5
+      "age": 20.53
     },
     {
       "playerId": "212045",
@@ -572717,7 +572717,7 @@
       "hand": "L",
       "height": 188,
       "dob": "20060127",
-      "age": 19.4
+      "age": 19.48
     },
     {
       "playerId": "212083",
@@ -574265,7 +574265,7 @@
       "tour": "ATP",
       "country": "USA",
       "hand": "U",
-      "height": null,
+      "height": 183,
       "dob": "20030305",
       "age": 23.0
     },
@@ -576213,10 +576213,10 @@
       "name": "William Rejchtman Vinciguerra",
       "tour": "ATP",
       "country": "SWE",
-      "hand": "U",
-      "height": null,
+      "hand": "L",
+      "height": 178,
       "dob": "20070210",
-      "age": 18.4
+      "age": 18.42
     },
     {
       "playerId": "212479",
@@ -576691,10 +576691,10 @@
       "name": "Nicolas Arseneault",
       "tour": "ATP",
       "country": "CAN",
-      "hand": "U",
-      "height": null,
+      "hand": "L",
+      "height": 183,
       "dob": "20070118",
-      "age": 18.5
+      "age": 18.52
     },
     {
       "playerId": "212532",
@@ -576711,7 +576711,7 @@
       "tour": "ATP",
       "country": "EST",
       "hand": "U",
-      "height": null,
+      "height": 183,
       "dob": "20050510",
       "age": 20.7
     },
@@ -578825,10 +578825,10 @@
       "name": "Amir Omarkhanov",
       "tour": "ATP",
       "country": "KAZ",
-      "hand": "U",
-      "height": null,
+      "hand": "R",
+      "height": 180,
       "dob": "20071117",
-      "age": 17.9
+      "age": 17.91
     },
     {
       "playerId": "212789",
@@ -580222,11 +580222,11 @@
       "playerId": "212949",
       "name": "Ziga Sesko",
       "tour": "ATP",
-      "country": "SLO",
-      "hand": "U",
+      "country": "SVN",
+      "hand": null,
       "height": null,
       "dob": "20080727",
-      "age": 17.1
+      "age": 17.13
     },
     {
       "playerId": "212950",
@@ -580423,10 +580423,10 @@
       "name": "Tsz Fu Wong",
       "tour": "ATP",
       "country": "HKG",
-      "hand": "U",
-      "height": null,
+      "hand": "R",
+      "height": 175,
       "dob": "20050924",
-      "age": 19.9
+      "age": 19.97
     },
     {
       "playerId": "212972",
@@ -580757,20 +580757,20 @@
       "name": "Leo Matthysen",
       "tour": "ATP",
       "country": "RSA",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "20060726",
-      "age": 19.1
+      "age": 19.14
     },
     {
       "playerId": "213010",
       "name": "Marc Van Der Merwe",
       "tour": "ATP",
       "country": "RSA",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "19940818",
-      "age": 31.0
+      "age": 31.07
     },
     {
       "playerId": "213011",
@@ -586633,10 +586633,10 @@
       "name": "Connor Doig",
       "tour": "ATP",
       "country": "RSA",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": null,
-      "age": null
+      "age": 17.66
     },
     {
       "playerId": "213692",
@@ -586923,20 +586923,20 @@
       "name": "Stephen Slocombe",
       "tour": "ATP",
       "country": "BAR",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "20030331",
-      "age": 22.4
+      "age": 22.45
     },
     {
       "playerId": "213724",
       "name": "Ahmad Nael Qureshi",
       "tour": "ATP",
       "country": "PAK",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "20060715",
-      "age": 18.5
+      "age": null
     },
     {
       "playerId": "213725",
@@ -586971,30 +586971,30 @@
       "name": "Ilie Cazac",
       "tour": "ATP",
       "country": "MDA",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "20060729",
-      "age": 18.4
+      "age": 18.51
     },
     {
       "playerId": "213729",
       "name": "Abdulmajeed Bukhari",
       "tour": "ATP",
       "country": "KSA",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "19990204",
-      "age": 25.9
+      "age": 25.99
     },
     {
       "playerId": "213730",
       "name": "David Ekpenyong",
       "tour": "ATP",
       "country": "NGR",
-      "hand": "U",
+      "hand": "R",
       "height": null,
       "dob": "20051230",
-      "age": 19.0
+      "age": 19.09
     },
     {
       "playerId": "213731",
@@ -587020,10 +587020,10 @@
       "name": "Ronan Tashinga Mtisi",
       "tour": "ATP",
       "country": "ZIM",
-      "hand": "U",
+      "hand": null,
       "height": null,
       "dob": "20071216",
-      "age": 17.1
+      "age": 17.13
     },
     {
       "playerId": "213734",
