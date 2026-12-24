@@ -1,173 +1,173 @@
 {
-  "generatedAt": "2026-12-24T11:27:48.681626+00:00",
+  "generatedAt": "2026-12-24T11:47:56.251929+00:00",
   "source": "Mission 1000 Data Engine v3.1",
   "players": [
     {
       "name": "Kei Nishikori",
       "tour": "ATP",
-      "matchesWithStats": 119,
-      "holdPct": 77.6,
-      "breakPct": 25.0,
-      "firstServeWonPct": 66.9,
+      "matchesWithStats": 125,
+      "holdPct": 77.0,
+      "breakPct": 24.9,
+      "firstServeWonPct": 66.7,
       "returnPointsWonPct": 38.8
     },
     {
       "name": "Daniil Medvedev",
       "tour": "ATP",
-      "matchesWithStats": 469,
-      "holdPct": 84.2,
-      "breakPct": 28.7,
-      "firstServeWonPct": 75.6,
+      "matchesWithStats": 503,
+      "holdPct": 84.3,
+      "breakPct": 28.6,
+      "firstServeWonPct": 75.8,
       "returnPointsWonPct": 40.4
     },
     {
       "name": "Jo-Wilfried Tsonga",
       "tour": "ATP",
-      "matchesWithStats": 70,
-      "holdPct": 84.8,
-      "breakPct": 15.6,
-      "firstServeWonPct": 78.1,
-      "returnPointsWonPct": 33.1
+      "matchesWithStats": 72,
+      "holdPct": 84.5,
+      "breakPct": 15.2,
+      "firstServeWonPct": 78.0,
+      "returnPointsWonPct": 32.9
     },
     {
       "name": "Jeremy Chardy",
       "tour": "ATP",
-      "matchesWithStats": 93,
-      "holdPct": 79.2,
+      "matchesWithStats": 100,
+      "holdPct": 78.6,
       "breakPct": 18.5,
-      "firstServeWonPct": 71.7,
-      "returnPointsWonPct": 34.5
+      "firstServeWonPct": 71.6,
+      "returnPointsWonPct": 34.6
     },
     {
       "name": "Alex De Minaur",
       "tour": "ATP",
-      "matchesWithStats": 344,
-      "holdPct": 80.1,
-      "breakPct": 27.3,
-      "firstServeWonPct": 71.3,
-      "returnPointsWonPct": 40.0
+      "matchesWithStats": 444,
+      "holdPct": 80.6,
+      "breakPct": 27.5,
+      "firstServeWonPct": 71.6,
+      "returnPointsWonPct": 40.1
     },
     {
       "name": "Milos Raonic",
       "tour": "ATP",
-      "matchesWithStats": 66,
-      "holdPct": 91.6,
-      "breakPct": 14.7,
-      "firstServeWonPct": 83.3,
-      "returnPointsWonPct": 33.5
+      "matchesWithStats": 98,
+      "holdPct": 92.3,
+      "breakPct": 15.7,
+      "firstServeWonPct": 83.2,
+      "returnPointsWonPct": 34.0
     },
     {
       "name": "Yasutaka Uchiyama",
       "tour": "ATP",
-      "matchesWithStats": 25,
-      "holdPct": 78.6,
-      "breakPct": 15.7,
-      "firstServeWonPct": 72.5,
-      "returnPointsWonPct": 33.0
+      "matchesWithStats": 33,
+      "holdPct": 77.8,
+      "breakPct": 14.8,
+      "firstServeWonPct": 72.0,
+      "returnPointsWonPct": 33.1
     },
     {
       "name": "Grigor Dimitrov",
       "tour": "ATP",
-      "matchesWithStats": 300,
-      "holdPct": 83.6,
-      "breakPct": 22.4,
-      "firstServeWonPct": 76.3,
-      "returnPointsWonPct": 37.3
+      "matchesWithStats": 327,
+      "holdPct": 83.2,
+      "breakPct": 23.0,
+      "firstServeWonPct": 75.7,
+      "returnPointsWonPct": 37.7
     },
     {
       "name": "Taro Daniel",
       "tour": "ATP",
-      "matchesWithStats": 147,
-      "holdPct": 73.9,
-      "breakPct": 19.4,
-      "firstServeWonPct": 68.0,
+      "matchesWithStats": 152,
+      "holdPct": 74.0,
+      "breakPct": 19.2,
+      "firstServeWonPct": 68.1,
       "returnPointsWonPct": 35.2
     },
     {
       "name": "Jordan Thompson",
       "tour": "ATP",
-      "matchesWithStats": 249,
-      "holdPct": 80.3,
-      "breakPct": 18.3,
-      "firstServeWonPct": 72.3,
-      "returnPointsWonPct": 35.3
+      "matchesWithStats": 272,
+      "holdPct": 80.1,
+      "breakPct": 18.4,
+      "firstServeWonPct": 72.2,
+      "returnPointsWonPct": 35.4
     },
     {
       "name": "Andy Murray",
       "tour": "ATP",
-      "matchesWithStats": 141,
-      "holdPct": 80.3,
-      "breakPct": 20.7,
-      "firstServeWonPct": 73.2,
-      "returnPointsWonPct": 36.8
+      "matchesWithStats": 148,
+      "holdPct": 79.9,
+      "breakPct": 20.2,
+      "firstServeWonPct": 73.0,
+      "returnPointsWonPct": 36.5
     },
     {
       "name": "Miomir Kecmanovic",
       "tour": "ATP",
-      "matchesWithStats": 327,
-      "holdPct": 78.9,
-      "breakPct": 21.5,
-      "firstServeWonPct": 70.4,
-      "returnPointsWonPct": 36.8
+      "matchesWithStats": 355,
+      "holdPct": 78.8,
+      "breakPct": 21.6,
+      "firstServeWonPct": 70.5,
+      "returnPointsWonPct": 36.9
     },
     {
       "name": "Nick Kyrgios",
       "tour": "ATP",
-      "matchesWithStats": 106,
-      "holdPct": 89.8,
-      "breakPct": 15.4,
-      "firstServeWonPct": 78.6,
-      "returnPointsWonPct": 32.0
+      "matchesWithStats": 114,
+      "holdPct": 90.1,
+      "breakPct": 15.3,
+      "firstServeWonPct": 78.5,
+      "returnPointsWonPct": 31.9
     },
     {
       "name": "Kyle Edmund",
       "tour": "ATP",
-      "matchesWithStats": 51,
-      "holdPct": 77.8,
-      "breakPct": 16.8,
-      "firstServeWonPct": 70.7,
-      "returnPointsWonPct": 33.5
+      "matchesWithStats": 70,
+      "holdPct": 78.7,
+      "breakPct": 18.4,
+      "firstServeWonPct": 71.4,
+      "returnPointsWonPct": 34.6
     },
     {
       "name": "John Millman",
       "tour": "ATP",
-      "matchesWithStats": 127,
-      "holdPct": 76.1,
-      "breakPct": 20.7,
-      "firstServeWonPct": 67.7,
-      "returnPointsWonPct": 36.5
+      "matchesWithStats": 158,
+      "holdPct": 76.6,
+      "breakPct": 21.4,
+      "firstServeWonPct": 68.1,
+      "returnPointsWonPct": 36.9
     },
     {
       "name": "Denis Kudla",
       "tour": "ATP",
-      "matchesWithStats": 87,
-      "holdPct": 74.9,
-      "breakPct": 17.1,
-      "firstServeWonPct": 69.8,
+      "matchesWithStats": 88,
+      "holdPct": 75.1,
+      "breakPct": 17.0,
+      "firstServeWonPct": 69.9,
       "returnPointsWonPct": 34.2
     },
     {
       "name": "Thanasi Kokkinakis",
       "tour": "ATP",
       "matchesWithStats": 112,
-      "holdPct": 84.6,
+      "holdPct": 84.7,
       "breakPct": 15.2,
-      "firstServeWonPct": 75.9,
+      "firstServeWonPct": 76.0,
       "returnPointsWonPct": 33.4
     },
     {
       "name": "Alex Bolt",
       "tour": "ATP",
-      "matchesWithStats": 35,
+      "matchesWithStats": 41,
       "holdPct": 76.1,
-      "breakPct": 19.0,
-      "firstServeWonPct": 70.5,
-      "returnPointsWonPct": 34.9
+      "breakPct": 18.9,
+      "firstServeWonPct": 70.1,
+      "returnPointsWonPct": 34.8
     },
     {
       "name": "Alexei Popyrin",
       "tour": "ATP",
-      "matchesWithStats": 254,
+      "matchesWithStats": 260,
       "holdPct": 82.7,
       "breakPct": 15.4,
       "firstServeWonPct": 74.7,
@@ -176,92 +176,92 @@
     {
       "name": "James Duckworth",
       "tour": "ATP",
-      "matchesWithStats": 126,
+      "matchesWithStats": 136,
       "holdPct": 79.6,
-      "breakPct": 15.4,
-      "firstServeWonPct": 72.2,
-      "returnPointsWonPct": 33.5
+      "breakPct": 14.9,
+      "firstServeWonPct": 72.1,
+      "returnPointsWonPct": 33.1
     },
     {
       "name": "Leonardo Mayer",
       "tour": "ATP",
-      "matchesWithStats": 35,
-      "holdPct": 82.9,
-      "breakPct": 14.5,
-      "firstServeWonPct": 74.9,
-      "returnPointsWonPct": 34.4
+      "matchesWithStats": 43,
+      "holdPct": 81.5,
+      "breakPct": 13.3,
+      "firstServeWonPct": 73.8,
+      "returnPointsWonPct": 33.3
     },
     {
       "name": "Aljaz Bedene",
       "tour": "ATP",
-      "matchesWithStats": 78,
-      "holdPct": 78.6,
-      "breakPct": 19.9,
-      "firstServeWonPct": 74.2,
-      "returnPointsWonPct": 35.5
+      "matchesWithStats": 100,
+      "holdPct": 79.6,
+      "breakPct": 18.8,
+      "firstServeWonPct": 75.1,
+      "returnPointsWonPct": 34.9
     },
     {
       "name": "Ryan Harrison",
       "tour": "ATP",
-      "matchesWithStats": 11,
-      "holdPct": 80.7,
-      "breakPct": 14.4,
-      "firstServeWonPct": 76.3,
-      "returnPointsWonPct": 31.7
+      "matchesWithStats": 13,
+      "holdPct": 81.9,
+      "breakPct": 16.1,
+      "firstServeWonPct": 75.3,
+      "returnPointsWonPct": 32.5
     },
     {
       "name": "Jan Lennard Struff",
       "tour": "ATP",
-      "matchesWithStats": 235,
-      "holdPct": 82.5,
-      "breakPct": 18.3,
-      "firstServeWonPct": 76.2,
-      "returnPointsWonPct": 35.7
+      "matchesWithStats": 300,
+      "holdPct": 81.9,
+      "breakPct": 18.5,
+      "firstServeWonPct": 76.0,
+      "returnPointsWonPct": 35.8
     },
     {
       "name": "Ugo Humbert",
       "tour": "ATP",
-      "matchesWithStats": 297,
-      "holdPct": 82.7,
+      "matchesWithStats": 328,
+      "holdPct": 82.8,
       "breakPct": 19.2,
-      "firstServeWonPct": 73.6,
+      "firstServeWonPct": 73.7,
       "returnPointsWonPct": 35.5
     },
     {
       "name": "Yoshihito Nishioka",
       "tour": "ATP",
-      "matchesWithStats": 208,
-      "holdPct": 74.1,
-      "breakPct": 20.6,
-      "firstServeWonPct": 65.0,
-      "returnPointsWonPct": 36.1
+      "matchesWithStats": 234,
+      "holdPct": 74.3,
+      "breakPct": 21.2,
+      "firstServeWonPct": 64.9,
+      "returnPointsWonPct": 36.4
     },
     {
       "name": "Tennys Sandgren",
       "tour": "ATP",
-      "matchesWithStats": 57,
-      "holdPct": 76.4,
-      "breakPct": 16.5,
-      "firstServeWonPct": 72.3,
-      "returnPointsWonPct": 33.7
+      "matchesWithStats": 78,
+      "holdPct": 78.7,
+      "breakPct": 16.0,
+      "firstServeWonPct": 72.9,
+      "returnPointsWonPct": 33.5
     },
     {
       "name": "Taylor Fritz",
       "tour": "ATP",
-      "matchesWithStats": 428,
-      "holdPct": 86.4,
-      "breakPct": 19.7,
-      "firstServeWonPct": 77.5,
+      "matchesWithStats": 452,
+      "holdPct": 86.2,
+      "breakPct": 19.8,
+      "firstServeWonPct": 77.6,
       "returnPointsWonPct": 35.9
     },
     {
       "name": "Roberto Bautista Agut",
       "tour": "ATP",
-      "matchesWithStats": 309,
-      "holdPct": 80.3,
-      "breakPct": 22.9,
-      "firstServeWonPct": 69.8,
-      "returnPointsWonPct": 38.0
+      "matchesWithStats": 336,
+      "holdPct": 80.2,
+      "breakPct": 24.0,
+      "firstServeWonPct": 69.7,
+      "returnPointsWonPct": 38.4
     },
     {
       "name": "Tomas Berdych",
@@ -275,82 +275,82 @@
     {
       "name": "Novak Djokovic",
       "tour": "ATP",
-      "matchesWithStats": 339,
-      "holdPct": 87.8,
-      "breakPct": 29.9,
-      "firstServeWonPct": 76.4,
-      "returnPointsWonPct": 41.3
+      "matchesWithStats": 385,
+      "holdPct": 87.6,
+      "breakPct": 30.2,
+      "firstServeWonPct": 76.3,
+      "returnPointsWonPct": 41.5
     },
     {
       "name": "Marco Cecchinato",
       "tour": "ATP",
-      "matchesWithStats": 111,
+      "matchesWithStats": 132,
       "holdPct": 74.7,
-      "breakPct": 18.6,
-      "firstServeWonPct": 67.5,
-      "returnPointsWonPct": 35.4
+      "breakPct": 18.8,
+      "firstServeWonPct": 67.4,
+      "returnPointsWonPct": 35.5
     },
     {
       "name": "Nikoloz Basilashvili",
       "tour": "ATP",
-      "matchesWithStats": 183,
-      "holdPct": 74.4,
-      "breakPct": 21.4,
-      "firstServeWonPct": 69.9,
-      "returnPointsWonPct": 36.6
+      "matchesWithStats": 199,
+      "holdPct": 73.8,
+      "breakPct": 20.9,
+      "firstServeWonPct": 69.6,
+      "returnPointsWonPct": 36.4
     },
     {
       "name": "Stan Wawrinka",
       "tour": "ATP",
-      "matchesWithStats": 196,
-      "holdPct": 83.1,
-      "breakPct": 16.9,
-      "firstServeWonPct": 75.4,
-      "returnPointsWonPct": 34.0
+      "matchesWithStats": 214,
+      "holdPct": 83.0,
+      "breakPct": 17.7,
+      "firstServeWonPct": 75.3,
+      "returnPointsWonPct": 34.5
     },
     {
       "name": "Dusan Lajovic",
       "tour": "ATP",
-      "matchesWithStats": 232,
-      "holdPct": 75.0,
-      "breakPct": 21.2,
-      "firstServeWonPct": 66.4,
-      "returnPointsWonPct": 36.7
+      "matchesWithStats": 262,
+      "holdPct": 75.1,
+      "breakPct": 21.3,
+      "firstServeWonPct": 66.6,
+      "returnPointsWonPct": 36.8
     },
     {
       "name": "Pierre Hugues Herbert",
       "tour": "ATP",
-      "matchesWithStats": 83,
-      "holdPct": 79.5,
-      "breakPct": 17.5,
-      "firstServeWonPct": 72.7,
-      "returnPointsWonPct": 34.7
+      "matchesWithStats": 114,
+      "holdPct": 79.0,
+      "breakPct": 18.6,
+      "firstServeWonPct": 72.9,
+      "returnPointsWonPct": 35.1
     },
     {
       "name": "Marton Fucsovics",
       "tour": "ATP",
-      "matchesWithStats": 249,
-      "holdPct": 77.7,
-      "breakPct": 23.0,
-      "firstServeWonPct": 70.5,
-      "returnPointsWonPct": 37.9
+      "matchesWithStats": 270,
+      "holdPct": 77.3,
+      "breakPct": 23.6,
+      "firstServeWonPct": 70.3,
+      "returnPointsWonPct": 38.2
     },
     {
       "name": "Andrey Rublev",
       "tour": "ATP",
-      "matchesWithStats": 442,
-      "holdPct": 84.5,
-      "breakPct": 23.4,
-      "firstServeWonPct": 76.0,
-      "returnPointsWonPct": 38.3
+      "matchesWithStats": 491,
+      "holdPct": 84.7,
+      "breakPct": 23.9,
+      "firstServeWonPct": 76.3,
+      "returnPointsWonPct": 38.5
     },
     {
       "name": "Nicolas Jarry",
       "tour": "ATP",
-      "matchesWithStats": 183,
-      "holdPct": 84.4,
+      "matchesWithStats": 186,
+      "holdPct": 84.2,
       "breakPct": 14.7,
-      "firstServeWonPct": 75.0,
+      "firstServeWonPct": 74.9,
       "returnPointsWonPct": 33.4
     },
     {
@@ -365,38 +365,38 @@
     {
       "name": "Ricardas Berankis",
       "tour": "ATP",
-      "matchesWithStats": 73,
-      "holdPct": 75.7,
-      "breakPct": 18.8,
-      "firstServeWonPct": 69.0,
-      "returnPointsWonPct": 36.4
+      "matchesWithStats": 87,
+      "holdPct": 76.1,
+      "breakPct": 19.5,
+      "firstServeWonPct": 69.3,
+      "returnPointsWonPct": 36.6
     },
     {
       "name": "Fernando Verdasco",
       "tour": "ATP",
-      "matchesWithStats": 84,
+      "matchesWithStats": 97,
       "holdPct": 77.0,
-      "breakPct": 20.3,
-      "firstServeWonPct": 69.2,
-      "returnPointsWonPct": 36.2
+      "breakPct": 20.2,
+      "firstServeWonPct": 69.3,
+      "returnPointsWonPct": 36.4
     },
     {
       "name": "Maximilian Marterer",
       "tour": "ATP",
-      "matchesWithStats": 61,
+      "matchesWithStats": 64,
       "holdPct": 77.8,
-      "breakPct": 13.8,
-      "firstServeWonPct": 69.2,
-      "returnPointsWonPct": 31.6
+      "breakPct": 14.3,
+      "firstServeWonPct": 69.4,
+      "returnPointsWonPct": 32.0
     },
     {
       "name": "Damir Dzumhur",
       "tour": "ATP",
-      "matchesWithStats": 124,
-      "holdPct": 69.9,
-      "breakPct": 23.1,
-      "firstServeWonPct": 63.4,
-      "returnPointsWonPct": 38.1
+      "matchesWithStats": 131,
+      "holdPct": 70.0,
+      "breakPct": 22.3,
+      "firstServeWonPct": 63.6,
+      "returnPointsWonPct": 37.9
     },
     {
       "name": "Marius Copil",
@@ -410,38 +410,38 @@
     {
       "name": "Andreas Seppi",
       "tour": "ATP",
-      "matchesWithStats": 70,
-      "holdPct": 75.1,
-      "breakPct": 19.8,
-      "firstServeWonPct": 70.3,
-      "returnPointsWonPct": 35.9
+      "matchesWithStats": 84,
+      "holdPct": 75.3,
+      "breakPct": 20.0,
+      "firstServeWonPct": 69.9,
+      "returnPointsWonPct": 36.0
     },
     {
       "name": "Albert Ramos",
       "tour": "ATP",
-      "matchesWithStats": 204,
-      "holdPct": 75.7,
-      "breakPct": 23.4,
-      "firstServeWonPct": 67.0,
-      "returnPointsWonPct": 37.7
+      "matchesWithStats": 229,
+      "holdPct": 75.5,
+      "breakPct": 23.2,
+      "firstServeWonPct": 66.7,
+      "returnPointsWonPct": 37.6
     },
     {
       "name": "Karen Khachanov",
       "tour": "ATP",
-      "matchesWithStats": 365,
-      "holdPct": 83.0,
-      "breakPct": 21.0,
-      "firstServeWonPct": 73.5,
-      "returnPointsWonPct": 36.7
+      "matchesWithStats": 399,
+      "holdPct": 82.7,
+      "breakPct": 21.2,
+      "firstServeWonPct": 73.4,
+      "returnPointsWonPct": 36.8
     },
     {
       "name": "Robin Haase",
       "tour": "ATP",
-      "matchesWithStats": 43,
-      "holdPct": 79.1,
-      "breakPct": 18.1,
-      "firstServeWonPct": 73.3,
-      "returnPointsWonPct": 35.2
+      "matchesWithStats": 46,
+      "holdPct": 79.4,
+      "breakPct": 17.9,
+      "firstServeWonPct": 73.4,
+      "returnPointsWonPct": 35.0
     },
     {
       "name": "Mubarak Shannan Zayid",
@@ -455,173 +455,173 @@
     {
       "name": "Matteo Berrettini",
       "tour": "ATP",
-      "matchesWithStats": 283,
-      "holdPct": 88.4,
-      "breakPct": 18.2,
+      "matchesWithStats": 295,
+      "holdPct": 88.5,
+      "breakPct": 18.1,
       "firstServeWonPct": 78.0,
       "returnPointsWonPct": 34.8
     },
     {
       "name": "David Goffin",
       "tour": "ATP",
-      "matchesWithStats": 230,
+      "matchesWithStats": 253,
       "holdPct": 74.7,
       "breakPct": 26.0,
-      "firstServeWonPct": 70.5,
-      "returnPointsWonPct": 39.0
+      "firstServeWonPct": 70.6,
+      "returnPointsWonPct": 39.1
     },
     {
       "name": "Adrian Mannarino",
       "tour": "ATP",
-      "matchesWithStats": 306,
-      "holdPct": 77.9,
-      "breakPct": 20.7,
-      "firstServeWonPct": 70.2,
-      "returnPointsWonPct": 36.1
+      "matchesWithStats": 337,
+      "holdPct": 77.8,
+      "breakPct": 20.9,
+      "firstServeWonPct": 70.3,
+      "returnPointsWonPct": 36.3
     },
     {
       "name": "Guido Pella",
       "tour": "ATP",
-      "matchesWithStats": 109,
-      "holdPct": 76.0,
+      "matchesWithStats": 126,
+      "holdPct": 76.1,
       "breakPct": 22.0,
-      "firstServeWonPct": 67.0,
-      "returnPointsWonPct": 37.3
+      "firstServeWonPct": 67.3,
+      "returnPointsWonPct": 37.2
     },
     {
       "name": "Cem Ilkel",
       "tour": "ATP",
-      "matchesWithStats": 13,
-      "holdPct": 74.3,
-      "breakPct": 15.4,
-      "firstServeWonPct": 67.4,
-      "returnPointsWonPct": 32.1
+      "matchesWithStats": 17,
+      "holdPct": 73.5,
+      "breakPct": 16.2,
+      "firstServeWonPct": 66.6,
+      "returnPointsWonPct": 33.1
     },
     {
       "name": "Sergiy Stakhovsky",
       "tour": "ATP",
-      "matchesWithStats": 15,
-      "holdPct": 80.7,
-      "breakPct": 14.7,
-      "firstServeWonPct": 71.6,
-      "returnPointsWonPct": 31.8
+      "matchesWithStats": 18,
+      "holdPct": 79.6,
+      "breakPct": 14.1,
+      "firstServeWonPct": 71.8,
+      "returnPointsWonPct": 32.5
     },
     {
       "name": "Paolo Lorenzi",
       "tour": "ATP",
-      "matchesWithStats": 18,
-      "holdPct": 78.8,
-      "breakPct": 13.6,
-      "firstServeWonPct": 71.6,
-      "returnPointsWonPct": 32.0
+      "matchesWithStats": 23,
+      "holdPct": 77.0,
+      "breakPct": 14.0,
+      "firstServeWonPct": 71.1,
+      "returnPointsWonPct": 32.3
     },
     {
       "name": "Philipp Kohlschreiber",
       "tour": "ATP",
-      "matchesWithStats": 62,
-      "holdPct": 80.6,
-      "breakPct": 17.9,
-      "firstServeWonPct": 71.0,
-      "returnPointsWonPct": 35.5
+      "matchesWithStats": 71,
+      "holdPct": 80.1,
+      "breakPct": 17.7,
+      "firstServeWonPct": 70.5,
+      "returnPointsWonPct": 35.3
     },
     {
       "name": "Peter Gojowczyk",
       "tour": "ATP",
-      "matchesWithStats": 71,
-      "holdPct": 72.3,
-      "breakPct": 18.8,
-      "firstServeWonPct": 71.5,
+      "matchesWithStats": 75,
+      "holdPct": 72.9,
+      "breakPct": 18.6,
+      "firstServeWonPct": 71.6,
       "returnPointsWonPct": 35.0
     },
     {
       "name": "Dominic Thiem",
       "tour": "ATP",
-      "matchesWithStats": 168,
-      "holdPct": 81.3,
-      "breakPct": 20.2,
-      "firstServeWonPct": 71.7,
-      "returnPointsWonPct": 35.8
+      "matchesWithStats": 202,
+      "holdPct": 82.0,
+      "breakPct": 21.4,
+      "firstServeWonPct": 72.2,
+      "returnPointsWonPct": 36.4
     },
     {
       "name": "Kevin Anderson",
       "tour": "ATP",
-      "matchesWithStats": 51,
-      "holdPct": 87.4,
-      "breakPct": 12.3,
-      "firstServeWonPct": 79.1,
-      "returnPointsWonPct": 32.0
+      "matchesWithStats": 71,
+      "holdPct": 86.1,
+      "breakPct": 13.5,
+      "firstServeWonPct": 78.4,
+      "returnPointsWonPct": 32.3
     },
     {
       "name": "Ivo Karlovic",
       "tour": "ATP",
-      "matchesWithStats": 32,
-      "holdPct": 92.2,
+      "matchesWithStats": 37,
+      "holdPct": 91.8,
       "breakPct": 5.4,
-      "firstServeWonPct": 82.9,
-      "returnPointsWonPct": 25.9
+      "firstServeWonPct": 82.2,
+      "returnPointsWonPct": 25.7
     },
     {
       "name": "Gilles Simon",
       "tour": "ATP",
-      "matchesWithStats": 90,
-      "holdPct": 73.2,
-      "breakPct": 23.1,
-      "firstServeWonPct": 67.8,
-      "returnPointsWonPct": 38.4
+      "matchesWithStats": 113,
+      "holdPct": 73.0,
+      "breakPct": 24.2,
+      "firstServeWonPct": 68.2,
+      "returnPointsWonPct": 38.8
     },
     {
       "name": "Steve Darcis",
       "tour": "ATP",
-      "matchesWithStats": 17,
-      "holdPct": 74.3,
-      "breakPct": 13.2,
+      "matchesWithStats": 20,
+      "holdPct": 72.7,
+      "breakPct": 17.0,
       "firstServeWonPct": 68.8,
-      "returnPointsWonPct": 32.0
+      "returnPointsWonPct": 33.9
     },
     {
       "name": "Jaume Munar",
       "tour": "ATP",
-      "matchesWithStats": 262,
-      "holdPct": 75.0,
+      "matchesWithStats": 266,
+      "holdPct": 74.8,
       "breakPct": 24.5,
-      "firstServeWonPct": 68.8,
-      "returnPointsWonPct": 38.9
+      "firstServeWonPct": 68.6,
+      "returnPointsWonPct": 39.0
     },
     {
       "name": "Benoit Paire",
       "tour": "ATP",
-      "matchesWithStats": 141,
-      "holdPct": 72.8,
-      "breakPct": 20.8,
+      "matchesWithStats": 164,
+      "holdPct": 73.1,
+      "breakPct": 21.2,
       "firstServeWonPct": 75.1,
-      "returnPointsWonPct": 36.7
+      "returnPointsWonPct": 36.8
     },
     {
       "name": "Malek Jaziri",
       "tour": "ATP",
-      "matchesWithStats": 35,
-      "holdPct": 68.7,
-      "breakPct": 17.9,
-      "firstServeWonPct": 66.5,
-      "returnPointsWonPct": 34.4
+      "matchesWithStats": 37,
+      "holdPct": 67.7,
+      "breakPct": 17.3,
+      "firstServeWonPct": 65.7,
+      "returnPointsWonPct": 34.2
     },
     {
       "name": "Ernests Gulbis",
       "tour": "ATP",
-      "matchesWithStats": 26,
-      "holdPct": 73.0,
-      "breakPct": 13.5,
-      "firstServeWonPct": 73.7,
-      "returnPointsWonPct": 32.1
+      "matchesWithStats": 30,
+      "holdPct": 76.1,
+      "breakPct": 13.4,
+      "firstServeWonPct": 74.0,
+      "returnPointsWonPct": 31.9
     },
     {
       "name": "Laslo Djere",
       "tour": "ATP",
-      "matchesWithStats": 255,
-      "holdPct": 79.1,
-      "breakPct": 20.7,
+      "matchesWithStats": 277,
+      "holdPct": 78.8,
+      "breakPct": 21.2,
       "firstServeWonPct": 71.0,
-      "returnPointsWonPct": 36.1
+      "returnPointsWonPct": 36.4
     },
     {
       "name": "Simone Bolelli",
@@ -635,128 +635,128 @@
     {
       "name": "Ilya Ivashka",
       "tour": "ATP",
-      "matchesWithStats": 132,
-      "holdPct": 78.3,
-      "breakPct": 22.9,
-      "firstServeWonPct": 71.0,
-      "returnPointsWonPct": 37.6
+      "matchesWithStats": 140,
+      "holdPct": 78.5,
+      "breakPct": 22.6,
+      "firstServeWonPct": 71.2,
+      "returnPointsWonPct": 37.4
     },
     {
       "name": "Jiri Vesely",
       "tour": "ATP",
-      "matchesWithStats": 71,
-      "holdPct": 83.6,
-      "breakPct": 13.9,
+      "matchesWithStats": 89,
+      "holdPct": 83.4,
+      "breakPct": 15.2,
       "firstServeWonPct": 75.3,
-      "returnPointsWonPct": 32.0
+      "returnPointsWonPct": 33.0
     },
     {
       "name": "Michael Mmoh",
       "tour": "ATP",
-      "matchesWithStats": 55,
-      "holdPct": 77.5,
-      "breakPct": 20.9,
-      "firstServeWonPct": 69.6,
-      "returnPointsWonPct": 36.5
+      "matchesWithStats": 58,
+      "holdPct": 76.4,
+      "breakPct": 21.0,
+      "firstServeWonPct": 68.8,
+      "returnPointsWonPct": 36.4
     },
     {
       "name": "Ramkumar Ramanathan",
       "tour": "ATP",
-      "matchesWithStats": 19,
-      "holdPct": 79.8,
-      "breakPct": 12.0,
+      "matchesWithStats": 21,
+      "holdPct": 80.8,
+      "breakPct": 11.5,
       "firstServeWonPct": 74.6,
-      "returnPointsWonPct": 32.9
+      "returnPointsWonPct": 32.2
     },
     {
       "name": "Evgeny Donskoy",
       "tour": "ATP",
-      "matchesWithStats": 16,
-      "holdPct": 79.8,
-      "breakPct": 14.2,
-      "firstServeWonPct": 71.8,
-      "returnPointsWonPct": 30.6
+      "matchesWithStats": 21,
+      "holdPct": 76.3,
+      "breakPct": 13.9,
+      "firstServeWonPct": 71.2,
+      "returnPointsWonPct": 30.7
     },
     {
       "name": "Hyeon Chung",
       "tour": "ATP",
-      "matchesWithStats": 16,
-      "holdPct": 75.7,
-      "breakPct": 22.7,
-      "firstServeWonPct": 70.2,
-      "returnPointsWonPct": 34.9
+      "matchesWithStats": 14,
+      "holdPct": 77.4,
+      "breakPct": 19.1,
+      "firstServeWonPct": 70.8,
+      "returnPointsWonPct": 34.2
     },
     {
       "name": "Arjun Kadhe",
       "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 78.6,
-      "breakPct": 10.7,
-      "firstServeWonPct": 66.9,
-      "returnPointsWonPct": 26.7
+      "matchesWithStats": 3,
+      "holdPct": 75.7,
+      "breakPct": 8.1,
+      "firstServeWonPct": 65.4,
+      "returnPointsWonPct": 25.8
     },
     {
       "name": "Denis Istomin",
       "tour": "ATP",
-      "matchesWithStats": 21,
-      "holdPct": 77.9,
-      "breakPct": 10.5,
-      "firstServeWonPct": 71.2,
-      "returnPointsWonPct": 30.8
+      "matchesWithStats": 24,
+      "holdPct": 75.0,
+      "breakPct": 9.8,
+      "firstServeWonPct": 69.8,
+      "returnPointsWonPct": 30.6
     },
     {
       "name": "Radu Albot",
       "tour": "ATP",
-      "matchesWithStats": 129,
-      "holdPct": 74.5,
+      "matchesWithStats": 148,
+      "holdPct": 73.9,
       "breakPct": 21.9,
-      "firstServeWonPct": 66.9,
+      "firstServeWonPct": 66.7,
       "returnPointsWonPct": 37.1
     },
     {
       "name": "Hubert Hurkacz",
       "tour": "ATP",
-      "matchesWithStats": 343,
-      "holdPct": 87.6,
-      "breakPct": 16.9,
-      "firstServeWonPct": 77.4,
-      "returnPointsWonPct": 34.6
+      "matchesWithStats": 368,
+      "holdPct": 86.9,
+      "breakPct": 17.4,
+      "firstServeWonPct": 77.1,
+      "returnPointsWonPct": 34.9
     },
     {
       "name": "Antoine Hoang",
       "tour": "ATP",
-      "matchesWithStats": 16,
-      "holdPct": 72.1,
-      "breakPct": 22.5,
-      "firstServeWonPct": 64.8,
-      "returnPointsWonPct": 36.4
+      "matchesWithStats": 19,
+      "holdPct": 70.2,
+      "breakPct": 21.1,
+      "firstServeWonPct": 64.2,
+      "returnPointsWonPct": 35.7
     },
     {
       "name": "Thiago Monteiro",
       "tour": "ATP",
-      "matchesWithStats": 137,
-      "holdPct": 81.2,
-      "breakPct": 15.5,
-      "firstServeWonPct": 72.3,
-      "returnPointsWonPct": 33.0
+      "matchesWithStats": 155,
+      "holdPct": 81.5,
+      "breakPct": 15.8,
+      "firstServeWonPct": 72.5,
+      "returnPointsWonPct": 33.2
     },
     {
       "name": "Roberto Carballes Baena",
       "tour": "ATP",
-      "matchesWithStats": 218,
-      "holdPct": 73.5,
-      "breakPct": 23.3,
-      "firstServeWonPct": 66.5,
-      "returnPointsWonPct": 38.0
+      "matchesWithStats": 232,
+      "holdPct": 73.0,
+      "breakPct": 23.4,
+      "firstServeWonPct": 66.2,
+      "returnPointsWonPct": 37.9
     },
     {
       "name": "Prajnesh Gunneswaran",
       "tour": "ATP",
-      "matchesWithStats": 23,
-      "holdPct": 72.8,
-      "breakPct": 11.5,
+      "matchesWithStats": 28,
+      "holdPct": 73.1,
+      "breakPct": 11.7,
       "firstServeWonPct": 68.4,
-      "returnPointsWonPct": 30.8
+      "returnPointsWonPct": 31.4
     },
     {
       "name": "Marcel Granollers",
@@ -770,74 +770,74 @@
     {
       "name": "Pablo Andujar",
       "tour": "ATP",
-      "matchesWithStats": 86,
+      "matchesWithStats": 102,
       "holdPct": 69.6,
-      "breakPct": 24.5,
-      "firstServeWonPct": 64.6,
+      "breakPct": 23.9,
+      "firstServeWonPct": 64.8,
       "returnPointsWonPct": 38.6
     },
     {
       "name": "Felix Auger Aliassime",
       "tour": "ATP",
-      "matchesWithStats": 322,
-      "holdPct": 84.4,
-      "breakPct": 20.1,
-      "firstServeWonPct": 76.3,
+      "matchesWithStats": 439,
+      "holdPct": 84.5,
+      "breakPct": 19.7,
+      "firstServeWonPct": 76.2,
       "returnPointsWonPct": 36.4
     },
     {
       "name": "Pedro Sousa",
       "tour": "ATP",
-      "matchesWithStats": 19,
-      "holdPct": 63.4,
-      "breakPct": 15.7,
-      "firstServeWonPct": 64.2,
-      "returnPointsWonPct": 32.8
+      "matchesWithStats": 26,
+      "holdPct": 67.7,
+      "breakPct": 16.0,
+      "firstServeWonPct": 66.2,
+      "returnPointsWonPct": 34.0
     },
     {
       "name": "Cameron Norrie",
       "tour": "ATP",
-      "matchesWithStats": 382,
-      "holdPct": 80.7,
-      "breakPct": 23.7,
-      "firstServeWonPct": 70.6,
-      "returnPointsWonPct": 37.7
+      "matchesWithStats": 399,
+      "holdPct": 80.1,
+      "breakPct": 23.8,
+      "firstServeWonPct": 70.4,
+      "returnPointsWonPct": 37.8
     },
     {
       "name": "Pablo Carreno Busta",
       "tour": "ATP",
-      "matchesWithStats": 218,
+      "matchesWithStats": 244,
       "holdPct": 81.4,
-      "breakPct": 22.2,
-      "firstServeWonPct": 70.4,
-      "returnPointsWonPct": 37.0
+      "breakPct": 22.9,
+      "firstServeWonPct": 70.3,
+      "returnPointsWonPct": 37.2
     },
     {
       "name": "Fabio Fognini",
       "tour": "ATP",
-      "matchesWithStats": 193,
-      "holdPct": 72.1,
-      "breakPct": 24.5,
-      "firstServeWonPct": 67.7,
-      "returnPointsWonPct": 38.0
+      "matchesWithStats": 208,
+      "holdPct": 72.3,
+      "breakPct": 24.0,
+      "firstServeWonPct": 67.8,
+      "returnPointsWonPct": 37.7
     },
     {
       "name": "John Isner",
       "tour": "ATP",
-      "matchesWithStats": 144,
+      "matchesWithStats": 164,
       "holdPct": 92.3,
-      "breakPct": 8.5,
-      "firstServeWonPct": 80.1,
-      "returnPointsWonPct": 28.4
+      "breakPct": 8.4,
+      "firstServeWonPct": 79.8,
+      "returnPointsWonPct": 28.3
     },
     {
       "name": "Joao Sousa",
       "tour": "ATP",
-      "matchesWithStats": 115,
-      "holdPct": 74.0,
-      "breakPct": 18.6,
-      "firstServeWonPct": 68.4,
-      "returnPointsWonPct": 35.4
+      "matchesWithStats": 125,
+      "holdPct": 73.6,
+      "breakPct": 18.3,
+      "firstServeWonPct": 68.2,
+      "returnPointsWonPct": 35.3
     },
     {
       "name": "David Ferrer",
@@ -851,71 +851,71 @@
     {
       "name": "Jose Rubin Statham",
       "tour": "ATP",
-      "matchesWithStats": 5,
-      "holdPct": 58.1,
-      "breakPct": 13.6,
-      "firstServeWonPct": 67.1,
-      "returnPointsWonPct": 32.3
+      "matchesWithStats": 6,
+      "holdPct": 67.9,
+      "breakPct": 16.1,
+      "firstServeWonPct": 70.6,
+      "returnPointsWonPct": 34.7
     },
     {
       "name": "Denis Shapovalov",
       "tour": "ATP",
-      "matchesWithStats": 316,
+      "matchesWithStats": 347,
       "holdPct": 83.3,
-      "breakPct": 20.4,
+      "breakPct": 20.6,
       "firstServeWonPct": 75.6,
-      "returnPointsWonPct": 36.1
+      "returnPointsWonPct": 36.2
     },
     {
       "name": "Steve Johnson",
       "tour": "ATP",
-      "matchesWithStats": 98,
-      "holdPct": 81.7,
-      "breakPct": 15.3,
-      "firstServeWonPct": 74.8,
-      "returnPointsWonPct": 32.6
+      "matchesWithStats": 112,
+      "holdPct": 81.6,
+      "breakPct": 15.0,
+      "firstServeWonPct": 74.5,
+      "returnPointsWonPct": 32.4
     },
     {
       "name": "Mackenzie Mcdonald",
       "tour": "ATP",
-      "matchesWithStats": 196,
-      "holdPct": 76.9,
-      "breakPct": 22.8,
-      "firstServeWonPct": 68.6,
-      "returnPointsWonPct": 37.6
+      "matchesWithStats": 234,
+      "holdPct": 76.6,
+      "breakPct": 22.1,
+      "firstServeWonPct": 68.5,
+      "returnPointsWonPct": 37.1
     },
     {
       "name": "Pablo Cuevas",
       "tour": "ATP",
-      "matchesWithStats": 74,
-      "holdPct": 79.3,
-      "breakPct": 21.3,
+      "matchesWithStats": 96,
+      "holdPct": 78.9,
+      "breakPct": 20.3,
       "firstServeWonPct": 71.3,
-      "returnPointsWonPct": 36.0
+      "returnPointsWonPct": 35.8
     },
     {
       "name": "Bradley Klahn",
       "tour": "ATP",
-      "matchesWithStats": 20,
-      "holdPct": 79.4,
-      "breakPct": 8.9,
-      "firstServeWonPct": 71.4,
-      "returnPointsWonPct": 29.1
+      "matchesWithStats": 21,
+      "holdPct": 78.3,
+      "breakPct": 8.7,
+      "firstServeWonPct": 70.8,
+      "returnPointsWonPct": 28.9
     },
     {
       "name": "Diego Schwartzman",
       "tour": "ATP",
-      "matchesWithStats": 226,
+      "matchesWithStats": 266,
       "holdPct": 72.1,
-      "breakPct": 30.2,
-      "firstServeWonPct": 65.2,
-      "returnPointsWonPct": 41.4
+      "breakPct": 31.0,
+      "firstServeWonPct": 65.1,
+      "returnPointsWonPct": 41.7
     },
     {
       "name": "Stefanos Tsitsipas",
       "tour": "ATP",
-      "matchesWithStats": 436,
-      "holdPct": 86.8,
+      "matchesWithStats": 472,
+      "holdPct": 86.9,
       "breakPct": 20.9,
       "firstServeWonPct": 76.3,
       "returnPointsWonPct": 36.0
@@ -932,28 +932,28 @@
     {
       "name": "Martin Klizan",
       "tour": "ATP",
-      "matchesWithStats": 30,
-      "holdPct": 73.0,
-      "breakPct": 20.1,
+      "matchesWithStats": 32,
+      "holdPct": 72.6,
+      "breakPct": 19.9,
       "firstServeWonPct": 67.3,
-      "returnPointsWonPct": 35.7
+      "returnPointsWonPct": 35.6
     },
     {
       "name": "Sam Querrey",
       "tour": "ATP",
-      "matchesWithStats": 80,
-      "holdPct": 85.4,
+      "matchesWithStats": 89,
+      "holdPct": 84.8,
       "breakPct": 12.5,
-      "firstServeWonPct": 80.5,
-      "returnPointsWonPct": 31.9
+      "firstServeWonPct": 80.4,
+      "returnPointsWonPct": 31.8
     },
     {
       "name": "Reilly Opelka",
       "tour": "ATP",
-      "matchesWithStats": 209,
-      "holdPct": 89.8,
-      "breakPct": 9.3,
-      "firstServeWonPct": 79.4,
+      "matchesWithStats": 226,
+      "holdPct": 89.9,
+      "breakPct": 9.6,
+      "firstServeWonPct": 79.5,
       "returnPointsWonPct": 28.2
     },
     {
@@ -977,119 +977,119 @@
     {
       "name": "Frances Tiafoe",
       "tour": "ATP",
-      "matchesWithStats": 360,
-      "holdPct": 82.2,
+      "matchesWithStats": 377,
+      "holdPct": 82.0,
       "breakPct": 20.1,
-      "firstServeWonPct": 73.5,
-      "returnPointsWonPct": 35.9
+      "firstServeWonPct": 73.3,
+      "returnPointsWonPct": 36.0
     },
     {
       "name": "Rafael Nadal",
       "tour": "ATP",
-      "matchesWithStats": 164,
-      "holdPct": 84.9,
-      "breakPct": 32.8,
-      "firstServeWonPct": 73.1,
-      "returnPointsWonPct": 41.9
+      "matchesWithStats": 198,
+      "holdPct": 85.3,
+      "breakPct": 33.1,
+      "firstServeWonPct": 73.4,
+      "returnPointsWonPct": 42.0
     },
     {
       "name": "Roger Federer",
       "tour": "ATP",
-      "matchesWithStats": 74,
-      "holdPct": 90.3,
-      "breakPct": 24.0,
-      "firstServeWonPct": 77.1,
+      "matchesWithStats": 80,
+      "holdPct": 89.9,
+      "breakPct": 24.1,
+      "firstServeWonPct": 76.8,
       "returnPointsWonPct": 38.4
     },
     {
       "name": "Alexander Zverev",
       "tour": "ATP",
-      "matchesWithStats": 463,
-      "holdPct": 85.7,
-      "breakPct": 24.2,
-      "firstServeWonPct": 75.2,
-      "returnPointsWonPct": 38.3
+      "matchesWithStats": 500,
+      "holdPct": 85.4,
+      "breakPct": 24.5,
+      "firstServeWonPct": 75.3,
+      "returnPointsWonPct": 38.4
     },
     {
       "name": "Marin Cilic",
       "tour": "ATP",
-      "matchesWithStats": 206,
-      "holdPct": 83.1,
-      "breakPct": 19.5,
-      "firstServeWonPct": 77.4,
+      "matchesWithStats": 229,
+      "holdPct": 83.4,
+      "breakPct": 19.4,
+      "firstServeWonPct": 77.5,
       "returnPointsWonPct": 36.0
     },
     {
       "name": "Borna Coric",
       "tour": "ATP",
-      "matchesWithStats": 165,
-      "holdPct": 81.4,
-      "breakPct": 17.2,
-      "firstServeWonPct": 73.3,
-      "returnPointsWonPct": 34.9
+      "matchesWithStats": 193,
+      "holdPct": 81.2,
+      "breakPct": 18.0,
+      "firstServeWonPct": 73.1,
+      "returnPointsWonPct": 35.1
     },
     {
       "name": "Filip Krajinovic",
       "tour": "ATP",
-      "matchesWithStats": 142,
+      "matchesWithStats": 170,
       "holdPct": 77.3,
-      "breakPct": 22.7,
-      "firstServeWonPct": 68.9,
-      "returnPointsWonPct": 37.1
+      "breakPct": 23.4,
+      "firstServeWonPct": 68.8,
+      "returnPointsWonPct": 37.6
     },
     {
       "name": "Gael Monfils",
       "tour": "ATP",
-      "matchesWithStats": 226,
-      "holdPct": 81.3,
-      "breakPct": 22.7,
-      "firstServeWonPct": 73.7,
-      "returnPointsWonPct": 37.3
+      "matchesWithStats": 249,
+      "holdPct": 81.4,
+      "breakPct": 23.1,
+      "firstServeWonPct": 73.6,
+      "returnPointsWonPct": 37.6
     },
     {
       "name": "Mitchell Krueger",
       "tour": "ATP",
-      "matchesWithStats": 25,
-      "holdPct": 78.2,
-      "breakPct": 17.8,
-      "firstServeWonPct": 69.1,
-      "returnPointsWonPct": 35.0
+      "matchesWithStats": 27,
+      "holdPct": 77.2,
+      "breakPct": 18.0,
+      "firstServeWonPct": 68.8,
+      "returnPointsWonPct": 34.9
     },
     {
       "name": "Daniel Evans",
       "tour": "ATP",
-      "matchesWithStats": 229,
-      "holdPct": 77.4,
-      "breakPct": 22.0,
-      "firstServeWonPct": 70.7,
-      "returnPointsWonPct": 37.1
+      "matchesWithStats": 262,
+      "holdPct": 77.5,
+      "breakPct": 22.4,
+      "firstServeWonPct": 70.6,
+      "returnPointsWonPct": 37.3
     },
     {
       "name": "Kamil Majchrzak",
       "tour": "ATP",
-      "matchesWithStats": 95,
-      "holdPct": 79.9,
+      "matchesWithStats": 96,
+      "holdPct": 79.0,
       "breakPct": 19.0,
-      "firstServeWonPct": 71.8,
-      "returnPointsWonPct": 36.0
+      "firstServeWonPct": 71.4,
+      "returnPointsWonPct": 35.9
     },
     {
       "name": "Viktor Troicki",
       "tour": "ATP",
-      "matchesWithStats": 13,
+      "matchesWithStats": 16,
       "holdPct": 80.5,
-      "breakPct": 13.9,
-      "firstServeWonPct": 71.3,
-      "returnPointsWonPct": 32.7
+      "breakPct": 14.4,
+      "firstServeWonPct": 70.7,
+      "returnPointsWonPct": 32.8
     },
     {
       "name": "Lloyd Harris",
       "tour": "ATP",
-      "matchesWithStats": 119,
-      "holdPct": 82.4,
-      "breakPct": 16.0,
-      "firstServeWonPct": 75.0,
-      "returnPointsWonPct": 33.1
+      "matchesWithStats": 143,
+      "holdPct": 82.0,
+      "breakPct": 16.2,
+      "firstServeWonPct": 74.9,
+      "returnPointsWonPct": 33.5
     },
     {
       "name": "Rudolf Molleker",
@@ -1103,20 +1103,20 @@
     {
       "name": "Christopher Eubanks",
       "tour": "ATP",
-      "matchesWithStats": 103,
-      "holdPct": 84.8,
-      "breakPct": 11.7,
-      "firstServeWonPct": 73.7,
+      "matchesWithStats": 104,
+      "holdPct": 84.7,
+      "breakPct": 11.6,
+      "firstServeWonPct": 73.6,
       "returnPointsWonPct": 30.5
     },
     {
       "name": "Stefano Travaglia",
       "tour": "ATP",
-      "matchesWithStats": 54,
-      "holdPct": 73.6,
-      "breakPct": 20.8,
-      "firstServeWonPct": 70.7,
-      "returnPointsWonPct": 36.0
+      "matchesWithStats": 70,
+      "holdPct": 74.4,
+      "breakPct": 20.1,
+      "firstServeWonPct": 71.5,
+      "returnPointsWonPct": 35.6
     },
     {
       "name": "Luca Vanni",
@@ -1130,11 +1130,11 @@
     {
       "name": "Henri Laaksonen",
       "tour": "ATP",
-      "matchesWithStats": 49,
-      "holdPct": 74.0,
-      "breakPct": 18.2,
-      "firstServeWonPct": 69.5,
-      "returnPointsWonPct": 35.5
+      "matchesWithStats": 57,
+      "holdPct": 74.4,
+      "breakPct": 17.8,
+      "firstServeWonPct": 69.8,
+      "returnPointsWonPct": 35.3
     },
     {
       "name": "Bjorn Fratangelo",
@@ -1148,11 +1148,11 @@
     {
       "name": "Tatsuma Ito",
       "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 62.5,
-      "breakPct": 19.0,
-      "firstServeWonPct": 68.1,
-      "returnPointsWonPct": 37.5
+      "matchesWithStats": 5,
+      "holdPct": 68.7,
+      "breakPct": 17.1,
+      "firstServeWonPct": 68.3,
+      "returnPointsWonPct": 35.7
     },
     {
       "name": "Gleb Sakharov",
@@ -1175,20 +1175,20 @@
     {
       "name": "Jack Sock",
       "tour": "ATP",
-      "matchesWithStats": 38,
-      "holdPct": 79.2,
-      "breakPct": 18.3,
-      "firstServeWonPct": 71.9,
-      "returnPointsWonPct": 34.6
+      "matchesWithStats": 45,
+      "holdPct": 78.5,
+      "breakPct": 18.5,
+      "firstServeWonPct": 71.7,
+      "returnPointsWonPct": 34.9
     },
     {
       "name": "Thomas Fabbiano",
       "tour": "ATP",
-      "matchesWithStats": 32,
-      "holdPct": 77.2,
-      "breakPct": 18.0,
-      "firstServeWonPct": 67.3,
-      "returnPointsWonPct": 34.9
+      "matchesWithStats": 33,
+      "holdPct": 76.5,
+      "breakPct": 17.9,
+      "firstServeWonPct": 67.2,
+      "returnPointsWonPct": 35.0
     },
     {
       "name": "Jason Kubler",
@@ -1202,19 +1202,19 @@
     {
       "name": "Marc Polmans",
       "tour": "ATP",
-      "matchesWithStats": 15,
-      "holdPct": 71.1,
-      "breakPct": 21.9,
-      "firstServeWonPct": 66.5,
-      "returnPointsWonPct": 37.2
+      "matchesWithStats": 21,
+      "holdPct": 71.2,
+      "breakPct": 22.0,
+      "firstServeWonPct": 65.3,
+      "returnPointsWonPct": 37.5
     },
     {
       "name": "Bernard Tomic",
       "tour": "ATP",
-      "matchesWithStats": 27,
-      "holdPct": 73.0,
-      "breakPct": 13.9,
-      "firstServeWonPct": 68.4,
+      "matchesWithStats": 28,
+      "holdPct": 72.8,
+      "breakPct": 13.7,
+      "firstServeWonPct": 68.2,
       "returnPointsWonPct": 31.4
     },
     {
@@ -1229,83 +1229,83 @@
     {
       "name": "Cristian Garin",
       "tour": "ATP",
-      "matchesWithStats": 212,
-      "holdPct": 76.4,
-      "breakPct": 23.4,
-      "firstServeWonPct": 69.5,
-      "returnPointsWonPct": 37.7
+      "matchesWithStats": 241,
+      "holdPct": 76.2,
+      "breakPct": 23.7,
+      "firstServeWonPct": 69.6,
+      "returnPointsWonPct": 37.9
     },
     {
       "name": "Mikhail Kukushkin",
       "tour": "ATP",
-      "matchesWithStats": 83,
-      "holdPct": 74.5,
-      "breakPct": 18.7,
+      "matchesWithStats": 99,
+      "holdPct": 74.1,
+      "breakPct": 19.8,
       "firstServeWonPct": 65.1,
-      "returnPointsWonPct": 34.8
+      "returnPointsWonPct": 35.4
     },
     {
       "name": "Mirza Basic",
       "tour": "ATP",
-      "matchesWithStats": 7,
-      "holdPct": 71.6,
-      "breakPct": 18.5,
-      "firstServeWonPct": 65.8,
-      "returnPointsWonPct": 34.0
+      "matchesWithStats": 8,
+      "holdPct": 70.4,
+      "breakPct": 17.6,
+      "firstServeWonPct": 65.3,
+      "returnPointsWonPct": 33.6
     },
     {
       "name": "Mischa Zverev",
       "tour": "ATP",
-      "matchesWithStats": 16,
-      "holdPct": 65.5,
-      "breakPct": 9.5,
-      "firstServeWonPct": 65.3,
-      "returnPointsWonPct": 29.9
+      "matchesWithStats": 19,
+      "holdPct": 67.2,
+      "breakPct": 11.6,
+      "firstServeWonPct": 65.7,
+      "returnPointsWonPct": 30.3
     },
     {
       "name": "Federico Delbonis",
       "tour": "ATP",
-      "matchesWithStats": 115,
-      "holdPct": 73.2,
-      "breakPct": 24.3,
-      "firstServeWonPct": 66.8,
-      "returnPointsWonPct": 37.7
+      "matchesWithStats": 136,
+      "holdPct": 73.4,
+      "breakPct": 23.7,
+      "firstServeWonPct": 67.1,
+      "returnPointsWonPct": 37.6
     },
     {
       "name": "Feliciano Lopez",
       "tour": "ATP",
-      "matchesWithStats": 76,
+      "matchesWithStats": 93,
       "holdPct": 81.8,
-      "breakPct": 11.7,
-      "firstServeWonPct": 77.0,
+      "breakPct": 11.9,
+      "firstServeWonPct": 77.3,
       "returnPointsWonPct": 31.1
     },
     {
       "name": "Nerman Fatic",
       "tour": "ATP",
-      "matchesWithStats": 4,
-      "holdPct": 71.1,
-      "breakPct": 21.7,
-      "firstServeWonPct": 63.0,
-      "returnPointsWonPct": 34.5
+      "matchesWithStats": 3,
+      "holdPct": 67.6,
+      "breakPct": 25.7,
+      "firstServeWonPct": 62.3,
+      "returnPointsWonPct": 37.7
     },
     {
       "name": "Jurij Rodionov",
       "tour": "ATP",
-      "matchesWithStats": 37,
-      "holdPct": 79.7,
-      "breakPct": 14.1,
-      "firstServeWonPct": 71.8,
-      "returnPointsWonPct": 34.1
+      "matchesWithStats": 39,
+      "holdPct": 78.4,
+      "breakPct": 14.0,
+      "firstServeWonPct": 70.0,
+      "returnPointsWonPct": 33.7
     },
     {
       "name": "Dennis Novak",
       "tour": "ATP",
-      "matchesWithStats": 36,
-      "holdPct": 73.0,
-      "breakPct": 14.4,
-      "firstServeWonPct": 68.2,
-      "returnPointsWonPct": 33.4
+      "matchesWithStats": 54,
+      "holdPct": 73.9,
+      "breakPct": 16.3,
+      "firstServeWonPct": 67.7,
+      "returnPointsWonPct": 34.2
     },
     {
       "name": "Arthur De Greef",
@@ -1319,11 +1319,11 @@
     {
       "name": "Kimmer Coppejans",
       "tour": "ATP",
-      "matchesWithStats": 9,
-      "holdPct": 74.6,
-      "breakPct": 19.0,
-      "firstServeWonPct": 65.5,
-      "returnPointsWonPct": 34.8
+      "matchesWithStats": 13,
+      "holdPct": 71.5,
+      "breakPct": 16.7,
+      "firstServeWonPct": 65.3,
+      "returnPointsWonPct": 34.6
     },
     {
       "name": "Rogerio Dutra Silva",
@@ -1337,56 +1337,56 @@
     {
       "name": "Filip Horansky",
       "tour": "ATP",
-      "matchesWithStats": 4,
-      "holdPct": 74.4,
-      "breakPct": 12.2,
-      "firstServeWonPct": 63.6,
-      "returnPointsWonPct": 30.0
+      "matchesWithStats": 7,
+      "holdPct": 67.6,
+      "breakPct": 12.5,
+      "firstServeWonPct": 63.0,
+      "returnPointsWonPct": 30.5
     },
     {
       "name": "Norbert Gombos",
       "tour": "ATP",
-      "matchesWithStats": 40,
-      "holdPct": 76.1,
-      "breakPct": 17.0,
-      "firstServeWonPct": 69.7,
-      "returnPointsWonPct": 34.1
+      "matchesWithStats": 54,
+      "holdPct": 75.8,
+      "breakPct": 18.4,
+      "firstServeWonPct": 69.8,
+      "returnPointsWonPct": 35.4
     },
     {
       "name": "Tallon Griekspoor",
       "tour": "ATP",
-      "matchesWithStats": 251,
+      "matchesWithStats": 252,
       "holdPct": 84.0,
       "breakPct": 14.6,
-      "firstServeWonPct": 74.3,
-      "returnPointsWonPct": 32.6
+      "firstServeWonPct": 74.4,
+      "returnPointsWonPct": 32.7
     },
     {
       "name": "Lukas Rosol",
       "tour": "ATP",
-      "matchesWithStats": 7,
-      "holdPct": 72.6,
-      "breakPct": 12.3,
-      "firstServeWonPct": 68.8,
-      "returnPointsWonPct": 30.8
+      "matchesWithStats": 9,
+      "holdPct": 73.4,
+      "breakPct": 12.8,
+      "firstServeWonPct": 69.1,
+      "returnPointsWonPct": 30.9
     },
     {
       "name": "Jiri Lehecka",
       "tour": "ATP",
-      "matchesWithStats": 228,
-      "holdPct": 82.9,
+      "matchesWithStats": 223,
+      "holdPct": 82.6,
       "breakPct": 19.0,
-      "firstServeWonPct": 73.3,
+      "firstServeWonPct": 73.2,
       "returnPointsWonPct": 35.2
     },
     {
       "name": "Zsombor Piros",
       "tour": "ATP",
-      "matchesWithStats": 10,
-      "holdPct": 67.2,
-      "breakPct": 26.7,
-      "firstServeWonPct": 61.9,
-      "returnPointsWonPct": 38.5
+      "matchesWithStats": 9,
+      "holdPct": 63.6,
+      "breakPct": 28.7,
+      "firstServeWonPct": 60.9,
+      "returnPointsWonPct": 38.9
     },
     {
       "name": "Peter Nagy",
@@ -1427,8 +1427,8 @@
     {
       "name": "Yibing Wu",
       "tour": "ATP",
-      "matchesWithStats": 57,
-      "holdPct": 77.4,
+      "matchesWithStats": 56,
+      "holdPct": 77.7,
       "breakPct": 18.2,
       "firstServeWonPct": 68.2,
       "returnPointsWonPct": 34.9
@@ -1436,65 +1436,65 @@
     {
       "name": "Alexander Bublik",
       "tour": "ATP",
-      "matchesWithStats": 338,
-      "holdPct": 82.1,
-      "breakPct": 18.4,
-      "firstServeWonPct": 77.4,
+      "matchesWithStats": 363,
+      "holdPct": 81.8,
+      "breakPct": 18.1,
+      "firstServeWonPct": 77.3,
       "returnPointsWonPct": 34.8
     },
     {
       "name": "Sanjar Fayziev",
       "tour": "ATP",
-      "matchesWithStats": 5,
-      "holdPct": 69.5,
-      "breakPct": 18.0,
-      "firstServeWonPct": 68.9,
-      "returnPointsWonPct": 33.9
+      "matchesWithStats": 6,
+      "holdPct": 66.7,
+      "breakPct": 15.9,
+      "firstServeWonPct": 66.8,
+      "returnPointsWonPct": 33.3
     },
     {
       "name": "Marc Andrea Huesler",
       "tour": "ATP",
-      "matchesWithStats": 70,
-      "holdPct": 82.2,
-      "breakPct": 14.3,
-      "firstServeWonPct": 73.2,
-      "returnPointsWonPct": 32.4
+      "matchesWithStats": 77,
+      "holdPct": 82.1,
+      "breakPct": 15.0,
+      "firstServeWonPct": 73.3,
+      "returnPointsWonPct": 33.0
     },
     {
       "name": "Santiago Giraldo",
       "tour": "ATP",
-      "matchesWithStats": 5,
-      "holdPct": 74.6,
-      "breakPct": 25.4,
+      "matchesWithStats": 6,
+      "holdPct": 71.6,
+      "breakPct": 23.2,
       "firstServeWonPct": 66.9,
-      "returnPointsWonPct": 36.6
+      "returnPointsWonPct": 35.6
     },
     {
       "name": "Elias Ymer",
       "tour": "ATP",
-      "matchesWithStats": 68,
+      "matchesWithStats": 69,
       "holdPct": 71.4,
-      "breakPct": 22.6,
+      "breakPct": 22.3,
       "firstServeWonPct": 69.3,
-      "returnPointsWonPct": 37.1
+      "returnPointsWonPct": 37.0
     },
     {
       "name": "Daniel Elahi Galan",
       "tour": "ATP",
-      "matchesWithStats": 114,
-      "holdPct": 73.7,
-      "breakPct": 20.2,
-      "firstServeWonPct": 68.1,
-      "returnPointsWonPct": 36.4
+      "matchesWithStats": 121,
+      "holdPct": 73.8,
+      "breakPct": 20.7,
+      "firstServeWonPct": 68.0,
+      "returnPointsWonPct": 36.6
     },
     {
       "name": "Mikael Ymer",
       "tour": "ATP",
-      "matchesWithStats": 114,
-      "holdPct": 70.6,
-      "breakPct": 27.0,
-      "firstServeWonPct": 64.1,
-      "returnPointsWonPct": 39.4
+      "matchesWithStats": 127,
+      "holdPct": 70.5,
+      "breakPct": 26.8,
+      "firstServeWonPct": 64.3,
+      "returnPointsWonPct": 39.3
     },
     {
       "name": "Alejandro Gonzalez",
@@ -1508,20 +1508,20 @@
     {
       "name": "Juan Ignacio Londero",
       "tour": "ATP",
-      "matchesWithStats": 63,
-      "holdPct": 75.6,
-      "breakPct": 20.0,
-      "firstServeWonPct": 67.9,
-      "returnPointsWonPct": 36.5
+      "matchesWithStats": 82,
+      "holdPct": 75.5,
+      "breakPct": 20.6,
+      "firstServeWonPct": 68.0,
+      "returnPointsWonPct": 36.6
     },
     {
       "name": "Pedro Cachin",
       "tour": "ATP",
-      "matchesWithStats": 67,
+      "matchesWithStats": 69,
       "holdPct": 74.6,
-      "breakPct": 18.9,
-      "firstServeWonPct": 69.1,
-      "returnPointsWonPct": 35.4
+      "breakPct": 19.2,
+      "firstServeWonPct": 69.0,
+      "returnPointsWonPct": 35.6
     },
     {
       "name": "Alessandro Giannessi",
@@ -1535,19 +1535,19 @@
     {
       "name": "Lorenzo Sonego",
       "tour": "ATP",
-      "matchesWithStats": 320,
-      "holdPct": 82.6,
-      "breakPct": 17.5,
+      "matchesWithStats": 345,
+      "holdPct": 82.5,
+      "breakPct": 17.6,
       "firstServeWonPct": 72.6,
       "returnPointsWonPct": 34.6
     },
     {
       "name": "Facundo Bagnis",
       "tour": "ATP",
-      "matchesWithStats": 73,
+      "matchesWithStats": 78,
       "holdPct": 74.7,
-      "breakPct": 20.9,
-      "firstServeWonPct": 67.0,
+      "breakPct": 20.8,
+      "firstServeWonPct": 66.8,
       "returnPointsWonPct": 36.4
     },
     {
@@ -1562,29 +1562,29 @@
     {
       "name": "Thiago Seyboth Wild",
       "tour": "ATP",
-      "matchesWithStats": 84,
-      "holdPct": 77.1,
-      "breakPct": 17.8,
-      "firstServeWonPct": 68.9,
-      "returnPointsWonPct": 34.6
+      "matchesWithStats": 92,
+      "holdPct": 77.7,
+      "breakPct": 18.4,
+      "firstServeWonPct": 69.3,
+      "returnPointsWonPct": 35.1
     },
     {
       "name": "Hugo Dellien",
       "tour": "ATP",
-      "matchesWithStats": 83,
-      "holdPct": 69.9,
-      "breakPct": 20.5,
+      "matchesWithStats": 94,
+      "holdPct": 69.3,
+      "breakPct": 20.8,
       "firstServeWonPct": 63.1,
-      "returnPointsWonPct": 36.4
+      "returnPointsWonPct": 36.8
     },
     {
       "name": "Andrej Martin",
       "tour": "ATP",
-      "matchesWithStats": 19,
-      "holdPct": 60.0,
-      "breakPct": 25.2,
-      "firstServeWonPct": 59.3,
-      "returnPointsWonPct": 39.4
+      "matchesWithStats": 33,
+      "holdPct": 65.6,
+      "breakPct": 24.1,
+      "firstServeWonPct": 61.5,
+      "returnPointsWonPct": 39.0
     },
     {
       "name": "Marcos Baghdatis",
@@ -1598,11 +1598,11 @@
     {
       "name": "Ruben Bemelmans",
       "tour": "ATP",
-      "matchesWithStats": 4,
-      "holdPct": 57.5,
-      "breakPct": 19.0,
-      "firstServeWonPct": 60.4,
-      "returnPointsWonPct": 36.2
+      "matchesWithStats": 6,
+      "holdPct": 69.4,
+      "breakPct": 13.5,
+      "firstServeWonPct": 65.4,
+      "returnPointsWonPct": 31.8
     },
     {
       "name": "Adrian Menendez Maceiras",
@@ -1634,11 +1634,11 @@
     {
       "name": "Yannick Maden",
       "tour": "ATP",
-      "matchesWithStats": 9,
-      "holdPct": 70.2,
-      "breakPct": 24.1,
-      "firstServeWonPct": 62.8,
-      "returnPointsWonPct": 37.4
+      "matchesWithStats": 10,
+      "holdPct": 72.2,
+      "breakPct": 22.7,
+      "firstServeWonPct": 63.6,
+      "returnPointsWonPct": 36.1
     },
     {
       "name": "Daniel Brands",
@@ -1661,20 +1661,20 @@
     {
       "name": "Adrian Andreev",
       "tour": "ATP",
-      "matchesWithStats": 6,
-      "holdPct": 70.0,
-      "breakPct": 22.2,
-      "firstServeWonPct": 61.1,
-      "returnPointsWonPct": 36.2
+      "matchesWithStats": 7,
+      "holdPct": 67.9,
+      "breakPct": 20.0,
+      "firstServeWonPct": 60.5,
+      "returnPointsWonPct": 35.0
     },
     {
       "name": "Dimitar Kuzmanov",
       "tour": "ATP",
-      "matchesWithStats": 12,
-      "holdPct": 74.3,
-      "breakPct": 24.0,
-      "firstServeWonPct": 66.3,
-      "returnPointsWonPct": 39.1
+      "matchesWithStats": 16,
+      "holdPct": 73.5,
+      "breakPct": 27.9,
+      "firstServeWonPct": 66.1,
+      "returnPointsWonPct": 40.0
     },
     {
       "name": "Marcelo Arevalo",
@@ -1688,29 +1688,29 @@
     {
       "name": "Francisco Cerundolo",
       "tour": "ATP",
-      "matchesWithStats": 279,
-      "holdPct": 76.2,
-      "breakPct": 27.8,
-      "firstServeWonPct": 67.7,
+      "matchesWithStats": 277,
+      "holdPct": 76.1,
+      "breakPct": 27.9,
+      "firstServeWonPct": 67.6,
       "returnPointsWonPct": 39.9
     },
     {
       "name": "Brayden Schnur",
       "tour": "ATP",
-      "matchesWithStats": 17,
-      "holdPct": 75.0,
-      "breakPct": 11.0,
-      "firstServeWonPct": 69.0,
-      "returnPointsWonPct": 30.8
+      "matchesWithStats": 18,
+      "holdPct": 73.8,
+      "breakPct": 11.8,
+      "firstServeWonPct": 68.5,
+      "returnPointsWonPct": 31.0
     },
     {
       "name": "Jason Jung",
       "tour": "ATP",
-      "matchesWithStats": 16,
-      "holdPct": 76.0,
-      "breakPct": 15.4,
-      "firstServeWonPct": 66.6,
-      "returnPointsWonPct": 34.4
+      "matchesWithStats": 25,
+      "holdPct": 73.1,
+      "breakPct": 17.9,
+      "firstServeWonPct": 66.2,
+      "returnPointsWonPct": 35.2
     },
     {
       "name": "Lukas Lacko",
@@ -1724,11 +1724,11 @@
     {
       "name": "Noah Rubin",
       "tour": "ATP",
-      "matchesWithStats": 5,
-      "holdPct": 65.7,
-      "breakPct": 11.8,
-      "firstServeWonPct": 64.2,
-      "returnPointsWonPct": 31.6
+      "matchesWithStats": 7,
+      "holdPct": 64.7,
+      "breakPct": 14.3,
+      "firstServeWonPct": 64.3,
+      "returnPointsWonPct": 32.4
     },
     {
       "name": "Peter Polansky",
@@ -1787,11 +1787,11 @@
     {
       "name": "Darian King",
       "tour": "ATP",
-      "matchesWithStats": 8,
-      "holdPct": 68.4,
-      "breakPct": 44.7,
-      "firstServeWonPct": 64.1,
-      "returnPointsWonPct": 46.1
+      "matchesWithStats": 9,
+      "holdPct": 64.7,
+      "breakPct": 43.5,
+      "firstServeWonPct": 62.6,
+      "returnPointsWonPct": 45.5
     },
     {
       "name": "Yosuke Watanuki",
@@ -1805,11 +1805,11 @@
     {
       "name": "Gregoire Barrere",
       "tour": "ATP",
-      "matchesWithStats": 83,
-      "holdPct": 77.5,
-      "breakPct": 19.0,
-      "firstServeWonPct": 70.1,
-      "returnPointsWonPct": 35.5
+      "matchesWithStats": 95,
+      "holdPct": 77.6,
+      "breakPct": 18.4,
+      "firstServeWonPct": 70.2,
+      "returnPointsWonPct": 35.2
     },
     {
       "name": "Constant Lestienne",
@@ -1823,38 +1823,38 @@
     {
       "name": "Egor Gerasimov",
       "tour": "ATP",
-      "matchesWithStats": 68,
-      "holdPct": 75.9,
-      "breakPct": 18.2,
-      "firstServeWonPct": 70.5,
-      "returnPointsWonPct": 35.9
+      "matchesWithStats": 91,
+      "holdPct": 78.0,
+      "breakPct": 17.8,
+      "firstServeWonPct": 71.6,
+      "returnPointsWonPct": 35.3
     },
     {
       "name": "Casper Ruud",
       "tour": "ATP",
-      "matchesWithStats": 402,
+      "matchesWithStats": 437,
       "holdPct": 84.1,
       "breakPct": 23.8,
-      "firstServeWonPct": 72.8,
+      "firstServeWonPct": 72.6,
       "returnPointsWonPct": 37.7
     },
     {
       "name": "Gerardo Lopez Villasenor",
       "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 64.5,
-      "breakPct": 12.9,
-      "firstServeWonPct": 65.6,
-      "returnPointsWonPct": 32.1
+      "matchesWithStats": 6,
+      "holdPct": 75.0,
+      "breakPct": 20.9,
+      "firstServeWonPct": 70.7,
+      "returnPointsWonPct": 35.5
     },
     {
       "name": "Federico Gaio",
       "tour": "ATP",
-      "matchesWithStats": 7,
-      "holdPct": 65.3,
-      "breakPct": 17.8,
-      "firstServeWonPct": 66.8,
-      "returnPointsWonPct": 35.2
+      "matchesWithStats": 10,
+      "holdPct": 68.9,
+      "breakPct": 18.3,
+      "firstServeWonPct": 68.9,
+      "returnPointsWonPct": 35.8
     },
     {
       "name": "Emilio Nava",
@@ -1863,43 +1863,43 @@
       "holdPct": 77.0,
       "breakPct": 13.0,
       "firstServeWonPct": 71.3,
-      "returnPointsWonPct": 32.0
+      "returnPointsWonPct": 31.9
     },
     {
       "name": "Corentin Moutet",
       "tour": "ATP",
-      "matchesWithStats": 195,
-      "holdPct": 73.9,
-      "breakPct": 23.7,
+      "matchesWithStats": 212,
+      "holdPct": 73.8,
+      "breakPct": 23.6,
       "firstServeWonPct": 65.7,
       "returnPointsWonPct": 38.2
     },
     {
       "name": "Mohamed Safwat",
       "tour": "ATP",
-      "matchesWithStats": 4,
-      "holdPct": 77.4,
-      "breakPct": 32.1,
-      "firstServeWonPct": 72.1,
-      "returnPointsWonPct": 41.5
+      "matchesWithStats": 7,
+      "holdPct": 71.6,
+      "breakPct": 25.2,
+      "firstServeWonPct": 66.8,
+      "returnPointsWonPct": 37.9
     },
     {
       "name": "Marco Trungelliti",
       "tour": "ATP",
-      "matchesWithStats": 29,
-      "holdPct": 75.4,
-      "breakPct": 18.0,
-      "firstServeWonPct": 69.7,
-      "returnPointsWonPct": 34.9
+      "matchesWithStats": 30,
+      "holdPct": 75.3,
+      "breakPct": 17.3,
+      "firstServeWonPct": 69.5,
+      "returnPointsWonPct": 34.6
     },
     {
       "name": "Pedro Martinez",
       "tour": "ATP",
-      "matchesWithStats": 191,
-      "holdPct": 71.2,
-      "breakPct": 22.8,
+      "matchesWithStats": 207,
+      "holdPct": 71.4,
+      "breakPct": 23.2,
       "firstServeWonPct": 64.6,
-      "returnPointsWonPct": 37.7
+      "returnPointsWonPct": 37.9
     },
     {
       "name": "Pedro Sakamoto",
@@ -1913,11 +1913,11 @@
     {
       "name": "Marcos Giron",
       "tour": "ATP",
-      "matchesWithStats": 274,
-      "holdPct": 79.4,
-      "breakPct": 19.4,
+      "matchesWithStats": 285,
+      "holdPct": 79.1,
+      "breakPct": 19.1,
       "firstServeWonPct": 71.5,
-      "returnPointsWonPct": 35.7
+      "returnPointsWonPct": 35.5
     },
     {
       "name": "Donald Young",
@@ -1940,11 +1940,11 @@
     {
       "name": "Chun Hsin Tseng",
       "tour": "ATP",
-      "matchesWithStats": 26,
-      "holdPct": 70.6,
-      "breakPct": 14.4,
-      "firstServeWonPct": 65.7,
-      "returnPointsWonPct": 32.8
+      "matchesWithStats": 44,
+      "holdPct": 71.3,
+      "breakPct": 16.5,
+      "firstServeWonPct": 66.4,
+      "returnPointsWonPct": 33.8
     },
     {
       "name": "Pedja Krstin",
@@ -1958,29 +1958,29 @@
     {
       "name": "Cedrik Marcel Stebe",
       "tour": "ATP",
-      "matchesWithStats": 24,
-      "holdPct": 70.5,
-      "breakPct": 19.4,
+      "matchesWithStats": 29,
+      "holdPct": 71.7,
+      "breakPct": 19.0,
       "firstServeWonPct": 68.6,
-      "returnPointsWonPct": 35.2
+      "returnPointsWonPct": 35.5
     },
     {
       "name": "Jozef Kovalik",
       "tour": "ATP",
-      "matchesWithStats": 39,
-      "holdPct": 71.6,
-      "breakPct": 20.3,
-      "firstServeWonPct": 65.4,
-      "returnPointsWonPct": 35.5
+      "matchesWithStats": 46,
+      "holdPct": 71.8,
+      "breakPct": 19.2,
+      "firstServeWonPct": 65.6,
+      "returnPointsWonPct": 35.1
     },
     {
       "name": "Alejandro Davidovich Fokina",
       "tour": "ATP",
-      "matchesWithStats": 302,
-      "holdPct": 76.7,
-      "breakPct": 24.8,
-      "firstServeWonPct": 67.1,
-      "returnPointsWonPct": 38.4
+      "matchesWithStats": 321,
+      "holdPct": 76.3,
+      "breakPct": 25.3,
+      "firstServeWonPct": 66.9,
+      "returnPointsWonPct": 38.7
     },
     {
       "name": "Lucas Catarina",
@@ -1994,19 +1994,19 @@
     {
       "name": "Attila Balazs",
       "tour": "ATP",
-      "matchesWithStats": 14,
-      "holdPct": 68.8,
-      "breakPct": 16.9,
-      "firstServeWonPct": 62.9,
-      "returnPointsWonPct": 33.6
+      "matchesWithStats": 26,
+      "holdPct": 71.8,
+      "breakPct": 20.7,
+      "firstServeWonPct": 66.1,
+      "returnPointsWonPct": 35.6
     },
     {
       "name": "Jannik Sinner",
       "tour": "ATP",
-      "matchesWithStats": 411,
-      "holdPct": 87.3,
+      "matchesWithStats": 441,
+      "holdPct": 86.8,
       "breakPct": 28.6,
-      "firstServeWonPct": 76.2,
+      "firstServeWonPct": 75.8,
       "returnPointsWonPct": 40.7
     },
     {
@@ -2021,11 +2021,11 @@
     {
       "name": "Joao Domingues",
       "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 79.3,
-      "breakPct": 31.0,
-      "firstServeWonPct": 62.4,
-      "returnPointsWonPct": 40.8
+      "matchesWithStats": 6,
+      "holdPct": 77.4,
+      "breakPct": 25.4,
+      "firstServeWonPct": 61.1,
+      "returnPointsWonPct": 38.7
     },
     {
       "name": "Filippo Baldi",
@@ -2039,19 +2039,19 @@
     {
       "name": "Salvatore Caruso",
       "tour": "ATP",
-      "matchesWithStats": 37,
-      "holdPct": 69.1,
-      "breakPct": 22.9,
-      "firstServeWonPct": 63.8,
-      "returnPointsWonPct": 37.1
+      "matchesWithStats": 57,
+      "holdPct": 71.1,
+      "breakPct": 20.7,
+      "firstServeWonPct": 65.2,
+      "returnPointsWonPct": 36.2
     },
     {
       "name": "Richard Gasquet",
       "tour": "ATP",
-      "matchesWithStats": 171,
-      "holdPct": 77.4,
-      "breakPct": 18.7,
-      "firstServeWonPct": 70.8,
+      "matchesWithStats": 192,
+      "holdPct": 77.2,
+      "breakPct": 19.2,
+      "firstServeWonPct": 70.9,
       "returnPointsWonPct": 35.7
     },
     {
@@ -2084,29 +2084,29 @@
     {
       "name": "Steven Diez",
       "tour": "ATP",
-      "matchesWithStats": 8,
-      "holdPct": 67.6,
-      "breakPct": 13.8,
-      "firstServeWonPct": 58.8,
-      "returnPointsWonPct": 32.6
+      "matchesWithStats": 9,
+      "holdPct": 66.7,
+      "breakPct": 15.2,
+      "firstServeWonPct": 60.3,
+      "returnPointsWonPct": 33.2
     },
     {
       "name": "Maxime Janvier",
       "tour": "ATP",
-      "matchesWithStats": 4,
+      "matchesWithStats": 5,
       "holdPct": 66.7,
-      "breakPct": 12.7,
-      "firstServeWonPct": 68.3,
-      "returnPointsWonPct": 32.1
+      "breakPct": 14.1,
+      "firstServeWonPct": 65.6,
+      "returnPointsWonPct": 33.5
     },
     {
       "name": "Elliot Benchetrit",
       "tour": "ATP",
-      "matchesWithStats": 9,
-      "holdPct": 71.7,
-      "breakPct": 16.3,
-      "firstServeWonPct": 70.4,
-      "returnPointsWonPct": 32.4
+      "matchesWithStats": 11,
+      "holdPct": 68.5,
+      "breakPct": 13.2,
+      "firstServeWonPct": 66.7,
+      "returnPointsWonPct": 30.6
     },
     {
       "name": "Blaz Rola",
@@ -2120,38 +2120,38 @@
     {
       "name": "Tommy Paul",
       "tour": "ATP",
-      "matchesWithStats": 326,
-      "holdPct": 81.2,
+      "matchesWithStats": 351,
+      "holdPct": 80.7,
       "breakPct": 25.4,
-      "firstServeWonPct": 71.7,
-      "returnPointsWonPct": 38.9
+      "firstServeWonPct": 71.5,
+      "returnPointsWonPct": 38.8
     },
     {
       "name": "Alexandre Muller",
       "tour": "ATP",
-      "matchesWithStats": 131,
-      "holdPct": 73.4,
-      "breakPct": 20.3,
-      "firstServeWonPct": 66.7,
-      "returnPointsWonPct": 36.2
+      "matchesWithStats": 128,
+      "holdPct": 73.3,
+      "breakPct": 20.1,
+      "firstServeWonPct": 66.6,
+      "returnPointsWonPct": 36.1
     },
     {
       "name": "Oscar Otte",
       "tour": "ATP",
-      "matchesWithStats": 73,
-      "holdPct": 80.1,
-      "breakPct": 18.0,
-      "firstServeWonPct": 75.7,
-      "returnPointsWonPct": 35.0
+      "matchesWithStats": 77,
+      "holdPct": 79.8,
+      "breakPct": 18.5,
+      "firstServeWonPct": 75.5,
+      "returnPointsWonPct": 35.3
     },
     {
       "name": "Quentin Halys",
       "tour": "ATP",
-      "matchesWithStats": 128,
-      "holdPct": 84.0,
-      "breakPct": 14.0,
-      "firstServeWonPct": 78.4,
-      "returnPointsWonPct": 32.5
+      "matchesWithStats": 126,
+      "holdPct": 83.9,
+      "breakPct": 14.2,
+      "firstServeWonPct": 78.2,
+      "returnPointsWonPct": 32.6
     },
     {
       "name": "Alexey Vatutin",
@@ -2165,11 +2165,11 @@
     {
       "name": "Yannick Hanfmann",
       "tour": "ATP",
-      "matchesWithStats": 165,
-      "holdPct": 79.0,
-      "breakPct": 19.3,
+      "matchesWithStats": 174,
+      "holdPct": 78.9,
+      "breakPct": 19.8,
       "firstServeWonPct": 69.3,
-      "returnPointsWonPct": 36.2
+      "returnPointsWonPct": 36.4
     },
     {
       "name": "Thiemo De Bakker",
@@ -2228,11 +2228,11 @@
     {
       "name": "Altug Celikbilek",
       "tour": "ATP",
-      "matchesWithStats": 13,
-      "holdPct": 79.9,
-      "breakPct": 24.6,
-      "firstServeWonPct": 74.0,
-      "returnPointsWonPct": 37.7
+      "matchesWithStats": 14,
+      "holdPct": 78.6,
+      "breakPct": 25.7,
+      "firstServeWonPct": 72.9,
+      "returnPointsWonPct": 38.4
     },
     {
       "name": "Kevin Krawietz",
@@ -2246,11 +2246,11 @@
     {
       "name": "Ergi Kirkin",
       "tour": "ATP",
-      "matchesWithStats": 4,
-      "holdPct": 59.0,
-      "breakPct": 21.6,
-      "firstServeWonPct": 62.6,
-      "returnPointsWonPct": 35.2
+      "matchesWithStats": 3,
+      "holdPct": 61.3,
+      "breakPct": 27.6,
+      "firstServeWonPct": 63.7,
+      "returnPointsWonPct": 38.5
     },
     {
       "name": "Jc Aragone",
@@ -2273,11 +2273,11 @@
     {
       "name": "Vasek Pospisil",
       "tour": "ATP",
-      "matchesWithStats": 49,
-      "holdPct": 82.1,
-      "breakPct": 14.3,
-      "firstServeWonPct": 77.1,
-      "returnPointsWonPct": 32.7
+      "matchesWithStats": 75,
+      "holdPct": 83.5,
+      "breakPct": 15.3,
+      "firstServeWonPct": 77.2,
+      "returnPointsWonPct": 33.3
     },
     {
       "name": "Andrea Arnaboldi",
@@ -2291,29 +2291,29 @@
     {
       "name": "Soon Woo Kwon",
       "tour": "ATP",
-      "matchesWithStats": 107,
-      "holdPct": 77.1,
-      "breakPct": 20.7,
-      "firstServeWonPct": 69.8,
+      "matchesWithStats": 122,
+      "holdPct": 77.4,
+      "breakPct": 20.6,
+      "firstServeWonPct": 69.9,
       "returnPointsWonPct": 36.5
     },
     {
       "name": "Yuichi Sugita",
       "tour": "ATP",
-      "matchesWithStats": 14,
-      "holdPct": 70.0,
-      "breakPct": 12.3,
-      "firstServeWonPct": 66.2,
-      "returnPointsWonPct": 34.2
+      "matchesWithStats": 23,
+      "holdPct": 69.4,
+      "breakPct": 15.5,
+      "firstServeWonPct": 66.4,
+      "returnPointsWonPct": 34.0
     },
     {
       "name": "Dominik Koepfer",
       "tour": "ATP",
-      "matchesWithStats": 116,
-      "holdPct": 75.1,
-      "breakPct": 20.1,
-      "firstServeWonPct": 68.1,
-      "returnPointsWonPct": 36.2
+      "matchesWithStats": 129,
+      "holdPct": 74.7,
+      "breakPct": 21.2,
+      "firstServeWonPct": 67.8,
+      "returnPointsWonPct": 36.7
     },
     {
       "name": "Facundo Arguello",
@@ -2336,11 +2336,11 @@
     {
       "name": "Nino Serdarusic",
       "tour": "ATP",
-      "matchesWithStats": 7,
-      "holdPct": 82.9,
-      "breakPct": 9.3,
-      "firstServeWonPct": 72.2,
-      "returnPointsWonPct": 29.3
+      "matchesWithStats": 8,
+      "holdPct": 83.5,
+      "breakPct": 9.0,
+      "firstServeWonPct": 73.9,
+      "returnPointsWonPct": 27.5
     },
     {
       "name": "Peter Torebko",
@@ -2381,11 +2381,11 @@
     {
       "name": "Sandro Ehrat",
       "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 66.7,
-      "breakPct": 13.6,
-      "firstServeWonPct": 68.5,
-      "returnPointsWonPct": 37.9
+      "matchesWithStats": 3,
+      "holdPct": 72.7,
+      "breakPct": 14.7,
+      "firstServeWonPct": 70.8,
+      "returnPointsWonPct": 35.7
     },
     {
       "name": "Julian Lenz",
@@ -2399,29 +2399,29 @@
     {
       "name": "Sumit Nagal",
       "tour": "ATP",
-      "matchesWithStats": 38,
-      "holdPct": 67.3,
-      "breakPct": 19.8,
-      "firstServeWonPct": 61.0,
-      "returnPointsWonPct": 36.1
+      "matchesWithStats": 42,
+      "holdPct": 65.1,
+      "breakPct": 18.6,
+      "firstServeWonPct": 60.8,
+      "returnPointsWonPct": 35.7
     },
     {
       "name": "Daniel Altmaier",
       "tour": "ATP",
-      "matchesWithStats": 184,
-      "holdPct": 76.4,
-      "breakPct": 17.6,
+      "matchesWithStats": 189,
+      "holdPct": 76.5,
+      "breakPct": 17.8,
       "firstServeWonPct": 70.1,
-      "returnPointsWonPct": 34.5
+      "returnPointsWonPct": 34.7
     },
     {
       "name": "Sebastian Ofner",
       "tour": "ATP",
-      "matchesWithStats": 105,
-      "holdPct": 78.2,
-      "breakPct": 17.5,
-      "firstServeWonPct": 73.7,
-      "returnPointsWonPct": 34.5
+      "matchesWithStats": 107,
+      "holdPct": 78.0,
+      "breakPct": 17.8,
+      "firstServeWonPct": 73.5,
+      "returnPointsWonPct": 34.6
     },
     {
       "name": "Lucas Miedler",
@@ -2444,11 +2444,11 @@
     {
       "name": "Thai Son Kwiatkowski",
       "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 68.4,
-      "breakPct": 17.9,
-      "firstServeWonPct": 67.8,
-      "returnPointsWonPct": 34.3
+      "matchesWithStats": 4,
+      "holdPct": 69.0,
+      "breakPct": 16.1,
+      "firstServeWonPct": 66.7,
+      "returnPointsWonPct": 32.7
     },
     {
       "name": "Mikael Torpegaard",
@@ -2492,16 +2492,16 @@
       "matchesWithStats": 37,
       "holdPct": 73.1,
       "breakPct": 17.6,
-      "firstServeWonPct": 68.4,
+      "firstServeWonPct": 68.6,
       "returnPointsWonPct": 34.3
     },
     {
       "name": "Jenson Brooksby",
       "tour": "ATP",
-      "matchesWithStats": 129,
-      "holdPct": 75.7,
+      "matchesWithStats": 128,
+      "holdPct": 75.9,
       "breakPct": 24.9,
-      "firstServeWonPct": 67.4,
+      "firstServeWonPct": 67.5,
       "returnPointsWonPct": 38.6
     },
     {
@@ -2516,11 +2516,11 @@
     {
       "name": "Ernesto Escobedo",
       "tour": "ATP",
-      "matchesWithStats": 18,
-      "holdPct": 73.2,
-      "breakPct": 17.1,
-      "firstServeWonPct": 68.1,
-      "returnPointsWonPct": 34.2
+      "matchesWithStats": 20,
+      "holdPct": 75.3,
+      "breakPct": 16.9,
+      "firstServeWonPct": 69.6,
+      "returnPointsWonPct": 34.6
     },
     {
       "name": "Rayane Roumane",
@@ -2570,29 +2570,29 @@
     {
       "name": "Zhizhen Zhang",
       "tour": "ATP",
-      "matchesWithStats": 134,
-      "holdPct": 81.6,
-      "breakPct": 15.9,
-      "firstServeWonPct": 72.4,
-      "returnPointsWonPct": 33.1
+      "matchesWithStats": 132,
+      "holdPct": 81.4,
+      "breakPct": 16.1,
+      "firstServeWonPct": 72.3,
+      "returnPointsWonPct": 33.2
     },
     {
       "name": "Go Soeda",
       "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 80.8,
-      "breakPct": 11.5,
-      "firstServeWonPct": 72.8,
-      "returnPointsWonPct": 27.8
+      "matchesWithStats": 8,
+      "holdPct": 77.6,
+      "breakPct": 16.3,
+      "firstServeWonPct": 68.9,
+      "returnPointsWonPct": 32.2
     },
     {
       "name": "Nikola Milojevic",
       "tour": "ATP",
-      "matchesWithStats": 8,
-      "holdPct": 65.5,
-      "breakPct": 27.4,
-      "firstServeWonPct": 64.2,
-      "returnPointsWonPct": 38.5
+      "matchesWithStats": 12,
+      "holdPct": 70.8,
+      "breakPct": 26.9,
+      "firstServeWonPct": 67.7,
+      "returnPointsWonPct": 39.3
     },
     {
       "name": "Alen Avidzba",
@@ -2624,29 +2624,29 @@
     {
       "name": "Gianluca Mager",
       "tour": "ATP",
-      "matchesWithStats": 47,
-      "holdPct": 79.4,
-      "breakPct": 17.4,
-      "firstServeWonPct": 72.3,
-      "returnPointsWonPct": 33.9
+      "matchesWithStats": 58,
+      "holdPct": 78.9,
+      "breakPct": 17.6,
+      "firstServeWonPct": 71.6,
+      "returnPointsWonPct": 34.1
     },
     {
       "name": "Borna Gojo",
       "tour": "ATP",
-      "matchesWithStats": 40,
-      "holdPct": 82.6,
-      "breakPct": 15.3,
+      "matchesWithStats": 41,
+      "holdPct": 82.5,
+      "breakPct": 15.7,
       "firstServeWonPct": 74.5,
-      "returnPointsWonPct": 33.4
+      "returnPointsWonPct": 33.5
     },
     {
       "name": "Botic Van De Zandschulp",
       "tour": "ATP",
-      "matchesWithStats": 204,
-      "holdPct": 77.4,
-      "breakPct": 22.3,
-      "firstServeWonPct": 71.5,
-      "returnPointsWonPct": 37.6
+      "matchesWithStats": 239,
+      "holdPct": 77.6,
+      "breakPct": 22.0,
+      "firstServeWonPct": 71.7,
+      "returnPointsWonPct": 37.5
     },
     {
       "name": "Nikola Mektic",
@@ -2658,6 +2658,852 @@
       "returnPointsWonPct": 21.4
     },
     {
+      "name": "Aleksandre Metreveli",
+      "tour": "ATP",
+      "matchesWithStats": 6,
+      "holdPct": 57.1,
+      "breakPct": 15.5,
+      "firstServeWonPct": 60.9,
+      "returnPointsWonPct": 29.6
+    },
+    {
+      "name": "Franco Roncadelli",
+      "tour": "ATP",
+      "matchesWithStats": 6,
+      "holdPct": 57.9,
+      "breakPct": 35.2,
+      "firstServeWonPct": 57.7,
+      "returnPointsWonPct": 42.8
+    },
+    {
+      "name": "Martin Cuevas",
+      "tour": "ATP",
+      "matchesWithStats": 3,
+      "holdPct": 64.3,
+      "breakPct": 7.1,
+      "firstServeWonPct": 64.4,
+      "returnPointsWonPct": 28.0
+    },
+    {
+      "name": "Alexander Cozbinov",
+      "tour": "ATP",
+      "matchesWithStats": 3,
+      "holdPct": 50.0,
+      "breakPct": 22.9,
+      "firstServeWonPct": 56.4,
+      "returnPointsWonPct": 36.4
+    },
+    {
+      "name": "Viktor Durasovic",
+      "tour": "ATP",
+      "matchesWithStats": 15,
+      "holdPct": 67.9,
+      "breakPct": 13.7,
+      "firstServeWonPct": 67.6,
+      "returnPointsWonPct": 29.6
+    },
+    {
+      "name": "Kacper Zuk",
+      "tour": "ATP",
+      "matchesWithStats": 6,
+      "holdPct": 76.8,
+      "breakPct": 10.3,
+      "firstServeWonPct": 70.3,
+      "returnPointsWonPct": 30.9
+    },
+    {
+      "name": "Michail Pervolarakis",
+      "tour": "ATP",
+      "matchesWithStats": 12,
+      "holdPct": 66.4,
+      "breakPct": 11.9,
+      "firstServeWonPct": 68.0,
+      "returnPointsWonPct": 30.9
+    },
+    {
+      "name": "Stephane Robert",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 58.3,
+      "breakPct": 25.0,
+      "firstServeWonPct": 65.5,
+      "returnPointsWonPct": 31.8
+    },
+    {
+      "name": "Michael Venus",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 66.7,
+      "breakPct": 10.0,
+      "firstServeWonPct": 80.0,
+      "returnPointsWonPct": 28.1
+    },
+    {
+      "name": "Mario Vilella Martinez",
+      "tour": "ATP",
+      "matchesWithStats": 10,
+      "holdPct": 81.3,
+      "breakPct": 14.6,
+      "firstServeWonPct": 74.2,
+      "returnPointsWonPct": 32.0
+    },
+    {
+      "name": "Yen Hsun Lu",
+      "tour": "ATP",
+      "matchesWithStats": 9,
+      "holdPct": 65.1,
+      "breakPct": 11.7,
+      "firstServeWonPct": 61.6,
+      "returnPointsWonPct": 30.4
+    },
+    {
+      "name": "Hugo Gaston",
+      "tour": "ATP",
+      "matchesWithStats": 125,
+      "holdPct": 69.3,
+      "breakPct": 22.7,
+      "firstServeWonPct": 65.3,
+      "returnPointsWonPct": 37.3
+    },
+    {
+      "name": "Alejandro Tabilo",
+      "tour": "ATP",
+      "matchesWithStats": 166,
+      "holdPct": 80.8,
+      "breakPct": 20.0,
+      "firstServeWonPct": 72.2,
+      "returnPointsWonPct": 35.9
+    },
+    {
+      "name": "Christopher Oconnell",
+      "tour": "ATP",
+      "matchesWithStats": 156,
+      "holdPct": 79.8,
+      "breakPct": 15.9,
+      "firstServeWonPct": 72.0,
+      "returnPointsWonPct": 33.8
+    },
+    {
+      "name": "Andrew Harris",
+      "tour": "ATP",
+      "matchesWithStats": 3,
+      "holdPct": 65.8,
+      "breakPct": 15.4,
+      "firstServeWonPct": 67.9,
+      "returnPointsWonPct": 32.8
+    },
+    {
+      "name": "John Patrick Smith",
+      "tour": "ATP",
+      "matchesWithStats": 3,
+      "holdPct": 66.7,
+      "breakPct": 15.9,
+      "firstServeWonPct": 65.9,
+      "returnPointsWonPct": 33.1
+    },
+    {
+      "name": "Max Purcell",
+      "tour": "ATP",
+      "matchesWithStats": 81,
+      "holdPct": 77.3,
+      "breakPct": 16.5,
+      "firstServeWonPct": 72.3,
+      "returnPointsWonPct": 33.9
+    },
+    {
+      "name": "Lorenzo Giustino",
+      "tour": "ATP",
+      "matchesWithStats": 5,
+      "holdPct": 53.8,
+      "breakPct": 15.4,
+      "firstServeWonPct": 60.2,
+      "returnPointsWonPct": 31.9
+    },
+    {
+      "name": "Carlos Taberner",
+      "tour": "ATP",
+      "matchesWithStats": 44,
+      "holdPct": 70.6,
+      "breakPct": 24.9,
+      "firstServeWonPct": 66.7,
+      "returnPointsWonPct": 37.6
+    },
+    {
+      "name": "Juan Pablo Ficovich",
+      "tour": "ATP",
+      "matchesWithStats": 9,
+      "holdPct": 73.7,
+      "breakPct": 24.5,
+      "firstServeWonPct": 68.8,
+      "returnPointsWonPct": 37.5
+    },
+    {
+      "name": "Federico Coria",
+      "tour": "ATP",
+      "matchesWithStats": 132,
+      "holdPct": 67.3,
+      "breakPct": 26.5,
+      "firstServeWonPct": 63.0,
+      "returnPointsWonPct": 39.4
+    },
+    {
+      "name": "Emil Ruusuvuori",
+      "tour": "ATP",
+      "matchesWithStats": 202,
+      "holdPct": 77.9,
+      "breakPct": 22.5,
+      "firstServeWonPct": 70.0,
+      "returnPointsWonPct": 38.1
+    },
+    {
+      "name": "Enzo Couacaud",
+      "tour": "ATP",
+      "matchesWithStats": 11,
+      "holdPct": 79.5,
+      "breakPct": 13.6,
+      "firstServeWonPct": 72.6,
+      "returnPointsWonPct": 32.3
+    },
+    {
+      "name": "Roberto Marcora",
+      "tour": "ATP",
+      "matchesWithStats": 6,
+      "holdPct": 83.1,
+      "breakPct": 15.5,
+      "firstServeWonPct": 71.4,
+      "returnPointsWonPct": 32.3
+    },
+    {
+      "name": "Sasi Kumar Mukund",
+      "tour": "ATP",
+      "matchesWithStats": 3,
+      "holdPct": 58.6,
+      "breakPct": 13.8,
+      "firstServeWonPct": 62.7,
+      "returnPointsWonPct": 31.7
+    },
+    {
+      "name": "Facundo Diaz Acosta",
+      "tour": "ATP",
+      "matchesWithStats": 50,
+      "holdPct": 75.3,
+      "breakPct": 23.0,
+      "firstServeWonPct": 67.4,
+      "returnPointsWonPct": 37.8
+    },
+    {
+      "name": "Brian Shi",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 54.5,
+      "breakPct": 20.0,
+      "firstServeWonPct": 57.9,
+      "returnPointsWonPct": 31.4
+    },
+    {
+      "name": "Danilo Petrovic",
+      "tour": "ATP",
+      "matchesWithStats": 5,
+      "holdPct": 60.4,
+      "breakPct": 30.6,
+      "firstServeWonPct": 63.8,
+      "returnPointsWonPct": 41.5
+    },
+    {
+      "name": "Brandon Nakashima",
+      "tour": "ATP",
+      "matchesWithStats": 260,
+      "holdPct": 85.4,
+      "breakPct": 17.2,
+      "firstServeWonPct": 74.9,
+      "returnPointsWonPct": 34.8
+    },
+    {
+      "name": "Emilio Gomez",
+      "tour": "ATP",
+      "matchesWithStats": 27,
+      "holdPct": 65.8,
+      "breakPct": 16.9,
+      "firstServeWonPct": 67.4,
+      "returnPointsWonPct": 34.3
+    },
+    {
+      "name": "Stefan Kozlov",
+      "tour": "ATP",
+      "matchesWithStats": 14,
+      "holdPct": 62.3,
+      "breakPct": 19.4,
+      "firstServeWonPct": 60.6,
+      "returnPointsWonPct": 35.9
+    },
+    {
+      "name": "Harold Mayot",
+      "tour": "ATP",
+      "matchesWithStats": 25,
+      "holdPct": 77.2,
+      "breakPct": 15.9,
+      "firstServeWonPct": 68.3,
+      "returnPointsWonPct": 34.3
+    },
+    {
+      "name": "Carlos Alcaraz",
+      "tour": "ATP",
+      "matchesWithStats": 368,
+      "holdPct": 84.9,
+      "breakPct": 31.0,
+      "firstServeWonPct": 72.3,
+      "returnPointsWonPct": 41.7
+    },
+    {
+      "name": "Felipe Meligeni Alves",
+      "tour": "ATP",
+      "matchesWithStats": 17,
+      "holdPct": 75.8,
+      "breakPct": 17.6,
+      "firstServeWonPct": 69.5,
+      "returnPointsWonPct": 35.7
+    },
+    {
+      "name": "Lorenzo Musetti",
+      "tour": "ATP",
+      "matchesWithStats": 325,
+      "holdPct": 79.4,
+      "breakPct": 23.7,
+      "firstServeWonPct": 69.9,
+      "returnPointsWonPct": 38.0
+    },
+    {
+      "name": "Renzo Olivo",
+      "tour": "ATP",
+      "matchesWithStats": 7,
+      "holdPct": 65.6,
+      "breakPct": 24.2,
+      "firstServeWonPct": 62.5,
+      "returnPointsWonPct": 39.2
+    },
+    {
+      "name": "Tomas Barrios Vera",
+      "tour": "ATP",
+      "matchesWithStats": 32,
+      "holdPct": 67.6,
+      "breakPct": 14.6,
+      "firstServeWonPct": 63.6,
+      "returnPointsWonPct": 33.6
+    },
+    {
+      "name": "Juan Pablo Varillas",
+      "tour": "ATP",
+      "matchesWithStats": 67,
+      "holdPct": 74.6,
+      "breakPct": 22.2,
+      "firstServeWonPct": 68.3,
+      "returnPointsWonPct": 37.4
+    },
+    {
+      "name": "Daniil Ostapenkov",
+      "tour": "ATP",
+      "matchesWithStats": 3,
+      "holdPct": 44.0,
+      "breakPct": 29.2,
+      "firstServeWonPct": 59.3,
+      "returnPointsWonPct": 39.1
+    },
+    {
+      "name": "Roberto Quiroz",
+      "tour": "ATP",
+      "matchesWithStats": 7,
+      "holdPct": 76.2,
+      "breakPct": 14.6,
+      "firstServeWonPct": 70.4,
+      "returnPointsWonPct": 31.7
+    },
+    {
+      "name": "Ruan Roelofse",
+      "tour": "ATP",
+      "matchesWithStats": 2,
+      "holdPct": 87.0,
+      "breakPct": 13.0,
+      "firstServeWonPct": 67.0,
+      "returnPointsWonPct": 30.2
+    },
+    {
+      "name": "Jose Hernandez",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 55.6,
+      "breakPct": 20.0,
+      "firstServeWonPct": 56.5,
+      "returnPointsWonPct": 32.8
+    },
+    {
+      "name": "Roberto Cid",
+      "tour": "ATP",
+      "matchesWithStats": 4,
+      "holdPct": 79.5,
+      "breakPct": 21.1,
+      "firstServeWonPct": 72.5,
+      "returnPointsWonPct": 37.4
+    },
+    {
+      "name": "Federico Zeballos",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 77.8,
+      "breakPct": 0.0,
+      "firstServeWonPct": 77.8,
+      "returnPointsWonPct": 24.1
+    },
+    {
+      "name": "Benjamin Hassan",
+      "tour": "ATP",
+      "matchesWithStats": 15,
+      "holdPct": 81.2,
+      "breakPct": 18.6,
+      "firstServeWonPct": 72.6,
+      "returnPointsWonPct": 34.7
+    },
+    {
+      "name": "Jirat Navasirisomboon",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 28.6,
+      "breakPct": 0.0,
+      "firstServeWonPct": 38.5,
+      "returnPointsWonPct": 27.9
+    },
+    {
+      "name": "Wishaya Trongcharoenchaikul",
+      "tour": "ATP",
+      "matchesWithStats": 5,
+      "holdPct": 61.2,
+      "breakPct": 4.1,
+      "firstServeWonPct": 66.8,
+      "returnPointsWonPct": 26.6
+    },
+    {
+      "name": "Hasan Ibrahim",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 93.8,
+      "breakPct": 11.8,
+      "firstServeWonPct": 73.2,
+      "returnPointsWonPct": 33.6
+    },
+    {
+      "name": "Frederico Ferreira Silva",
+      "tour": "ATP",
+      "matchesWithStats": 3,
+      "holdPct": 74.4,
+      "breakPct": 23.7,
+      "firstServeWonPct": 66.9,
+      "returnPointsWonPct": 31.8
+    },
+    {
+      "name": "Laurynas Grigelis",
+      "tour": "ATP",
+      "matchesWithStats": 4,
+      "holdPct": 73.7,
+      "breakPct": 21.1,
+      "firstServeWonPct": 73.8,
+      "returnPointsWonPct": 34.7
+    },
+    {
+      "name": "Julius Tverijonas",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 50.0,
+      "breakPct": 0.0,
+      "firstServeWonPct": 69.0,
+      "returnPointsWonPct": 30.8
+    },
+    {
+      "name": "Patrik Niklas Salminen",
+      "tour": "ATP",
+      "matchesWithStats": 2,
+      "holdPct": 90.0,
+      "breakPct": 9.5,
+      "firstServeWonPct": 86.8,
+      "returnPointsWonPct": 28.7
+    },
+    {
+      "name": "Manuel Sanchez",
+      "tour": "ATP",
+      "matchesWithStats": 2,
+      "holdPct": 65.0,
+      "breakPct": 15.0,
+      "firstServeWonPct": 64.0,
+      "returnPointsWonPct": 28.9
+    },
+    {
+      "name": "Otto Virtanen",
+      "tour": "ATP",
+      "matchesWithStats": 36,
+      "holdPct": 78.0,
+      "breakPct": 17.2,
+      "firstServeWonPct": 71.8,
+      "returnPointsWonPct": 34.3
+    },
+    {
+      "name": "Harri Heliovaara",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 44.4,
+      "breakPct": 22.2,
+      "firstServeWonPct": 47.5,
+      "returnPointsWonPct": 31.0
+    },
+    {
+      "name": "Haydn Lewis",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 50.0,
+      "breakPct": 0.0,
+      "firstServeWonPct": 71.4,
+      "returnPointsWonPct": 5.9
+    },
+    {
+      "name": "Lukas Hellum Lilleengen",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 87.5,
+      "breakPct": 85.7,
+      "firstServeWonPct": 78.3,
+      "returnPointsWonPct": 58.1
+    },
+    {
+      "name": "Kaipo Marshall",
+      "tour": "ATP",
+      "matchesWithStats": 5,
+      "holdPct": 58.5,
+      "breakPct": 18.5,
+      "firstServeWonPct": 67.3,
+      "returnPointsWonPct": 35.9
+    },
+    {
+      "name": "Aisam Ul Haq Qureshi",
+      "tour": "ATP",
+      "matchesWithStats": 4,
+      "holdPct": 81.5,
+      "breakPct": 13.0,
+      "firstServeWonPct": 82.3,
+      "returnPointsWonPct": 32.3
+    },
+    {
+      "name": "Nik Razborsek",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 88.2,
+      "breakPct": 11.8,
+      "firstServeWonPct": 68.8,
+      "returnPointsWonPct": 33.6
+    },
+    {
+      "name": "Aqeel Khan",
+      "tour": "ATP",
+      "matchesWithStats": 6,
+      "holdPct": 79.2,
+      "breakPct": 11.4,
+      "firstServeWonPct": 77.1,
+      "returnPointsWonPct": 28.8
+    },
+    {
+      "name": "Blaz Kavcic",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 92.9,
+      "breakPct": 21.4,
+      "firstServeWonPct": 86.3,
+      "returnPointsWonPct": 40.0
+    },
+    {
+      "name": "Nicolas Alvarez",
+      "tour": "ATP",
+      "matchesWithStats": 3,
+      "holdPct": 65.7,
+      "breakPct": 22.2,
+      "firstServeWonPct": 61.1,
+      "returnPointsWonPct": 36.6
+    },
+    {
+      "name": "Daniel Cukierman",
+      "tour": "ATP",
+      "matchesWithStats": 3,
+      "holdPct": 67.7,
+      "breakPct": 25.0,
+      "firstServeWonPct": 63.2,
+      "returnPointsWonPct": 39.2
+    },
+    {
+      "name": "Ben Patael",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 64.3,
+      "breakPct": 33.3,
+      "firstServeWonPct": 59.1,
+      "returnPointsWonPct": 43.0
+    },
+    {
+      "name": "Edan Leshem",
+      "tour": "ATP",
+      "matchesWithStats": 5,
+      "holdPct": 77.1,
+      "breakPct": 24.5,
+      "firstServeWonPct": 69.5,
+      "returnPointsWonPct": 38.6
+    },
+    {
+      "name": "Tung Lin Wu",
+      "tour": "ATP",
+      "matchesWithStats": 9,
+      "holdPct": 76.1,
+      "breakPct": 18.1,
+      "firstServeWonPct": 65.3,
+      "returnPointsWonPct": 35.3
+    },
+    {
+      "name": "Illya Marchenko",
+      "tour": "ATP",
+      "matchesWithStats": 16,
+      "holdPct": 75.5,
+      "breakPct": 22.5,
+      "firstServeWonPct": 67.8,
+      "returnPointsWonPct": 35.5
+    },
+    {
+      "name": "Finn Tearney",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 80.0,
+      "breakPct": 40.0,
+      "firstServeWonPct": 73.2,
+      "returnPointsWonPct": 44.2
+    },
+    {
+      "name": "Jordi Munoz Abreu",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 60.0,
+      "breakPct": 20.0,
+      "firstServeWonPct": 55.3,
+      "returnPointsWonPct": 36.7
+    },
+    {
+      "name": "Luis David Martinez",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 80.0,
+      "breakPct": 33.3,
+      "firstServeWonPct": 71.4,
+      "returnPointsWonPct": 43.8
+    },
+    {
+      "name": "Ajeet Rai",
+      "tour": "ATP",
+      "matchesWithStats": 4,
+      "holdPct": 61.7,
+      "breakPct": 12.5,
+      "firstServeWonPct": 67.7,
+      "returnPointsWonPct": 31.8
+    },
+    {
+      "name": "Brandon Perez",
+      "tour": "ATP",
+      "matchesWithStats": 2,
+      "holdPct": 50.0,
+      "breakPct": 0.0,
+      "firstServeWonPct": 56.2,
+      "returnPointsWonPct": 16.2
+    },
+    {
+      "name": "J J Wolf",
+      "tour": "ATP",
+      "matchesWithStats": 98,
+      "holdPct": 76.9,
+      "breakPct": 20.1,
+      "firstServeWonPct": 72.4,
+      "returnPointsWonPct": 35.4
+    },
+    {
+      "name": "Sebastian Korda",
+      "tour": "ATP",
+      "matchesWithStats": 263,
+      "holdPct": 82.2,
+      "breakPct": 22.9,
+      "firstServeWonPct": 72.9,
+      "returnPointsWonPct": 37.6
+    },
+    {
+      "name": "Maxime Cressy",
+      "tour": "ATP",
+      "matchesWithStats": 101,
+      "holdPct": 87.2,
+      "breakPct": 12.3,
+      "firstServeWonPct": 78.8,
+      "returnPointsWonPct": 30.8
+    },
+    {
+      "name": "Ulises Blanch",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 80.0,
+      "breakPct": 12.0,
+      "firstServeWonPct": 70.1,
+      "returnPointsWonPct": 30.7
+    },
+    {
+      "name": "Andrey Kuznetsov",
+      "tour": "ATP",
+      "matchesWithStats": 5,
+      "holdPct": 61.4,
+      "breakPct": 23.2,
+      "firstServeWonPct": 66.8,
+      "returnPointsWonPct": 36.0
+    },
+    {
+      "name": "Liam Broady",
+      "tour": "ATP",
+      "matchesWithStats": 39,
+      "holdPct": 72.0,
+      "breakPct": 22.1,
+      "firstServeWonPct": 66.7,
+      "returnPointsWonPct": 36.6
+    },
+    {
+      "name": "Arthur Rinderknech",
+      "tour": "ATP",
+      "matchesWithStats": 229,
+      "holdPct": 84.0,
+      "breakPct": 15.1,
+      "firstServeWonPct": 75.6,
+      "returnPointsWonPct": 32.8
+    },
+    {
+      "name": "Tomas Machac",
+      "tour": "ATP",
+      "matchesWithStats": 150,
+      "holdPct": 79.8,
+      "breakPct": 22.8,
+      "firstServeWonPct": 69.8,
+      "returnPointsWonPct": 37.0
+    },
+    {
+      "name": "Benjamin Bonzi",
+      "tour": "ATP",
+      "matchesWithStats": 138,
+      "holdPct": 80.4,
+      "breakPct": 18.9,
+      "firstServeWonPct": 71.7,
+      "returnPointsWonPct": 35.7
+    },
+    {
+      "name": "Aleksandar Vukic",
+      "tour": "ATP",
+      "matchesWithStats": 144,
+      "holdPct": 79.5,
+      "breakPct": 14.9,
+      "firstServeWonPct": 73.2,
+      "returnPointsWonPct": 33.0
+    },
+    {
+      "name": "Andrea Pellegrino",
+      "tour": "ATP",
+      "matchesWithStats": 13,
+      "holdPct": 74.5,
+      "breakPct": 24.1,
+      "firstServeWonPct": 65.0,
+      "returnPointsWonPct": 39.5
+    },
+    {
+      "name": "Giulio Zeppieri",
+      "tour": "ATP",
+      "matchesWithStats": 27,
+      "holdPct": 77.8,
+      "breakPct": 16.9,
+      "firstServeWonPct": 70.4,
+      "returnPointsWonPct": 34.1
+    },
+    {
+      "name": "Roman Safiullin",
+      "tour": "ATP",
+      "matchesWithStats": 129,
+      "holdPct": 80.0,
+      "breakPct": 20.6,
+      "firstServeWonPct": 72.7,
+      "returnPointsWonPct": 36.4
+    },
+    {
+      "name": "Aslan Karatsev",
+      "tour": "ATP",
+      "matchesWithStats": 157,
+      "holdPct": 78.7,
+      "breakPct": 22.0,
+      "firstServeWonPct": 71.7,
+      "returnPointsWonPct": 37.0
+    },
+    {
+      "name": "Pavel Kotov",
+      "tour": "ATP",
+      "matchesWithStats": 82,
+      "holdPct": 77.1,
+      "breakPct": 19.3,
+      "firstServeWonPct": 69.2,
+      "returnPointsWonPct": 35.0
+    },
+    {
+      "name": "Zizou Bergs",
+      "tour": "ATP",
+      "matchesWithStats": 128,
+      "holdPct": 79.4,
+      "breakPct": 19.0,
+      "firstServeWonPct": 71.8,
+      "returnPointsWonPct": 36.0
+    },
+    {
+      "name": "Luca Nardi",
+      "tour": "ATP",
+      "matchesWithStats": 60,
+      "holdPct": 71.4,
+      "breakPct": 16.6,
+      "firstServeWonPct": 67.3,
+      "returnPointsWonPct": 34.0
+    },
+    {
+      "name": "Timofey Skatov",
+      "tour": "ATP",
+      "matchesWithStats": 18,
+      "holdPct": 71.4,
+      "breakPct": 19.0,
+      "firstServeWonPct": 63.1,
+      "returnPointsWonPct": 37.1
+    },
+    {
+      "name": "Dmitry Popko",
+      "tour": "ATP",
+      "matchesWithStats": 5,
+      "holdPct": 64.5,
+      "breakPct": 20.6,
+      "firstServeWonPct": 63.1,
+      "returnPointsWonPct": 38.9
+    },
+    {
+      "name": "Vitaliy Sachko",
+      "tour": "ATP",
+      "matchesWithStats": 12,
+      "holdPct": 71.4,
+      "breakPct": 13.2,
+      "firstServeWonPct": 66.5,
+      "returnPointsWonPct": 32.6
+    },
+    {
+      "name": "Jonas Forejtek",
+      "tour": "ATP",
+      "matchesWithStats": 2,
+      "holdPct": 77.8,
+      "breakPct": 23.5,
+      "firstServeWonPct": 74.7,
+      "returnPointsWonPct": 31.5
+    },
+    {
       "name": "Thomaz Bellucci",
       "tour": "ATP",
       "matchesWithStats": 2,
@@ -2667,15 +3513,6 @@
       "returnPointsWonPct": 30.3
     },
     {
-      "name": "Sebastian Korda",
-      "tour": "ATP",
-      "matchesWithStats": 258,
-      "holdPct": 82.5,
-      "breakPct": 22.7,
-      "firstServeWonPct": 73.3,
-      "returnPointsWonPct": 37.6
-    },
-    {
       "name": "Ji Sung Nam",
       "tour": "ATP",
       "matchesWithStats": 4,
@@ -2683,15 +3520,6 @@
       "breakPct": 20.0,
       "firstServeWonPct": 69.5,
       "returnPointsWonPct": 35.7
-    },
-    {
-      "name": "Roberto Quiroz",
-      "tour": "ATP",
-      "matchesWithStats": 6,
-      "holdPct": 73.4,
-      "breakPct": 18.2,
-      "firstServeWonPct": 67.9,
-      "returnPointsWonPct": 33.3
     },
     {
       "name": "Christian Harrison",
@@ -2705,20 +3533,11 @@
     {
       "name": "Tomas Martin Etcheverry",
       "tour": "ATP",
-      "matchesWithStats": 226,
-      "holdPct": 80.6,
-      "breakPct": 20.0,
-      "firstServeWonPct": 71.2,
+      "matchesWithStats": 221,
+      "holdPct": 80.5,
+      "breakPct": 20.1,
+      "firstServeWonPct": 71.1,
       "returnPointsWonPct": 36.3
-    },
-    {
-      "name": "Emil Ruusuvuori",
-      "tour": "ATP",
-      "matchesWithStats": 189,
-      "holdPct": 78.1,
-      "breakPct": 22.4,
-      "firstServeWonPct": 70.0,
-      "returnPointsWonPct": 38.1
     },
     {
       "name": "Marsel Ilhan",
@@ -2728,24 +3547,6 @@
       "breakPct": 11.1,
       "firstServeWonPct": 61.4,
       "returnPointsWonPct": 32.7
-    },
-    {
-      "name": "Kacper Zuk",
-      "tour": "ATP",
-      "matchesWithStats": 4,
-      "holdPct": 73.2,
-      "breakPct": 7.3,
-      "firstServeWonPct": 69.1,
-      "returnPointsWonPct": 28.6
-    },
-    {
-      "name": "Pavel Kotov",
-      "tour": "ATP",
-      "matchesWithStats": 81,
-      "holdPct": 77.2,
-      "breakPct": 19.4,
-      "firstServeWonPct": 69.2,
-      "returnPointsWonPct": 35.0
     },
     {
       "name": "Hugo Grenier",
@@ -2759,11 +3560,11 @@
     {
       "name": "Alex Molcan",
       "tour": "ATP",
-      "matchesWithStats": 97,
+      "matchesWithStats": 96,
       "holdPct": 75.4,
-      "breakPct": 24.2,
+      "breakPct": 24.1,
       "firstServeWonPct": 66.7,
-      "returnPointsWonPct": 38.2
+      "returnPointsWonPct": 38.1
     },
     {
       "name": "Michael Vrbensky",
@@ -2775,94 +3576,22 @@
       "returnPointsWonPct": 35.3
     },
     {
-      "name": "Max Purcell",
-      "tour": "ATP",
-      "matchesWithStats": 80,
-      "holdPct": 77.5,
-      "breakPct": 16.6,
-      "firstServeWonPct": 72.6,
-      "returnPointsWonPct": 33.9
-    },
-    {
       "name": "Tristan Schoolkate",
       "tour": "ATP",
-      "matchesWithStats": 25,
-      "holdPct": 78.2,
-      "breakPct": 13.0,
-      "firstServeWonPct": 75.3,
-      "returnPointsWonPct": 32.6
-    },
-    {
-      "name": "Roman Safiullin",
-      "tour": "ATP",
-      "matchesWithStats": 127,
-      "holdPct": 80.1,
-      "breakPct": 20.5,
-      "firstServeWonPct": 72.8,
-      "returnPointsWonPct": 36.3
-    },
-    {
-      "name": "Aleksandar Vukic",
-      "tour": "ATP",
-      "matchesWithStats": 147,
-      "holdPct": 79.6,
-      "breakPct": 14.9,
-      "firstServeWonPct": 73.1,
-      "returnPointsWonPct": 33.0
-    },
-    {
-      "name": "Yen Hsun Lu",
-      "tour": "ATP",
-      "matchesWithStats": 7,
-      "holdPct": 65.9,
-      "breakPct": 14.0,
-      "firstServeWonPct": 61.3,
-      "returnPointsWonPct": 29.8
+      "matchesWithStats": 24,
+      "holdPct": 78.4,
+      "breakPct": 13.1,
+      "firstServeWonPct": 75.6,
+      "returnPointsWonPct": 32.7
     },
     {
       "name": "Dane Sweeny",
       "tour": "ATP",
-      "matchesWithStats": 10,
-      "holdPct": 74.8,
-      "breakPct": 13.6,
-      "firstServeWonPct": 67.7,
-      "returnPointsWonPct": 30.7
-    },
-    {
-      "name": "John Patrick Smith",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 63.0,
-      "breakPct": 21.4,
-      "firstServeWonPct": 66.7,
-      "returnPointsWonPct": 36.9
-    },
-    {
-      "name": "Christopher Oconnell",
-      "tour": "ATP",
-      "matchesWithStats": 120,
-      "holdPct": 80.5,
-      "breakPct": 15.7,
-      "firstServeWonPct": 72.8,
-      "returnPointsWonPct": 33.7
-    },
-    {
-      "name": "Mario Vilella Martinez",
-      "tour": "ATP",
       "matchesWithStats": 9,
-      "holdPct": 79.8,
-      "breakPct": 16.4,
-      "firstServeWonPct": 74.2,
-      "returnPointsWonPct": 33.5
-    },
-    {
-      "name": "Maxime Cressy",
-      "tour": "ATP",
-      "matchesWithStats": 99,
-      "holdPct": 87.3,
-      "breakPct": 12.3,
-      "firstServeWonPct": 78.8,
-      "returnPointsWonPct": 30.8
+      "holdPct": 74.3,
+      "breakPct": 14.9,
+      "firstServeWonPct": 66.5,
+      "returnPointsWonPct": 31.6
     },
     {
       "name": "Thomas Fancutt",
@@ -2874,24 +3603,6 @@
       "returnPointsWonPct": 23.6
     },
     {
-      "name": "Carlos Alcaraz",
-      "tour": "ATP",
-      "matchesWithStats": 366,
-      "holdPct": 85.1,
-      "breakPct": 31.1,
-      "firstServeWonPct": 72.4,
-      "returnPointsWonPct": 41.7
-    },
-    {
-      "name": "Andrew Harris",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 69.2,
-      "breakPct": 23.1,
-      "firstServeWonPct": 68.9,
-      "returnPointsWonPct": 34.4
-    },
-    {
       "name": "Blake Mott",
       "tour": "ATP",
       "matchesWithStats": 1,
@@ -2899,24 +3610,6 @@
       "breakPct": 11.1,
       "firstServeWonPct": 64.6,
       "returnPointsWonPct": 30.8
-    },
-    {
-      "name": "Tomas Machac",
-      "tour": "ATP",
-      "matchesWithStats": 154,
-      "holdPct": 80.3,
-      "breakPct": 22.6,
-      "firstServeWonPct": 70.1,
-      "returnPointsWonPct": 36.9
-    },
-    {
-      "name": "Frederico Ferreira Silva",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 72.0,
-      "breakPct": 8.0,
-      "firstServeWonPct": 62.8,
-      "returnPointsWonPct": 21.3
     },
     {
       "name": "Li Tu",
@@ -2935,51 +3628,6 @@
       "breakPct": 10.0,
       "firstServeWonPct": 69.7,
       "returnPointsWonPct": 27.9
-    },
-    {
-      "name": "Federico Coria",
-      "tour": "ATP",
-      "matchesWithStats": 117,
-      "holdPct": 67.5,
-      "breakPct": 26.7,
-      "firstServeWonPct": 63.2,
-      "returnPointsWonPct": 39.5
-    },
-    {
-      "name": "Michail Pervolarakis",
-      "tour": "ATP",
-      "matchesWithStats": 9,
-      "holdPct": 66.3,
-      "breakPct": 13.8,
-      "firstServeWonPct": 68.3,
-      "returnPointsWonPct": 32.3
-    },
-    {
-      "name": "Aslan Karatsev",
-      "tour": "ATP",
-      "matchesWithStats": 152,
-      "holdPct": 78.6,
-      "breakPct": 22.1,
-      "firstServeWonPct": 71.6,
-      "returnPointsWonPct": 37.0
-    },
-    {
-      "name": "Benjamin Bonzi",
-      "tour": "ATP",
-      "matchesWithStats": 134,
-      "holdPct": 80.6,
-      "breakPct": 18.6,
-      "firstServeWonPct": 71.6,
-      "returnPointsWonPct": 35.5
-    },
-    {
-      "name": "Hugo Gaston",
-      "tour": "ATP",
-      "matchesWithStats": 119,
-      "holdPct": 69.1,
-      "breakPct": 22.5,
-      "firstServeWonPct": 65.4,
-      "returnPointsWonPct": 37.1
     },
     {
       "name": "Juan Manuel Cerundolo",
@@ -3009,15 +3657,6 @@
       "returnPointsWonPct": 35.9
     },
     {
-      "name": "Tomas Barrios Vera",
-      "tour": "ATP",
-      "matchesWithStats": 30,
-      "holdPct": 67.5,
-      "breakPct": 14.0,
-      "firstServeWonPct": 63.4,
-      "returnPointsWonPct": 33.6
-    },
-    {
       "name": "Yuki Bhambri",
       "tour": "ATP",
       "matchesWithStats": 6,
@@ -3029,20 +3668,11 @@
     {
       "name": "Shintaro Mochizuki",
       "tour": "ATP",
-      "matchesWithStats": 35,
+      "matchesWithStats": 32,
       "holdPct": 67.2,
-      "breakPct": 17.4,
-      "firstServeWonPct": 67.2,
-      "returnPointsWonPct": 35.5
-    },
-    {
-      "name": "Roberto Marcora",
-      "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 76.7,
-      "breakPct": 6.9,
-      "firstServeWonPct": 68.8,
-      "returnPointsWonPct": 30.9
+      "breakPct": 17.9,
+      "firstServeWonPct": 67.0,
+      "returnPointsWonPct": 35.6
     },
     {
       "name": "Thiago Agustin Tirante",
@@ -3056,56 +3686,20 @@
     {
       "name": "Holger Rune",
       "tour": "ATP",
-      "matchesWithStats": 272,
-      "holdPct": 82.6,
-      "breakPct": 21.5,
+      "matchesWithStats": 271,
+      "holdPct": 82.7,
+      "breakPct": 21.4,
       "firstServeWonPct": 72.4,
       "returnPointsWonPct": 36.7
     },
     {
-      "name": "Facundo Diaz Acosta",
-      "tour": "ATP",
-      "matchesWithStats": 49,
-      "holdPct": 75.4,
-      "breakPct": 23.2,
-      "firstServeWonPct": 67.5,
-      "returnPointsWonPct": 37.9
-    },
-    {
       "name": "Lukas Klein",
       "tour": "ATP",
-      "matchesWithStats": 30,
-      "holdPct": 82.7,
-      "breakPct": 14.7,
-      "firstServeWonPct": 73.0,
-      "returnPointsWonPct": 34.8
-    },
-    {
-      "name": "Illya Marchenko",
-      "tour": "ATP",
-      "matchesWithStats": 13,
-      "holdPct": 74.5,
-      "breakPct": 22.9,
-      "firstServeWonPct": 67.7,
-      "returnPointsWonPct": 35.6
-    },
-    {
-      "name": "Daniel Cukierman",
-      "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 53.6,
-      "breakPct": 16.7,
-      "firstServeWonPct": 56.1,
-      "returnPointsWonPct": 34.5
-    },
-    {
-      "name": "Edan Leshem",
-      "tour": "ATP",
-      "matchesWithStats": 4,
-      "holdPct": 76.3,
-      "breakPct": 20.5,
-      "firstServeWonPct": 70.6,
-      "returnPointsWonPct": 37.2
+      "matchesWithStats": 29,
+      "holdPct": 82.0,
+      "breakPct": 15.0,
+      "firstServeWonPct": 72.5,
+      "returnPointsWonPct": 35.0
     },
     {
       "name": "Yshai Oliel",
@@ -3117,15 +3711,6 @@
       "returnPointsWonPct": 23.8
     },
     {
-      "name": "Aqeel Khan",
-      "tour": "ATP",
-      "matchesWithStats": 5,
-      "holdPct": 79.4,
-      "breakPct": 12.3,
-      "firstServeWonPct": 74.8,
-      "returnPointsWonPct": 29.1
-    },
-    {
       "name": "Kaichi Uchida",
       "tour": "ATP",
       "matchesWithStats": 5,
@@ -3133,15 +3718,6 @@
       "breakPct": 14.8,
       "firstServeWonPct": 70.8,
       "returnPointsWonPct": 35.0
-    },
-    {
-      "name": "Aisam Ul Haq Qureshi",
-      "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 78.4,
-      "breakPct": 13.5,
-      "firstServeWonPct": 81.2,
-      "returnPointsWonPct": 29.8
     },
     {
       "name": "Yuta Shimizu",
@@ -3162,15 +3738,6 @@
       "returnPointsWonPct": 25.6
     },
     {
-      "name": "Arthur Rinderknech",
-      "tour": "ATP",
-      "matchesWithStats": 232,
-      "holdPct": 84.1,
-      "breakPct": 15.3,
-      "firstServeWonPct": 75.6,
-      "returnPointsWonPct": 32.9
-    },
-    {
       "name": "Petros Tsitsipas",
       "tour": "ATP",
       "matchesWithStats": 5,
@@ -3182,11 +3749,11 @@
     {
       "name": "Sebastian Baez",
       "tour": "ATP",
-      "matchesWithStats": 252,
-      "holdPct": 73.6,
-      "breakPct": 26.7,
+      "matchesWithStats": 245,
+      "holdPct": 73.5,
+      "breakPct": 26.5,
       "firstServeWonPct": 63.9,
-      "returnPointsWonPct": 39.5
+      "returnPointsWonPct": 39.4
     },
     {
       "name": "Gonzalo Lama",
@@ -3198,60 +3765,6 @@
       "returnPointsWonPct": 27.1
     },
     {
-      "name": "Juan Pablo Varillas",
-      "tour": "ATP",
-      "matchesWithStats": 63,
-      "holdPct": 74.0,
-      "breakPct": 22.5,
-      "firstServeWonPct": 67.9,
-      "returnPointsWonPct": 37.5
-    },
-    {
-      "name": "Alejandro Tabilo",
-      "tour": "ATP",
-      "matchesWithStats": 163,
-      "holdPct": 80.8,
-      "breakPct": 20.0,
-      "firstServeWonPct": 72.4,
-      "returnPointsWonPct": 36.0
-    },
-    {
-      "name": "Lorenzo Giustino",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 61.1,
-      "breakPct": 0.0,
-      "firstServeWonPct": 67.6,
-      "returnPointsWonPct": 21.6
-    },
-    {
-      "name": "Stefan Kozlov",
-      "tour": "ATP",
-      "matchesWithStats": 13,
-      "holdPct": 63.4,
-      "breakPct": 19.2,
-      "firstServeWonPct": 61.1,
-      "returnPointsWonPct": 36.3
-    },
-    {
-      "name": "Brandon Nakashima",
-      "tour": "ATP",
-      "matchesWithStats": 259,
-      "holdPct": 85.4,
-      "breakPct": 17.2,
-      "firstServeWonPct": 75.0,
-      "returnPointsWonPct": 34.8
-    },
-    {
-      "name": "Lorenzo Musetti",
-      "tour": "ATP",
-      "matchesWithStats": 321,
-      "holdPct": 79.6,
-      "breakPct": 23.6,
-      "firstServeWonPct": 69.9,
-      "returnPointsWonPct": 37.9
-    },
-    {
       "name": "Jack Draper",
       "tour": "ATP",
       "matchesWithStats": 177,
@@ -3261,58 +3774,13 @@
       "returnPointsWonPct": 37.6
     },
     {
-      "name": "Liam Broady",
-      "tour": "ATP",
-      "matchesWithStats": 38,
-      "holdPct": 72.2,
-      "breakPct": 22.6,
-      "firstServeWonPct": 66.7,
-      "returnPointsWonPct": 36.9
-    },
-    {
-      "name": "Giulio Zeppieri",
-      "tour": "ATP",
-      "matchesWithStats": 26,
-      "holdPct": 78.0,
-      "breakPct": 17.1,
-      "firstServeWonPct": 70.4,
-      "returnPointsWonPct": 34.3
-    },
-    {
-      "name": "Andrey Kuznetsov",
-      "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 48.8,
-      "breakPct": 29.3,
-      "firstServeWonPct": 61.5,
-      "returnPointsWonPct": 41.1
-    },
-    {
-      "name": "Danilo Petrovic",
-      "tour": "ATP",
-      "matchesWithStats": 1,
-      "holdPct": 63.6,
-      "breakPct": 18.2,
-      "firstServeWonPct": 64.6,
-      "returnPointsWonPct": 35.7
-    },
-    {
       "name": "Nuno Borges",
       "tour": "ATP",
-      "matchesWithStats": 169,
+      "matchesWithStats": 163,
       "holdPct": 79.0,
-      "breakPct": 17.9,
+      "breakPct": 18.1,
       "firstServeWonPct": 70.7,
-      "returnPointsWonPct": 35.4
-    },
-    {
-      "name": "Carlos Taberner",
-      "tour": "ATP",
-      "matchesWithStats": 41,
-      "holdPct": 69.9,
-      "breakPct": 25.4,
-      "firstServeWonPct": 66.5,
-      "returnPointsWonPct": 38.0
+      "returnPointsWonPct": 35.7
     },
     {
       "name": "Arthur Cazaux",
@@ -3344,20 +3812,20 @@
     {
       "name": "Flavio Cobolli",
       "tour": "ATP",
-      "matchesWithStats": 172,
-      "holdPct": 78.7,
-      "breakPct": 21.3,
-      "firstServeWonPct": 71.0,
-      "returnPointsWonPct": 36.4
+      "matchesWithStats": 167,
+      "holdPct": 78.3,
+      "breakPct": 21.5,
+      "firstServeWonPct": 70.8,
+      "returnPointsWonPct": 36.6
     },
     {
       "name": "Hamad Medjedovic",
       "tour": "ATP",
-      "matchesWithStats": 88,
-      "holdPct": 82.3,
-      "breakPct": 17.1,
+      "matchesWithStats": 85,
+      "holdPct": 82.2,
+      "breakPct": 17.3,
       "firstServeWonPct": 72.9,
-      "returnPointsWonPct": 34.6
+      "returnPointsWonPct": 34.8
     },
     {
       "name": "Marko Topo",
@@ -3378,31 +3846,13 @@
       "returnPointsWonPct": 31.8
     },
     {
-      "name": "Enzo Couacaud",
-      "tour": "ATP",
-      "matchesWithStats": 10,
-      "holdPct": 80.5,
-      "breakPct": 13.2,
-      "firstServeWonPct": 72.6,
-      "returnPointsWonPct": 32.0
-    },
-    {
       "name": "Daniel Masur",
       "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 74.3,
-      "breakPct": 5.7,
-      "firstServeWonPct": 66.4,
-      "returnPointsWonPct": 30.7
-    },
-    {
-      "name": "Zizou Bergs",
-      "tour": "ATP",
-      "matchesWithStats": 134,
-      "holdPct": 79.8,
-      "breakPct": 18.8,
-      "firstServeWonPct": 72.0,
-      "returnPointsWonPct": 35.9
+      "matchesWithStats": 1,
+      "holdPct": 81.0,
+      "breakPct": 4.8,
+      "firstServeWonPct": 71.2,
+      "returnPointsWonPct": 30.5
     },
     {
       "name": "Leandro Riedi",
@@ -3410,7 +3860,7 @@
       "matchesWithStats": 17,
       "holdPct": 76.5,
       "breakPct": 16.3,
-      "firstServeWonPct": 68.8,
+      "firstServeWonPct": 68.9,
       "returnPointsWonPct": 34.1
     },
     {
@@ -3432,15 +3882,6 @@
       "returnPointsWonPct": 36.1
     },
     {
-      "name": "Renzo Olivo",
-      "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 57.6,
-      "breakPct": 26.5,
-      "firstServeWonPct": 55.7,
-      "returnPointsWonPct": 38.8
-    },
-    {
       "name": "Duje Ajdukovic",
       "tour": "ATP",
       "matchesWithStats": 15,
@@ -3459,31 +3900,13 @@
       "returnPointsWonPct": 32.0
     },
     {
-      "name": "Emilio Gomez",
-      "tour": "ATP",
-      "matchesWithStats": 23,
-      "holdPct": 65.9,
-      "breakPct": 16.7,
-      "firstServeWonPct": 68.1,
-      "returnPointsWonPct": 34.1
-    },
-    {
       "name": "Nicolas Mejia",
       "tour": "ATP",
-      "matchesWithStats": 12,
-      "holdPct": 68.9,
-      "breakPct": 16.5,
-      "firstServeWonPct": 65.0,
-      "returnPointsWonPct": 32.6
-    },
-    {
-      "name": "J J Wolf",
-      "tour": "ATP",
-      "matchesWithStats": 93,
-      "holdPct": 77.3,
-      "breakPct": 19.7,
-      "firstServeWonPct": 72.4,
-      "returnPointsWonPct": 35.4
+      "matchesWithStats": 10,
+      "holdPct": 68.5,
+      "breakPct": 17.0,
+      "firstServeWonPct": 64.6,
+      "returnPointsWonPct": 33.3
     },
     {
       "name": "Alexander Sarkissian",
@@ -3506,10 +3929,10 @@
     {
       "name": "Lukas Neumayer",
       "tour": "ATP",
-      "matchesWithStats": 6,
-      "holdPct": 73.8,
-      "breakPct": 16.2,
-      "firstServeWonPct": 68.5,
+      "matchesWithStats": 4,
+      "holdPct": 69.8,
+      "breakPct": 17.0,
+      "firstServeWonPct": 67.8,
       "returnPointsWonPct": 34.2
     },
     {
@@ -3520,15 +3943,6 @@
       "breakPct": 6.7,
       "firstServeWonPct": 69.4,
       "returnPointsWonPct": 29.9
-    },
-    {
-      "name": "Tung Lin Wu",
-      "tour": "ATP",
-      "matchesWithStats": 7,
-      "holdPct": 73.1,
-      "breakPct": 16.2,
-      "firstServeWonPct": 64.3,
-      "returnPointsWonPct": 35.6
     },
     {
       "name": "Eduardo Nava",
@@ -3549,33 +3963,6 @@
       "returnPointsWonPct": 23.2
     },
     {
-      "name": "Nicolas Alvarez",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 64.0,
-      "breakPct": 26.9,
-      "firstServeWonPct": 59.0,
-      "returnPointsWonPct": 39.3
-    },
-    {
-      "name": "Otto Virtanen",
-      "tour": "ATP",
-      "matchesWithStats": 35,
-      "holdPct": 78.1,
-      "breakPct": 16.5,
-      "firstServeWonPct": 72.0,
-      "returnPointsWonPct": 34.2
-    },
-    {
-      "name": "Patrik Niklas Salminen",
-      "tour": "ATP",
-      "matchesWithStats": 1,
-      "holdPct": 80.0,
-      "breakPct": 0.0,
-      "firstServeWonPct": 85.7,
-      "returnPointsWonPct": 17.9
-    },
-    {
       "name": "Finn Reynolds",
       "tour": "ATP",
       "matchesWithStats": 1,
@@ -3592,15 +3979,6 @@
       "breakPct": 22.2,
       "firstServeWonPct": 66.4,
       "returnPointsWonPct": 38.6
-    },
-    {
-      "name": "Viktor Durasovic",
-      "tour": "ATP",
-      "matchesWithStats": 13,
-      "holdPct": 71.8,
-      "breakPct": 13.4,
-      "firstServeWonPct": 70.7,
-      "returnPointsWonPct": 29.4
     },
     {
       "name": "Gunawan Trismuwantara",
@@ -3621,15 +3999,6 @@
       "returnPointsWonPct": 37.1
     },
     {
-      "name": "Kaipo Marshall",
-      "tour": "ATP",
-      "matchesWithStats": 4,
-      "holdPct": 65.2,
-      "breakPct": 19.6,
-      "firstServeWonPct": 69.7,
-      "returnPointsWonPct": 36.9
-    },
-    {
       "name": "Nick Hardt",
       "tour": "ATP",
       "matchesWithStats": 5,
@@ -3648,22 +4017,13 @@
       "returnPointsWonPct": 37.8
     },
     {
-      "name": "Roberto Cid",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 72.2,
-      "breakPct": 27.8,
-      "firstServeWonPct": 63.8,
-      "returnPointsWonPct": 38.7
-    },
-    {
       "name": "Aziz Ouakaa",
       "tour": "ATP",
-      "matchesWithStats": 4,
-      "holdPct": 70.0,
-      "breakPct": 25.0,
-      "firstServeWonPct": 66.9,
-      "returnPointsWonPct": 36.2
+      "matchesWithStats": 2,
+      "holdPct": 76.5,
+      "breakPct": 29.4,
+      "firstServeWonPct": 67.2,
+      "returnPointsWonPct": 40.9
     },
     {
       "name": "Tom Kocevar Desman",
@@ -3749,11 +4109,11 @@
     {
       "name": "Jerome Kym",
       "tour": "ATP",
-      "matchesWithStats": 9,
-      "holdPct": 88.9,
-      "breakPct": 11.5,
-      "firstServeWonPct": 74.6,
-      "returnPointsWonPct": 32.8
+      "matchesWithStats": 8,
+      "holdPct": 87.1,
+      "breakPct": 14.4,
+      "firstServeWonPct": 77.0,
+      "returnPointsWonPct": 33.1
     },
     {
       "name": "Siim Troost",
@@ -3772,15 +4132,6 @@
       "breakPct": 23.5,
       "firstServeWonPct": 71.2,
       "returnPointsWonPct": 38.5
-    },
-    {
-      "name": "Wishaya Trongcharoenchaikul",
-      "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 52.0,
-      "breakPct": 3.8,
-      "firstServeWonPct": 62.9,
-      "returnPointsWonPct": 24.3
     },
     {
       "name": "August Holmgren",
@@ -3808,15 +4159,6 @@
       "breakPct": 21.7,
       "firstServeWonPct": 67.8,
       "returnPointsWonPct": 36.0
-    },
-    {
-      "name": "Daniil Ostapenkov",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 50.0,
-      "breakPct": 41.2,
-      "firstServeWonPct": 60.6,
-      "returnPointsWonPct": 43.6
     },
     {
       "name": "Erik Arutiunian",
@@ -3864,24 +4206,6 @@
       "returnPointsWonPct": 36.5
     },
     {
-      "name": "Benjamin Hassan",
-      "tour": "ATP",
-      "matchesWithStats": 13,
-      "holdPct": 79.1,
-      "breakPct": 13.4,
-      "firstServeWonPct": 72.3,
-      "returnPointsWonPct": 32.2
-    },
-    {
-      "name": "Felipe Meligeni Alves",
-      "tour": "ATP",
-      "matchesWithStats": 16,
-      "holdPct": 76.3,
-      "breakPct": 18.3,
-      "firstServeWonPct": 70.6,
-      "returnPointsWonPct": 36.1
-    },
-    {
       "name": "Hady Habib",
       "tour": "ATP",
       "matchesWithStats": 10,
@@ -3918,15 +4242,6 @@
       "returnPointsWonPct": 32.5
     },
     {
-      "name": "Martin Cuevas",
-      "tour": "ATP",
-      "matchesWithStats": 1,
-      "holdPct": 72.7,
-      "breakPct": 18.2,
-      "firstServeWonPct": 66.1,
-      "returnPointsWonPct": 34.6
-    },
-    {
       "name": "Ignacio Carou",
       "tour": "ATP",
       "matchesWithStats": 1,
@@ -3954,15 +4269,6 @@
       "returnPointsWonPct": 15.9
     },
     {
-      "name": "Laurynas Grigelis",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 78.1,
-      "breakPct": 22.6,
-      "firstServeWonPct": 74.5,
-      "returnPointsWonPct": 35.8
-    },
-    {
       "name": "Alexandros Skorilas",
       "tour": "ATP",
       "matchesWithStats": 1,
@@ -3981,15 +4287,6 @@
       "returnPointsWonPct": 38.6
     },
     {
-      "name": "Brandon Perez",
-      "tour": "ATP",
-      "matchesWithStats": 1,
-      "holdPct": 0.0,
-      "breakPct": 0.0,
-      "firstServeWonPct": 27.8,
-      "returnPointsWonPct": 11.1
-    },
-    {
       "name": "Philip Henning",
       "tour": "ATP",
       "matchesWithStats": 5,
@@ -4006,15 +4303,6 @@
       "breakPct": 20.0,
       "firstServeWonPct": 71.1,
       "returnPointsWonPct": 35.5
-    },
-    {
-      "name": "Ruan Roelofse",
-      "tour": "ATP",
-      "matchesWithStats": 1,
-      "holdPct": 100.0,
-      "breakPct": 9.1,
-      "firstServeWonPct": 81.0,
-      "returnPointsWonPct": 31.9
     },
     {
       "name": "Dimitri Badra",
@@ -4044,24 +4332,6 @@
       "returnPointsWonPct": 25.0
     },
     {
-      "name": "Dmitry Popko",
-      "tour": "ATP",
-      "matchesWithStats": 5,
-      "holdPct": 54.7,
-      "breakPct": 19.3,
-      "firstServeWonPct": 62.1,
-      "returnPointsWonPct": 36.8
-    },
-    {
-      "name": "Timofey Skatov",
-      "tour": "ATP",
-      "matchesWithStats": 17,
-      "holdPct": 73.2,
-      "breakPct": 19.1,
-      "firstServeWonPct": 64.1,
-      "returnPointsWonPct": 37.4
-    },
-    {
       "name": "Evgenii Tiurnev",
       "tour": "ATP",
       "matchesWithStats": 1,
@@ -4073,20 +4343,20 @@
     {
       "name": "Andrea Vavassori",
       "tour": "ATP",
-      "matchesWithStats": 28,
-      "holdPct": 77.6,
-      "breakPct": 16.7,
-      "firstServeWonPct": 71.4,
-      "returnPointsWonPct": 33.2
+      "matchesWithStats": 26,
+      "holdPct": 77.4,
+      "breakPct": 16.8,
+      "firstServeWonPct": 70.9,
+      "returnPointsWonPct": 33.3
     },
     {
       "name": "Leo Borg",
       "tour": "ATP",
-      "matchesWithStats": 14,
-      "holdPct": 71.4,
-      "breakPct": 15.0,
-      "firstServeWonPct": 65.8,
-      "returnPointsWonPct": 31.9
+      "matchesWithStats": 12,
+      "holdPct": 73.2,
+      "breakPct": 13.2,
+      "firstServeWonPct": 66.4,
+      "returnPointsWonPct": 30.7
     },
     {
       "name": "Gerald Melzer",
@@ -4096,15 +4366,6 @@
       "breakPct": 13.0,
       "firstServeWonPct": 69.8,
       "returnPointsWonPct": 31.9
-    },
-    {
-      "name": "Vitaliy Sachko",
-      "tour": "ATP",
-      "matchesWithStats": 11,
-      "holdPct": 73.8,
-      "breakPct": 11.2,
-      "firstServeWonPct": 67.7,
-      "returnPointsWonPct": 32.0
     },
     {
       "name": "Mehluli Don Ayanda Sibanda",
@@ -4136,9 +4397,9 @@
     {
       "name": "Fabian Marozsan",
       "tour": "ATP",
-      "matchesWithStats": 147,
+      "matchesWithStats": 142,
       "holdPct": 78.9,
-      "breakPct": 20.1,
+      "breakPct": 20.0,
       "firstServeWonPct": 70.1,
       "returnPointsWonPct": 36.1
     },
@@ -4161,15 +4422,6 @@
       "returnPointsWonPct": 38.0
     },
     {
-      "name": "Aleksandre Metreveli",
-      "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 56.7,
-      "breakPct": 3.3,
-      "firstServeWonPct": 58.3,
-      "returnPointsWonPct": 23.8
-    },
-    {
       "name": "Aleksandre Bakshi",
       "tour": "ATP",
       "matchesWithStats": 3,
@@ -4181,20 +4433,11 @@
     {
       "name": "Rinky Hijikata",
       "tour": "ATP",
-      "matchesWithStats": 108,
-      "holdPct": 73.5,
+      "matchesWithStats": 104,
+      "holdPct": 73.2,
       "breakPct": 19.8,
-      "firstServeWonPct": 68.2,
-      "returnPointsWonPct": 35.6
-    },
-    {
-      "name": "Juan Pablo Ficovich",
-      "tour": "ATP",
-      "matchesWithStats": 8,
-      "holdPct": 76.8,
-      "breakPct": 24.4,
-      "firstServeWonPct": 69.4,
-      "returnPointsWonPct": 37.5
+      "firstServeWonPct": 68.4,
+      "returnPointsWonPct": 35.8
     },
     {
       "name": "Caleb Chakravarthi",
@@ -4208,20 +4451,20 @@
     {
       "name": "Juncheng Shang",
       "tour": "ATP",
-      "matchesWithStats": 85,
-      "holdPct": 79.8,
-      "breakPct": 18.7,
-      "firstServeWonPct": 70.2,
-      "returnPointsWonPct": 34.8
+      "matchesWithStats": 82,
+      "holdPct": 79.5,
+      "breakPct": 18.8,
+      "firstServeWonPct": 70.1,
+      "returnPointsWonPct": 35.0
     },
     {
       "name": "Juan Alejandro Hernandez Serrano",
       "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 48.4,
-      "breakPct": 28.1,
-      "firstServeWonPct": 54.1,
-      "returnPointsWonPct": 41.7
+      "matchesWithStats": 5,
+      "holdPct": 58.9,
+      "breakPct": 21.8,
+      "firstServeWonPct": 59.3,
+      "returnPointsWonPct": 38.2
     },
     {
       "name": "Alexis Galarneau",
@@ -4379,11 +4622,11 @@
     {
       "name": "Coleman Wong",
       "tour": "ATP",
-      "matchesWithStats": 32,
-      "holdPct": 79.6,
-      "breakPct": 18.9,
-      "firstServeWonPct": 72.6,
-      "returnPointsWonPct": 34.8
+      "matchesWithStats": 29,
+      "holdPct": 80.1,
+      "breakPct": 18.0,
+      "firstServeWonPct": 73.0,
+      "returnPointsWonPct": 34.2
     },
     {
       "name": "Delmas Ntcha",
@@ -4470,28 +4713,19 @@
       "name": "Matteo Arnaldi",
       "tour": "ATP",
       "matchesWithStats": 144,
-      "holdPct": 78.3,
-      "breakPct": 20.0,
-      "firstServeWonPct": 70.6,
-      "returnPointsWonPct": 36.4
-    },
-    {
-      "name": "Luca Nardi",
-      "tour": "ATP",
-      "matchesWithStats": 59,
-      "holdPct": 71.6,
-      "breakPct": 16.6,
-      "firstServeWonPct": 67.2,
-      "returnPointsWonPct": 34.0
+      "holdPct": 78.1,
+      "breakPct": 19.7,
+      "firstServeWonPct": 70.5,
+      "returnPointsWonPct": 36.2
     },
     {
       "name": "Camilo Ugo Carabelli",
       "tour": "ATP",
-      "matchesWithStats": 82,
-      "holdPct": 71.8,
-      "breakPct": 20.1,
-      "firstServeWonPct": 67.2,
-      "returnPointsWonPct": 36.3
+      "matchesWithStats": 81,
+      "holdPct": 71.3,
+      "breakPct": 19.8,
+      "firstServeWonPct": 66.7,
+      "returnPointsWonPct": 36.1
     },
     {
       "name": "Santiago Fa Rodriguez Taverna",
@@ -4541,11 +4775,11 @@
     {
       "name": "Jesper De Jong",
       "tour": "ATP",
-      "matchesWithStats": 17,
-      "holdPct": 69.7,
-      "breakPct": 16.6,
-      "firstServeWonPct": 68.0,
-      "returnPointsWonPct": 32.9
+      "matchesWithStats": 46,
+      "holdPct": 77.2,
+      "breakPct": 17.7,
+      "firstServeWonPct": 71.8,
+      "returnPointsWonPct": 34.6
     },
     {
       "name": "Henri Squire",
@@ -4604,20 +4838,20 @@
     {
       "name": "Ben Shelton",
       "tour": "ATP",
-      "matchesWithStats": 215,
-      "holdPct": 87.6,
-      "breakPct": 15.3,
-      "firstServeWonPct": 75.7,
+      "matchesWithStats": 213,
+      "holdPct": 87.7,
+      "breakPct": 15.2,
+      "firstServeWonPct": 75.8,
       "returnPointsWonPct": 32.7
     },
     {
       "name": "Filip Misolic",
       "tour": "ATP",
-      "matchesWithStats": 36,
+      "matchesWithStats": 35,
       "holdPct": 74.1,
-      "breakPct": 18.8,
-      "firstServeWonPct": 68.8,
-      "returnPointsWonPct": 35.4
+      "breakPct": 18.6,
+      "firstServeWonPct": 68.7,
+      "returnPointsWonPct": 35.3
     },
     {
       "name": "Ivan Gakhov",
@@ -4625,7 +4859,7 @@
       "matchesWithStats": 5,
       "holdPct": 66.1,
       "breakPct": 16.7,
-      "firstServeWonPct": 66.4,
+      "firstServeWonPct": 65.3,
       "returnPointsWonPct": 34.5
     },
     {
@@ -4649,20 +4883,20 @@
     {
       "name": "Alexander Shevchenko",
       "tour": "ATP",
-      "matchesWithStats": 136,
-      "holdPct": 73.4,
-      "breakPct": 19.6,
-      "firstServeWonPct": 68.3,
-      "returnPointsWonPct": 35.9
+      "matchesWithStats": 131,
+      "holdPct": 73.3,
+      "breakPct": 19.1,
+      "firstServeWonPct": 68.2,
+      "returnPointsWonPct": 35.7
     },
     {
       "name": "Dino Prizmic",
       "tour": "ATP",
-      "matchesWithStats": 36,
+      "matchesWithStats": 35,
       "holdPct": 76.5,
-      "breakPct": 22.0,
-      "firstServeWonPct": 69.5,
-      "returnPointsWonPct": 37.3
+      "breakPct": 22.4,
+      "firstServeWonPct": 69.3,
+      "returnPointsWonPct": 37.6
     },
     {
       "name": "Mili Poljicak",
@@ -4676,7 +4910,7 @@
     {
       "name": "Rodrigo Pacheco Mendez",
       "tour": "ATP",
-      "matchesWithStats": 12,
+      "matchesWithStats": 13,
       "holdPct": 70.4,
       "breakPct": 14.0,
       "firstServeWonPct": 64.5,
@@ -4722,10 +4956,10 @@
       "name": "Learner Tien",
       "tour": "ATP",
       "matchesWithStats": 97,
-      "holdPct": 76.8,
-      "breakPct": 22.6,
-      "firstServeWonPct": 69.1,
-      "returnPointsWonPct": 37.2
+      "holdPct": 77.5,
+      "breakPct": 23.2,
+      "firstServeWonPct": 69.4,
+      "returnPointsWonPct": 37.5
     },
     {
       "name": "Facundo Mena",
@@ -4748,11 +4982,11 @@
     {
       "name": "Aleksandar Kovacevic",
       "tour": "ATP",
-      "matchesWithStats": 112,
-      "holdPct": 83.5,
-      "breakPct": 13.3,
-      "firstServeWonPct": 76.2,
-      "returnPointsWonPct": 31.7
+      "matchesWithStats": 107,
+      "holdPct": 83.0,
+      "breakPct": 13.6,
+      "firstServeWonPct": 75.8,
+      "returnPointsWonPct": 31.9
     },
     {
       "name": "Hiroki Moriya",
@@ -4823,13 +5057,13 @@
       "matchesWithStats": 26,
       "holdPct": 75.7,
       "breakPct": 17.3,
-      "firstServeWonPct": 71.2,
-      "returnPointsWonPct": 34.0
+      "firstServeWonPct": 71.0,
+      "returnPointsWonPct": 33.8
     },
     {
       "name": "Luca Van Assche",
       "tour": "ATP",
-      "matchesWithStats": 66,
+      "matchesWithStats": 67,
       "holdPct": 74.2,
       "breakPct": 19.3,
       "firstServeWonPct": 68.1,
@@ -4856,11 +5090,11 @@
     {
       "name": "Stefanos Sakellaridis",
       "tour": "ATP",
-      "matchesWithStats": 8,
+      "matchesWithStats": 7,
       "holdPct": 77.9,
-      "breakPct": 12.5,
-      "firstServeWonPct": 69.1,
-      "returnPointsWonPct": 30.0
+      "breakPct": 14.3,
+      "firstServeWonPct": 69.5,
+      "returnPointsWonPct": 29.7
     },
     {
       "name": "Daniel Michalski",
@@ -4888,15 +5122,6 @@
       "breakPct": 11.1,
       "firstServeWonPct": 56.8,
       "returnPointsWonPct": 30.6
-    },
-    {
-      "name": "Sasi Kumar Mukund",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 52.6,
-      "breakPct": 15.8,
-      "firstServeWonPct": 58.0,
-      "returnPointsWonPct": 33.0
     },
     {
       "name": "Kiranpal Pannu",
@@ -4946,11 +5171,11 @@
     {
       "name": "Luciano Darderi",
       "tour": "ATP",
-      "matchesWithStats": 143,
-      "holdPct": 77.7,
-      "breakPct": 22.0,
-      "firstServeWonPct": 71.4,
-      "returnPointsWonPct": 37.0
+      "matchesWithStats": 141,
+      "holdPct": 77.8,
+      "breakPct": 21.9,
+      "firstServeWonPct": 71.3,
+      "returnPointsWonPct": 36.9
     },
     {
       "name": "Alex Rybakov",
@@ -4964,11 +5189,11 @@
     {
       "name": "Gabriel Diallo",
       "tour": "ATP",
-      "matchesWithStats": 95,
-      "holdPct": 81.4,
-      "breakPct": 17.9,
-      "firstServeWonPct": 72.2,
-      "returnPointsWonPct": 34.9
+      "matchesWithStats": 92,
+      "holdPct": 81.2,
+      "breakPct": 17.7,
+      "firstServeWonPct": 72.1,
+      "returnPointsWonPct": 34.8
     },
     {
       "name": "Liam Krall",
@@ -5000,11 +5225,11 @@
     {
       "name": "Abedallah Shelbayh",
       "tour": "ATP",
-      "matchesWithStats": 14,
-      "holdPct": 69.5,
-      "breakPct": 19.9,
-      "firstServeWonPct": 67.0,
-      "returnPointsWonPct": 35.5
+      "matchesWithStats": 15,
+      "holdPct": 68.9,
+      "breakPct": 19.7,
+      "firstServeWonPct": 66.5,
+      "returnPointsWonPct": 35.3
     },
     {
       "name": "Mateus Alves",
@@ -5018,11 +5243,11 @@
     {
       "name": "Joao Fonseca",
       "tour": "ATP",
-      "matchesWithStats": 80,
-      "holdPct": 83.2,
-      "breakPct": 20.7,
-      "firstServeWonPct": 72.0,
-      "returnPointsWonPct": 36.3
+      "matchesWithStats": 79,
+      "holdPct": 83.0,
+      "breakPct": 20.8,
+      "firstServeWonPct": 71.9,
+      "returnPointsWonPct": 36.4
     },
     {
       "name": "Jacopo Berrettini",
@@ -5072,11 +5297,11 @@
     {
       "name": "Valentin Vacherot",
       "tour": "ATP",
-      "matchesWithStats": 46,
+      "matchesWithStats": 43,
       "holdPct": 83.5,
-      "breakPct": 20.0,
-      "firstServeWonPct": 73.5,
-      "returnPointsWonPct": 35.3
+      "breakPct": 20.5,
+      "firstServeWonPct": 73.9,
+      "returnPointsWonPct": 35.7
     },
     {
       "name": "Daniel Rincon",
@@ -5100,10 +5325,10 @@
       "name": "Pablo Llamas Ruiz",
       "tour": "ATP",
       "matchesWithStats": 16,
-      "holdPct": 76.5,
-      "breakPct": 24.2,
-      "firstServeWonPct": 64.9,
-      "returnPointsWonPct": 39.0
+      "holdPct": 75.0,
+      "breakPct": 22.7,
+      "firstServeWonPct": 65.0,
+      "returnPointsWonPct": 38.0
     },
     {
       "name": "Oriol Roca Batalla",
@@ -5144,11 +5369,11 @@
     {
       "name": "Giovanni Mpetshi Perricard",
       "tour": "ATP",
-      "matchesWithStats": 100,
+      "matchesWithStats": 94,
       "holdPct": 88.0,
-      "breakPct": 8.7,
-      "firstServeWonPct": 78.0,
-      "returnPointsWonPct": 27.1
+      "breakPct": 8.9,
+      "firstServeWonPct": 78.1,
+      "returnPointsWonPct": 27.2
     },
     {
       "name": "Louis Wessels",
@@ -5171,11 +5396,11 @@
     {
       "name": "Alex Michelsen",
       "tour": "ATP",
-      "matchesWithStats": 164,
-      "holdPct": 79.7,
+      "matchesWithStats": 158,
+      "holdPct": 79.3,
       "breakPct": 20.5,
       "firstServeWonPct": 70.0,
-      "returnPointsWonPct": 36.5
+      "returnPointsWonPct": 36.4
     },
     {
       "name": "George Loffhagen",
@@ -5189,38 +5414,29 @@
     {
       "name": "Arthur Fery",
       "tour": "ATP",
-      "matchesWithStats": 9,
-      "holdPct": 71.2,
-      "breakPct": 22.0,
-      "firstServeWonPct": 62.6,
-      "returnPointsWonPct": 35.8
-    },
-    {
-      "name": "Harold Mayot",
-      "tour": "ATP",
-      "matchesWithStats": 23,
-      "holdPct": 77.5,
-      "breakPct": 16.1,
-      "firstServeWonPct": 68.8,
-      "returnPointsWonPct": 34.5
+      "matchesWithStats": 8,
+      "holdPct": 70.3,
+      "breakPct": 20.5,
+      "firstServeWonPct": 61.9,
+      "returnPointsWonPct": 36.8
     },
     {
       "name": "Ethan Quinn",
       "tour": "ATP",
-      "matchesWithStats": 56,
-      "holdPct": 78.6,
-      "breakPct": 15.8,
-      "firstServeWonPct": 70.8,
-      "returnPointsWonPct": 34.6
+      "matchesWithStats": 55,
+      "holdPct": 78.0,
+      "breakPct": 16.5,
+      "firstServeWonPct": 71.1,
+      "returnPointsWonPct": 34.5
     },
     {
       "name": "Eliot Spizzirri",
       "tour": "ATP",
-      "matchesWithStats": 23,
-      "holdPct": 79.0,
-      "breakPct": 22.8,
-      "firstServeWonPct": 71.3,
-      "returnPointsWonPct": 37.8
+      "matchesWithStats": 21,
+      "holdPct": 79.3,
+      "breakPct": 22.6,
+      "firstServeWonPct": 70.9,
+      "returnPointsWonPct": 37.9
     },
     {
       "name": "Skander Mansouri",
@@ -5270,11 +5486,11 @@
     {
       "name": "Jakub Mensik",
       "tour": "ATP",
-      "matchesWithStats": 135,
-      "holdPct": 82.9,
-      "breakPct": 20.0,
-      "firstServeWonPct": 76.6,
-      "returnPointsWonPct": 36.3
+      "matchesWithStats": 128,
+      "holdPct": 83.3,
+      "breakPct": 19.6,
+      "firstServeWonPct": 76.7,
+      "returnPointsWonPct": 36.0
     },
     {
       "name": "Philip Sekulic",
@@ -5315,11 +5531,11 @@
     {
       "name": "Terence Atmane",
       "tour": "ATP",
-      "matchesWithStats": 52,
-      "holdPct": 79.3,
+      "matchesWithStats": 53,
+      "holdPct": 78.6,
       "breakPct": 17.7,
-      "firstServeWonPct": 74.2,
-      "returnPointsWonPct": 33.5
+      "firstServeWonPct": 73.9,
+      "returnPointsWonPct": 33.6
     },
     {
       "name": "Yi Zhou",
@@ -5342,11 +5558,11 @@
     {
       "name": "Bu Yunchaokete",
       "tour": "ATP",
-      "matchesWithStats": 18,
-      "holdPct": 82.0,
-      "breakPct": 19.2,
-      "firstServeWonPct": 73.8,
-      "returnPointsWonPct": 34.6
+      "matchesWithStats": 57,
+      "holdPct": 80.4,
+      "breakPct": 17.6,
+      "firstServeWonPct": 73.3,
+      "returnPointsWonPct": 34.4
     },
     {
       "name": "Rigele Te",
@@ -5378,7 +5594,7 @@
     {
       "name": "Mark Lajal",
       "tour": "ATP",
-      "matchesWithStats": 8,
+      "matchesWithStats": 9,
       "holdPct": 81.0,
       "breakPct": 16.2,
       "firstServeWonPct": 72.5,
@@ -5387,11 +5603,11 @@
     {
       "name": "Alexander Blockx",
       "tour": "ATP",
-      "matchesWithStats": 29,
-      "holdPct": 84.3,
-      "breakPct": 13.9,
-      "firstServeWonPct": 73.9,
-      "returnPointsWonPct": 33.6
+      "matchesWithStats": 30,
+      "holdPct": 86.1,
+      "breakPct": 15.5,
+      "firstServeWonPct": 75.7,
+      "returnPointsWonPct": 34.8
     },
     {
       "name": "Matteo Martineau",
@@ -5414,11 +5630,11 @@
     {
       "name": "Billy Harris",
       "tour": "ATP",
-      "matchesWithStats": 32,
+      "matchesWithStats": 31,
       "holdPct": 81.6,
-      "breakPct": 13.8,
-      "firstServeWonPct": 71.0,
-      "returnPointsWonPct": 32.3
+      "breakPct": 13.4,
+      "firstServeWonPct": 70.9,
+      "returnPointsWonPct": 32.0
     },
     {
       "name": "Patrick Kaukovalta",
@@ -5441,20 +5657,20 @@
     {
       "name": "James Mccabe",
       "tour": "ATP",
-      "matchesWithStats": 4,
-      "holdPct": 66.0,
-      "breakPct": 10.9,
-      "firstServeWonPct": 66.3,
-      "returnPointsWonPct": 32.1
+      "matchesWithStats": 8,
+      "holdPct": 71.7,
+      "breakPct": 8.2,
+      "firstServeWonPct": 70.1,
+      "returnPointsWonPct": 31.4
     },
     {
       "name": "Adam Walton",
       "tour": "ATP",
-      "matchesWithStats": 61,
-      "holdPct": 79.9,
+      "matchesWithStats": 60,
+      "holdPct": 80.2,
       "breakPct": 16.2,
-      "firstServeWonPct": 70.5,
-      "returnPointsWonPct": 33.7
+      "firstServeWonPct": 70.6,
+      "returnPointsWonPct": 33.6
     },
     {
       "name": "Omar Jasika",
@@ -5480,8 +5696,8 @@
       "matchesWithStats": 13,
       "holdPct": 74.1,
       "breakPct": 18.4,
-      "firstServeWonPct": 68.7,
-      "returnPointsWonPct": 34.1
+      "firstServeWonPct": 69.7,
+      "returnPointsWonPct": 34.2
     },
     {
       "name": "Viacheslav Bielinskyi",
@@ -5504,11 +5720,11 @@
     {
       "name": "Eero Vasa",
       "tour": "ATP",
-      "matchesWithStats": 5,
-      "holdPct": 77.6,
-      "breakPct": 16.0,
-      "firstServeWonPct": 67.1,
-      "returnPointsWonPct": 32.3
+      "matchesWithStats": 4,
+      "holdPct": 73.2,
+      "breakPct": 9.5,
+      "firstServeWonPct": 64.4,
+      "returnPointsWonPct": 29.1
     },
     {
       "name": "Lukas Pokorny",
@@ -5540,38 +5756,38 @@
     {
       "name": "Alex Knaff",
       "tour": "ATP",
-      "matchesWithStats": 5,
-      "holdPct": 81.8,
-      "breakPct": 24.5,
-      "firstServeWonPct": 67.0,
-      "returnPointsWonPct": 37.6
+      "matchesWithStats": 4,
+      "holdPct": 78.7,
+      "breakPct": 28.3,
+      "firstServeWonPct": 69.3,
+      "returnPointsWonPct": 39.0
     },
     {
       "name": "Adria Soriano Barrera",
       "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 87.8,
-      "breakPct": 14.6,
-      "firstServeWonPct": 76.5,
-      "returnPointsWonPct": 33.5
+      "matchesWithStats": 2,
+      "holdPct": 84.0,
+      "breakPct": 25.0,
+      "firstServeWonPct": 75.8,
+      "returnPointsWonPct": 38.1
     },
     {
       "name": "Alvaro Guillen Meza",
       "tour": "ATP",
-      "matchesWithStats": 4,
-      "holdPct": 72.1,
-      "breakPct": 35.6,
-      "firstServeWonPct": 67.5,
-      "returnPointsWonPct": 44.4
+      "matchesWithStats": 2,
+      "holdPct": 60.0,
+      "breakPct": 30.8,
+      "firstServeWonPct": 59.5,
+      "returnPointsWonPct": 41.6
     },
     {
       "name": "Andres Andrade",
       "tour": "ATP",
-      "matchesWithStats": 5,
-      "holdPct": 75.0,
-      "breakPct": 26.5,
-      "firstServeWonPct": 69.7,
-      "returnPointsWonPct": 40.4
+      "matchesWithStats": 3,
+      "holdPct": 77.8,
+      "breakPct": 29.6,
+      "firstServeWonPct": 72.8,
+      "returnPointsWonPct": 40.6
     },
     {
       "name": "Michael Bassem Sobhy",
@@ -5594,11 +5810,11 @@
     {
       "name": "Nicolai Budkov Kjaer",
       "tour": "ATP",
-      "matchesWithStats": 16,
-      "holdPct": 77.3,
-      "breakPct": 21.2,
-      "firstServeWonPct": 71.6,
-      "returnPointsWonPct": 34.8
+      "matchesWithStats": 14,
+      "holdPct": 72.6,
+      "breakPct": 20.7,
+      "firstServeWonPct": 69.9,
+      "returnPointsWonPct": 34.6
     },
     {
       "name": "Davis Rolis",
@@ -5612,20 +5828,11 @@
     {
       "name": "Yanki Erel",
       "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 86.2,
-      "breakPct": 20.7,
-      "firstServeWonPct": 80.6,
-      "returnPointsWonPct": 36.0
-    },
-    {
-      "name": "Ajeet Rai",
-      "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 59.4,
-      "breakPct": 9.1,
-      "firstServeWonPct": 65.7,
-      "returnPointsWonPct": 31.0
+      "matchesWithStats": 1,
+      "holdPct": 86.7,
+      "breakPct": 33.3,
+      "firstServeWonPct": 78.7,
+      "returnPointsWonPct": 43.6
     },
     {
       "name": "Maks Kasnikowski",
@@ -5702,11 +5909,11 @@
     {
       "name": "Moez Echargui",
       "tour": "ATP",
-      "matchesWithStats": 7,
+      "matchesWithStats": 5,
       "holdPct": 83.3,
-      "breakPct": 26.0,
-      "firstServeWonPct": 74.2,
-      "returnPointsWonPct": 37.6
+      "breakPct": 11.7,
+      "firstServeWonPct": 73.9,
+      "returnPointsWonPct": 31.4
     },
     {
       "name": "Jesse Flores",
@@ -5756,11 +5963,11 @@
     {
       "name": "Ignacio Buse",
       "tour": "ATP",
-      "matchesWithStats": 31,
-      "holdPct": 79.4,
-      "breakPct": 23.0,
-      "firstServeWonPct": 71.6,
-      "returnPointsWonPct": 37.1
+      "matchesWithStats": 29,
+      "holdPct": 78.9,
+      "breakPct": 21.8,
+      "firstServeWonPct": 71.2,
+      "returnPointsWonPct": 36.7
     },
     {
       "name": "Joris De Loore",
@@ -5774,20 +5981,20 @@
     {
       "name": "Orel Kimhi",
       "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 66.7,
-      "breakPct": 23.3,
-      "firstServeWonPct": 62.6,
-      "returnPointsWonPct": 31.6
+      "matchesWithStats": 1,
+      "holdPct": 88.9,
+      "breakPct": 11.1,
+      "firstServeWonPct": 70.8,
+      "returnPointsWonPct": 29.8
     },
     {
       "name": "Yanaki Milev",
       "tour": "ATP",
-      "matchesWithStats": 4,
-      "holdPct": 65.9,
-      "breakPct": 22.7,
-      "firstServeWonPct": 64.5,
-      "returnPointsWonPct": 40.1
+      "matchesWithStats": 3,
+      "holdPct": 69.4,
+      "breakPct": 27.8,
+      "firstServeWonPct": 66.7,
+      "returnPointsWonPct": 42.3
     },
     {
       "name": "Petr Nesterov",
@@ -5801,11 +6008,11 @@
     {
       "name": "Andrej Nedic",
       "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 71.4,
-      "breakPct": 19.0,
-      "firstServeWonPct": 61.9,
-      "returnPointsWonPct": 36.0
+      "matchesWithStats": 1,
+      "holdPct": 77.8,
+      "breakPct": 11.1,
+      "firstServeWonPct": 69.2,
+      "returnPointsWonPct": 38.0
     },
     {
       "name": "Nicholas David Ionel",
@@ -5873,10 +6080,10 @@
     {
       "name": "Elmer Moller",
       "tour": "ATP",
-      "matchesWithStats": 16,
-      "holdPct": 57.8,
-      "breakPct": 24.4,
-      "firstServeWonPct": 61.2,
+      "matchesWithStats": 14,
+      "holdPct": 57.9,
+      "breakPct": 23.3,
+      "firstServeWonPct": 61.3,
       "returnPointsWonPct": 39.3
     },
     {
@@ -6033,15 +6240,6 @@
       "returnPointsWonPct": 27.4
     },
     {
-      "name": "Franco Roncadelli",
-      "tour": "ATP",
-      "matchesWithStats": 4,
-      "holdPct": 68.3,
-      "breakPct": 45.0,
-      "firstServeWonPct": 59.7,
-      "returnPointsWonPct": 48.2
-    },
-    {
       "name": "Ilya Snitari",
       "tour": "ATP",
       "matchesWithStats": 2,
@@ -6071,20 +6269,20 @@
     {
       "name": "Mariano Navone",
       "tour": "ATP",
-      "matchesWithStats": 110,
-      "holdPct": 70.4,
-      "breakPct": 29.4,
-      "firstServeWonPct": 64.0,
+      "matchesWithStats": 108,
+      "holdPct": 70.6,
+      "breakPct": 29.5,
+      "firstServeWonPct": 64.1,
       "returnPointsWonPct": 41.0
     },
     {
       "name": "Francisco Comesana",
       "tour": "ATP",
-      "matchesWithStats": 71,
-      "holdPct": 77.8,
-      "breakPct": 16.0,
-      "firstServeWonPct": 72.4,
-      "returnPointsWonPct": 34.8
+      "matchesWithStats": 68,
+      "holdPct": 77.9,
+      "breakPct": 16.4,
+      "firstServeWonPct": 73.1,
+      "returnPointsWonPct": 35.0
     },
     {
       "name": "Federico Agustin Gomez",
@@ -6092,7 +6290,7 @@
       "matchesWithStats": 8,
       "holdPct": 73.6,
       "breakPct": 15.2,
-      "firstServeWonPct": 68.6,
+      "firstServeWonPct": 68.5,
       "returnPointsWonPct": 32.7
     },
     {
@@ -6146,7 +6344,7 @@
       "matchesWithStats": 16,
       "holdPct": 87.7,
       "breakPct": 11.2,
-      "firstServeWonPct": 77.5,
+      "firstServeWonPct": 77.7,
       "returnPointsWonPct": 29.9
     },
     {
@@ -6156,7 +6354,7 @@
       "holdPct": 71.8,
       "breakPct": 9.9,
       "firstServeWonPct": 68.2,
-      "returnPointsWonPct": 28.6
+      "returnPointsWonPct": 28.4
     },
     {
       "name": "David Jorda Sanchis",
@@ -6170,10 +6368,10 @@
     {
       "name": "Jaime Faria",
       "tour": "ATP",
-      "matchesWithStats": 22,
-      "holdPct": 76.1,
-      "breakPct": 16.1,
-      "firstServeWonPct": 72.4,
+      "matchesWithStats": 21,
+      "holdPct": 77.3,
+      "breakPct": 16.5,
+      "firstServeWonPct": 72.9,
       "returnPointsWonPct": 34.1
     },
     {
@@ -6242,10 +6440,10 @@
     {
       "name": "Jacob Fearnley",
       "tour": "ATP",
-      "matchesWithStats": 47,
-      "holdPct": 74.7,
+      "matchesWithStats": 46,
+      "holdPct": 75.0,
       "breakPct": 20.7,
-      "firstServeWonPct": 71.0,
+      "firstServeWonPct": 70.5,
       "returnPointsWonPct": 35.9
     },
     {
@@ -6256,15 +6454,6 @@
       "breakPct": 12.8,
       "firstServeWonPct": 67.3,
       "returnPointsWonPct": 29.1
-    },
-    {
-      "name": "Andrea Pellegrino",
-      "tour": "ATP",
-      "matchesWithStats": 11,
-      "holdPct": 77.0,
-      "breakPct": 24.2,
-      "firstServeWonPct": 66.2,
-      "returnPointsWonPct": 39.1
     },
     {
       "name": "Joel Schwaerzler",
@@ -6323,11 +6512,11 @@
     {
       "name": "Raphael Collignon",
       "tour": "ATP",
-      "matchesWithStats": 36,
-      "holdPct": 80.0,
-      "breakPct": 18.1,
-      "firstServeWonPct": 73.6,
-      "returnPointsWonPct": 34.6
+      "matchesWithStats": 29,
+      "holdPct": 79.6,
+      "breakPct": 15.6,
+      "firstServeWonPct": 73.7,
+      "returnPointsWonPct": 34.2
     },
     {
       "name": "Cezar Cretu",
@@ -6476,20 +6665,20 @@
     {
       "name": "Justin Engel",
       "tour": "ATP",
-      "matchesWithStats": 16,
-      "holdPct": 84.4,
-      "breakPct": 13.0,
-      "firstServeWonPct": 74.9,
-      "returnPointsWonPct": 32.6
+      "matchesWithStats": 15,
+      "holdPct": 80.4,
+      "breakPct": 10.9,
+      "firstServeWonPct": 71.8,
+      "returnPointsWonPct": 30.5
     },
     {
       "name": "Branko Djuric",
       "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 78.6,
-      "breakPct": 3.6,
-      "firstServeWonPct": 71.8,
-      "returnPointsWonPct": 28.3
+      "matchesWithStats": 1,
+      "holdPct": 50.0,
+      "breakPct": 0.0,
+      "firstServeWonPct": 62.5,
+      "returnPointsWonPct": 15.8
     },
     {
       "name": "Theo Papamalamis",
@@ -6503,56 +6692,11 @@
     {
       "name": "Nishesh Basavareddy",
       "tour": "ATP",
-      "matchesWithStats": 32,
-      "holdPct": 75.5,
-      "breakPct": 16.9,
-      "firstServeWonPct": 70.0,
-      "returnPointsWonPct": 33.6
-    },
-    {
-      "name": "Felix Auger-Aliassime",
-      "tour": "ATP",
-      "matchesWithStats": 77,
-      "holdPct": 85.8,
-      "breakPct": 18.8,
-      "firstServeWonPct": 76.6,
-      "returnPointsWonPct": 36.4
-    },
-    {
-      "name": "Alex de Minaur",
-      "tour": "ATP",
-      "matchesWithStats": 82,
-      "holdPct": 82.2,
-      "breakPct": 27.3,
-      "firstServeWonPct": 72.4,
-      "returnPointsWonPct": 40.4
-    },
-    {
-      "name": "Christopher O'Connell",
-      "tour": "ATP",
       "matchesWithStats": 33,
-      "holdPct": 77.5,
-      "breakPct": 16.7,
-      "firstServeWonPct": 69.0,
-      "returnPointsWonPct": 34.0
-    },
-    {
-      "name": "Marc-Andrea Huesler",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 79.2,
-      "breakPct": 12.5,
-      "firstServeWonPct": 77.0,
-      "returnPointsWonPct": 34.4
-    },
-    {
-      "name": "Yunchaokete Bu",
-      "tour": "ATP",
-      "matchesWithStats": 39,
-      "holdPct": 80.6,
-      "breakPct": 17.6,
-      "firstServeWonPct": 73.5,
-      "returnPointsWonPct": 34.6
+      "holdPct": 74.9,
+      "breakPct": 16.3,
+      "firstServeWonPct": 70.1,
+      "returnPointsWonPct": 33.5
     },
     {
       "name": "Isaac Becroft",
@@ -6564,40 +6708,13 @@
       "returnPointsWonPct": 31.4
     },
     {
-      "name": "Jan-Lennard Struff",
-      "tour": "ATP",
-      "matchesWithStats": 39,
-      "holdPct": 79.6,
-      "breakPct": 15.6,
-      "firstServeWonPct": 74.4,
-      "returnPointsWonPct": 34.9
-    },
-    {
-      "name": "Botic van de Zandschulp",
-      "tour": "ATP",
-      "matchesWithStats": 38,
-      "holdPct": 75.7,
-      "breakPct": 18.6,
-      "firstServeWonPct": 71.8,
-      "returnPointsWonPct": 36.4
-    },
-    {
       "name": "Tristan Boyer",
       "tour": "ATP",
       "matchesWithStats": 14,
       "holdPct": 77.7,
       "breakPct": 15.5,
-      "firstServeWonPct": 70.7,
-      "returnPointsWonPct": 34.1
-    },
-    {
-      "name": "James McCabe",
-      "tour": "ATP",
-      "matchesWithStats": 4,
-      "holdPct": 76.9,
-      "breakPct": 5.9,
-      "firstServeWonPct": 73.4,
-      "returnPointsWonPct": 30.7
+      "firstServeWonPct": 71.0,
+      "returnPointsWonPct": 34.0
     },
     {
       "name": "Gauthier Onclin",
@@ -6607,15 +6724,6 @@
       "breakPct": 15.8,
       "firstServeWonPct": 65.1,
       "returnPointsWonPct": 37.5
-    },
-    {
-      "name": "Jesper de Jong",
-      "tour": "ATP",
-      "matchesWithStats": 32,
-      "holdPct": 81.2,
-      "breakPct": 18.8,
-      "firstServeWonPct": 73.7,
-      "returnPointsWonPct": 35.3
     },
     {
       "name": "Trevor Svajda",
@@ -6636,33 +6744,6 @@
       "returnPointsWonPct": 34.8
     },
     {
-      "name": "Arthur Gea",
-      "tour": "ATP",
-      "matchesWithStats": 7,
-      "holdPct": 83.2,
-      "breakPct": 16.0,
-      "firstServeWonPct": 74.8,
-      "returnPointsWonPct": 34.5
-    },
-    {
-      "name": "Pierre-Hugues Herbert",
-      "tour": "ATP",
-      "matchesWithStats": 11,
-      "holdPct": 77.5,
-      "breakPct": 18.4,
-      "firstServeWonPct": 74.8,
-      "returnPointsWonPct": 33.2
-    },
-    {
-      "name": "Mackenzie McDonald",
-      "tour": "ATP",
-      "matchesWithStats": 26,
-      "holdPct": 77.4,
-      "breakPct": 17.2,
-      "firstServeWonPct": 68.7,
-      "returnPointsWonPct": 33.5
-    },
-    {
       "name": "James Trotter",
       "tour": "ATP",
       "matchesWithStats": 2,
@@ -6672,22 +6753,13 @@
       "returnPointsWonPct": 18.9
     },
     {
-      "name": "Abdullah Shelbayh",
+      "name": "Arthur Gea",
       "tour": "ATP",
-      "matchesWithStats": 1,
-      "holdPct": 60.0,
-      "breakPct": 18.2,
-      "firstServeWonPct": 58.8,
-      "returnPointsWonPct": 31.7
-    },
-    {
-      "name": "Chun-Hsin Tseng",
-      "tour": "ATP",
-      "matchesWithStats": 18,
-      "holdPct": 73.3,
-      "breakPct": 20.1,
-      "firstServeWonPct": 67.5,
-      "returnPointsWonPct": 35.6
+      "matchesWithStats": 7,
+      "holdPct": 83.2,
+      "breakPct": 16.0,
+      "firstServeWonPct": 74.8,
+      "returnPointsWonPct": 34.5
     },
     {
       "name": "Colton Smith",
@@ -6710,11 +6782,11 @@
     {
       "name": "Rei Sakamoto",
       "tour": "ATP",
-      "matchesWithStats": 8,
-      "holdPct": 80.2,
-      "breakPct": 7.5,
-      "firstServeWonPct": 68.5,
-      "returnPointsWonPct": 28.4
+      "matchesWithStats": 6,
+      "holdPct": 78.8,
+      "breakPct": 8.1,
+      "firstServeWonPct": 68.8,
+      "returnPointsWonPct": 28.9
     },
     {
       "name": "Corentin Denolly",
@@ -6735,13 +6807,13 @@
       "returnPointsWonPct": 37.7
     },
     {
-      "name": "Diego Dedura-Palomero",
+      "name": "Diego Dedura Palomero",
       "tour": "ATP",
-      "matchesWithStats": 3,
-      "holdPct": 65.2,
-      "breakPct": 4.3,
-      "firstServeWonPct": 64.6,
-      "returnPointsWonPct": 31.8
+      "matchesWithStats": 5,
+      "holdPct": 70.5,
+      "breakPct": 4.5,
+      "firstServeWonPct": 63.3,
+      "returnPointsWonPct": 32.9
     },
     {
       "name": "Karue Sell",
@@ -6753,6 +6825,15 @@
       "returnPointsWonPct": 12.1
     },
     {
+      "name": "Valentin Royer",
+      "tour": "ATP",
+      "matchesWithStats": 34,
+      "holdPct": 80.2,
+      "breakPct": 16.1,
+      "firstServeWonPct": 70.5,
+      "returnPointsWonPct": 33.5
+    },
+    {
       "name": "Clement Tabur",
       "tour": "ATP",
       "matchesWithStats": 5,
@@ -6760,15 +6841,6 @@
       "breakPct": 14.1,
       "firstServeWonPct": 71.2,
       "returnPointsWonPct": 34.9
-    },
-    {
-      "name": "Valentin Royer",
-      "tour": "ATP",
-      "matchesWithStats": 35,
-      "holdPct": 80.5,
-      "breakPct": 16.4,
-      "firstServeWonPct": 70.3,
-      "returnPointsWonPct": 33.6
     },
     {
       "name": "Jack Pinnington Jones",
@@ -6807,13 +6879,22 @@
       "returnPointsWonPct": 38.2
     },
     {
-      "name": "Alan Magadan",
+      "name": "William Rejchtman Vinciguerra",
       "tour": "ATP",
       "matchesWithStats": 1,
-      "holdPct": 70.0,
-      "breakPct": 10.0,
-      "firstServeWonPct": 80.0,
-      "returnPointsWonPct": 37.6
+      "holdPct": 62.5,
+      "breakPct": 0.0,
+      "firstServeWonPct": 51.4,
+      "returnPointsWonPct": 22.4
+    },
+    {
+      "name": "Patrick Zahraj",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 61.5,
+      "breakPct": 21.4,
+      "firstServeWonPct": 75.0,
+      "returnPointsWonPct": 35.9
     },
     {
       "name": "Luis Carlos Alvarez",
@@ -6834,31 +6915,13 @@
       "returnPointsWonPct": 40.4
     },
     {
-      "name": "Alex Hernandez",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 72.0,
-      "breakPct": 13.0,
-      "firstServeWonPct": 65.0,
-      "returnPointsWonPct": 33.1
-    },
-    {
-      "name": "Patrick Zahraj",
+      "name": "Alan Magadan",
       "tour": "ATP",
       "matchesWithStats": 1,
-      "holdPct": 61.5,
-      "breakPct": 21.4,
-      "firstServeWonPct": 75.0,
-      "returnPointsWonPct": 35.9
-    },
-    {
-      "name": "William Rejchtman Vinciguerra",
-      "tour": "ATP",
-      "matchesWithStats": 1,
-      "holdPct": 62.5,
-      "breakPct": 0.0,
-      "firstServeWonPct": 51.4,
-      "returnPointsWonPct": 22.4
+      "holdPct": 70.0,
+      "breakPct": 10.0,
+      "firstServeWonPct": 80.0,
+      "returnPointsWonPct": 37.6
     },
     {
       "name": "Murphy Cassone",
@@ -6870,13 +6933,13 @@
       "returnPointsWonPct": 25.9
     },
     {
-      "name": "Liam Draxl",
+      "name": "Nicolas Arseneault",
       "tour": "ATP",
-      "matchesWithStats": 5,
-      "holdPct": 64.6,
-      "breakPct": 21.2,
-      "firstServeWonPct": 66.2,
-      "returnPointsWonPct": 37.1
+      "matchesWithStats": 2,
+      "holdPct": 76.2,
+      "breakPct": 23.8,
+      "firstServeWonPct": 77.8,
+      "returnPointsWonPct": 33.8
     },
     {
       "name": "Dan Martin",
@@ -6888,22 +6951,13 @@
       "returnPointsWonPct": 17.6
     },
     {
-      "name": "Nicolas Arseneault",
+      "name": "Liam Draxl",
       "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 76.2,
-      "breakPct": 23.8,
-      "firstServeWonPct": 77.8,
-      "returnPointsWonPct": 33.8
-    },
-    {
-      "name": "Dhakshineswar Suresh",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 85.0,
-      "breakPct": 5.3,
-      "firstServeWonPct": 72.5,
-      "returnPointsWonPct": 26.2
+      "matchesWithStats": 4,
+      "holdPct": 63.0,
+      "breakPct": 18.2,
+      "firstServeWonPct": 64.0,
+      "returnPointsWonPct": 35.3
     },
     {
       "name": "Stefan Dostanic",
@@ -6911,134 +6965,17 @@
       "matchesWithStats": 3,
       "holdPct": 81.0,
       "breakPct": 18.6,
-      "firstServeWonPct": 67.0,
-      "returnPointsWonPct": 36.5
+      "firstServeWonPct": 68.2,
+      "returnPointsWonPct": 36.3
     },
     {
-      "name": "Soonwoo Kwon",
+      "name": "Dhakshineswar Suresh",
       "tour": "ATP",
       "matchesWithStats": 1,
-      "holdPct": 100.0,
-      "breakPct": 57.1,
-      "firstServeWonPct": 88.9,
-      "returnPointsWonPct": 29.5
-    },
-    {
-      "name": "Cleeve Harper",
-      "tour": "ATP",
-      "matchesWithStats": 1,
-      "holdPct": 70.0,
-      "breakPct": 50.0,
-      "firstServeWonPct": 68.0,
-      "returnPointsWonPct": 46.4
-    },
-    {
-      "name": "Gonzalo Bueno",
-      "tour": "ATP",
-      "matchesWithStats": 1,
-      "holdPct": 85.7,
-      "breakPct": 26.7,
-      "firstServeWonPct": 63.6,
-      "returnPointsWonPct": 36.2
-    },
-    {
-      "name": "Olle Wallin",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 50.0,
-      "breakPct": 25.0,
-      "firstServeWonPct": 65.3,
-      "returnPointsWonPct": 39.6
-    },
-    {
-      "name": "Olaf Pieczkowski",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 55.2,
-      "breakPct": 5.9,
-      "firstServeWonPct": 82.9,
-      "returnPointsWonPct": 18.0
-    },
-    {
-      "name": "Tomasz Berkieta",
-      "tour": "ATP",
-      "matchesWithStats": 1,
-      "holdPct": 90.9,
-      "breakPct": 0.0,
-      "firstServeWonPct": 79.5,
-      "returnPointsWonPct": 30.7
-    },
-    {
-      "name": "Arda Azkara",
-      "tour": "ATP",
-      "matchesWithStats": 1,
-      "holdPct": 95.0,
-      "breakPct": 10.0,
-      "firstServeWonPct": 74.4,
-      "returnPointsWonPct": 32.4
-    },
-    {
-      "name": "Henry Bernet",
-      "tour": "ATP",
-      "matchesWithStats": 2,
       "holdPct": 66.7,
       "breakPct": 0.0,
-      "firstServeWonPct": 72.1,
-      "returnPointsWonPct": 22.7
-    },
-    {
-      "name": "Ivan Ivanov",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 58.8,
-      "breakPct": 0.0,
-      "firstServeWonPct": 56.9,
-      "returnPointsWonPct": 28.2
-    },
-    {
-      "name": "Alexander Vasilev",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 90.9,
-      "breakPct": 23.8,
-      "firstServeWonPct": 73.4,
-      "returnPointsWonPct": 39.9
-    },
-    {
-      "name": "Tung-Lin Wu",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 75.0,
-      "breakPct": 14.3,
-      "firstServeWonPct": 68.9,
-      "returnPointsWonPct": 30.0
-    },
-    {
-      "name": "Aaron Gil Garcia",
-      "tour": "ATP",
-      "matchesWithStats": 1,
-      "holdPct": 57.1,
-      "breakPct": 14.3,
-      "firstServeWonPct": 66.7,
-      "returnPointsWonPct": 38.6
-    },
-    {
-      "name": "Daniel Antonio Nunez",
-      "tour": "ATP",
-      "matchesWithStats": 1,
-      "holdPct": 63.6,
-      "breakPct": 27.3,
-      "firstServeWonPct": 64.7,
-      "returnPointsWonPct": 40.6
-    },
-    {
-      "name": "Louis Van Herck",
-      "tour": "ATP",
-      "matchesWithStats": 1,
-      "holdPct": 72.7,
-      "breakPct": 36.4,
-      "firstServeWonPct": 71.4,
-      "returnPointsWonPct": 40.5
+      "firstServeWonPct": 64.1,
+      "returnPointsWonPct": 28.8
     },
     {
       "name": "Amir Omarkhanov",
@@ -7050,12 +6987,30 @@
       "returnPointsWonPct": 13.5
     },
     {
+      "name": "Henry Bernet",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 93.8,
+      "breakPct": 0.0,
+      "firstServeWonPct": 74.6,
+      "returnPointsWonPct": 24.8
+    },
+    {
       "name": "Remy Bertola",
       "tour": "ATP",
       "matchesWithStats": 1,
       "holdPct": 66.7,
       "breakPct": 0.0,
       "firstServeWonPct": 65.5,
+      "returnPointsWonPct": 28.6
+    },
+    {
+      "name": "Ivan Ivanov",
+      "tour": "ATP",
+      "matchesWithStats": 1,
+      "holdPct": 66.7,
+      "breakPct": 0.0,
+      "firstServeWonPct": 62.9,
       "returnPointsWonPct": 28.6
     },
     {
@@ -7071,10 +7026,10 @@
       "name": "Rafael Jodar",
       "tour": "ATP",
       "matchesWithStats": 32,
-      "holdPct": 78.7,
-      "breakPct": 30.7,
-      "firstServeWonPct": 68.8,
-      "returnPointsWonPct": 40.6
+      "holdPct": 78.1,
+      "breakPct": 30.1,
+      "firstServeWonPct": 68.4,
+      "returnPointsWonPct": 40.4
     },
     {
       "name": "James Watt",
@@ -7219,15 +7174,6 @@
       "breakPct": 14.3,
       "firstServeWonPct": 62.7,
       "returnPointsWonPct": 35.1
-    },
-    {
-      "name": "Diego Dedura Palomero",
-      "tour": "ATP",
-      "matchesWithStats": 2,
-      "holdPct": 76.2,
-      "breakPct": 4.8,
-      "firstServeWonPct": 62.0,
-      "returnPointsWonPct": 34.0
     },
     {
       "name": "Gianluca Cadenasso",
